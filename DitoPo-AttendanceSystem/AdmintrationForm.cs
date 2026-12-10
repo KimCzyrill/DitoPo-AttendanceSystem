@@ -10,9 +10,9 @@ using System.Windows.Forms;
 
 namespace DitoPo_AttendanceSystem
 {
-    public partial class Form1 : Form
+    public partial class AdmintrationForm : Form
     {
-        public Form1()
+        public AdmintrationForm()
         {
             InitializeComponent();
         }
