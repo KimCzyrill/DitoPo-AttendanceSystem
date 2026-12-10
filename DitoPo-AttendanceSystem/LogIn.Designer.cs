@@ -43,6 +43,7 @@
             // 
             this.PWTxtb.BackColor = System.Drawing.SystemColors.InactiveCaption;
             this.PWTxtb.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            this.PWTxtb.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.PWTxtb.Location = new System.Drawing.Point(28, 222);
             this.PWTxtb.Multiline = true;
             this.PWTxtb.Name = "PWTxtb";
@@ -53,6 +54,7 @@
             // 
             this.UserNTxtb.BackColor = System.Drawing.SystemColors.InactiveCaption;
             this.UserNTxtb.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            this.UserNTxtb.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.UserNTxtb.Location = new System.Drawing.Point(28, 166);
             this.UserNTxtb.Multiline = true;
             this.UserNTxtb.Name = "UserNTxtb";
