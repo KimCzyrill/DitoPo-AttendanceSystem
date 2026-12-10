@@ -15,6 +15,7 @@ namespace DitoPo_AttendanceSystem
 
     public partial class AdmintrationForm : Form
     {
+        string connectionString = "Server=127.0.0.1; Database=DitoPo_db; Uid=root; Pwd=;";
         public AdmintrationForm()
         {
             InitializeComponent();
@@ -38,6 +39,14 @@ namespace DitoPo_AttendanceSystem
             Palnav.Left = DashBoardBtn.Left;
             Palnav.BackColor = Color.FromArgb(46, 51, 73);
 
+            //Dashboard
+            TitleLbl.Text = "Dashboard";
+            this.PnlFromLoader.Controls.Clear();
+            AdminDashboard adminDashboard = new AdminDashboard() { Dock = DockStyle.Fill, TopLevel = false, TopMost = true };
+            adminDashboard.FormBorderStyle = FormBorderStyle.None;
+            this.PnlFromLoader.Controls.Add(adminDashboard);
+            adminDashboard.Show();
+
         }
 
         private void ManagementBtn_Click(object sender, EventArgs e)
@@ -46,6 +55,14 @@ namespace DitoPo_AttendanceSystem
             Palnav.Top = ManagementBtn.Top;
             Palnav.Left = ManagementBtn.Left;
             Palnav.BackColor = Color.FromArgb(46, 51, 73);
+
+            //Management
+            TitleLbl.Text = "Management";
+            this.PnlFromLoader.Controls.Clear();
+            AdminManagement adminManagement = new AdminManagement() { Dock = DockStyle.Fill, TopLevel = false, TopMost = true };
+            adminManagement.FormBorderStyle = FormBorderStyle.None;
+            this.PnlFromLoader.Controls.Add(adminManagement);
+            adminManagement.Show();
         }
 
         private void DashBoardBtn_Leave(object sender, EventArgs e)

@@ -37,6 +37,9 @@
             this.Palnav = new System.Windows.Forms.Panel();
             this.label1 = new System.Windows.Forms.Label();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            this.Profilebtn = new System.Windows.Forms.Button();
+            this.PnlFromLoader = new System.Windows.Forms.Panel();
+            this.TitleLbl = new System.Windows.Forms.Label();
             this.panel1.SuspendLayout();
             this.panel2.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
@@ -46,6 +49,7 @@
             // 
             this.panel1.BackColor = System.Drawing.Color.OliveDrab;
             this.panel1.Controls.Add(this.LogOutBtn);
+            this.panel1.Controls.Add(this.Profilebtn);
             this.panel1.Controls.Add(this.SettingBtn);
             this.panel1.Controls.Add(this.ManagementBtn);
             this.panel1.Controls.Add(this.DashBoardBtn);
@@ -73,12 +77,11 @@
             // 
             // SettingBtn
             // 
-            this.SettingBtn.Dock = System.Windows.Forms.DockStyle.Top;
             this.SettingBtn.FlatAppearance.BorderSize = 0;
             this.SettingBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.SettingBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.SettingBtn.ForeColor = System.Drawing.Color.White;
-            this.SettingBtn.Location = new System.Drawing.Point(0, 245);
+            this.SettingBtn.Location = new System.Drawing.Point(0, 287);
             this.SettingBtn.Name = "SettingBtn";
             this.SettingBtn.Size = new System.Drawing.Size(186, 42);
             this.SettingBtn.TabIndex = 1;
@@ -156,12 +159,45 @@
             this.pictureBox1.TabIndex = 0;
             this.pictureBox1.TabStop = false;
             // 
+            // Profilebtn
+            // 
+            this.Profilebtn.FlatAppearance.BorderSize = 0;
+            this.Profilebtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.Profilebtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.Profilebtn.ForeColor = System.Drawing.Color.White;
+            this.Profilebtn.Location = new System.Drawing.Point(0, 248);
+            this.Profilebtn.Name = "Profilebtn";
+            this.Profilebtn.Size = new System.Drawing.Size(186, 42);
+            this.Profilebtn.TabIndex = 1;
+            this.Profilebtn.Text = "Profile";
+            this.Profilebtn.UseVisualStyleBackColor = true;
+            // 
+            // PnlFromLoader
+            // 
+            this.PnlFromLoader.Dock = System.Windows.Forms.DockStyle.Bottom;
+            this.PnlFromLoader.Location = new System.Drawing.Point(186, 61);
+            this.PnlFromLoader.Name = "PnlFromLoader";
+            this.PnlFromLoader.Size = new System.Drawing.Size(749, 477);
+            this.PnlFromLoader.TabIndex = 1;
+            // 
+            // TitleLbl
+            // 
+            this.TitleLbl.AutoSize = true;
+            this.TitleLbl.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.TitleLbl.Location = new System.Drawing.Point(207, 23);
+            this.TitleLbl.Name = "TitleLbl";
+            this.TitleLbl.Size = new System.Drawing.Size(57, 20);
+            this.TitleLbl.TabIndex = 2;
+            this.TitleLbl.Text = "label2";
+            // 
             // AdmintrationForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.White;
             this.ClientSize = new System.Drawing.Size(935, 538);
+            this.Controls.Add(this.TitleLbl);
+            this.Controls.Add(this.PnlFromLoader);
             this.Controls.Add(this.panel1);
             this.Location = new System.Drawing.Point(66, 22);
             this.Name = "AdmintrationForm";
@@ -170,6 +206,7 @@
             this.panel2.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.ResumeLayout(false);
+            this.PerformLayout();
 
         }
 
@@ -184,5 +221,8 @@
         private System.Windows.Forms.Button SettingBtn;
         private System.Windows.Forms.Button LogOutBtn;
         private System.Windows.Forms.Panel Palnav;
+        private System.Windows.Forms.Button Profilebtn;
+        private System.Windows.Forms.Panel PnlFromLoader;
+        private System.Windows.Forms.Label TitleLbl;
     }
 }
