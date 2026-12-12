@@ -140,6 +140,7 @@
             this.ClearBtn.TabIndex = 1;
             this.ClearBtn.Text = "Clear";
             this.ClearBtn.UseVisualStyleBackColor = true;
+            this.ClearBtn.Click += new System.EventHandler(this.ClearBtn_Click);
             // 
             // label1
             // 

@@ -268,7 +268,7 @@ namespace DitoPo_AttendanceSystem
                     }
                 }
                 MessageBox.Show(
-                    "Student successfully deleted.",
+                    "Employee successfully deleted.",
                     "Delete Successful",
                     MessageBoxButtons.OK,
                     MessageBoxIcon.Information
@@ -318,6 +318,11 @@ namespace DitoPo_AttendanceSystem
 
             // Get Password 
             PwdTB.Text = row.Cells["password"].Value?.ToString() ?? "";
+        }
+
+        private void ClearBtn_Click(object sender, EventArgs e)
+        {
+            ClearField();
         }
     }
 }
