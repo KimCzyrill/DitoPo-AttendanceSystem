@@ -148,6 +148,9 @@
     <EmbeddedResource Include="EmpLogin.resx">
       <DependentUpon>EmpLogin.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="EmployeeForm.resx">
+      <DependentUpon>EmployeeForm.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="LogIn.resx">
       <DependentUpon>LogIn.cs</DependentUpon>
     </EmbeddedResource>
