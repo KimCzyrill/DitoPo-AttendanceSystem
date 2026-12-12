@@ -30,6 +30,7 @@
         {
             this.panel1 = new System.Windows.Forms.Panel();
             this.LogOutBtn = new System.Windows.Forms.Button();
+            this.Profilebtn = new System.Windows.Forms.Button();
             this.SettingBtn = new System.Windows.Forms.Button();
             this.ManagementBtn = new System.Windows.Forms.Button();
             this.DashBoardBtn = new System.Windows.Forms.Button();
@@ -37,7 +38,6 @@
             this.Palnav = new System.Windows.Forms.Panel();
             this.label1 = new System.Windows.Forms.Label();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
-            this.Profilebtn = new System.Windows.Forms.Button();
             this.PnlFromLoader = new System.Windows.Forms.Panel();
             this.TitleLbl = new System.Windows.Forms.Label();
             this.panel1.SuspendLayout();
@@ -75,6 +75,19 @@
             this.LogOutBtn.Text = "Log out";
             this.LogOutBtn.UseVisualStyleBackColor = false;
             // 
+            // Profilebtn
+            // 
+            this.Profilebtn.FlatAppearance.BorderSize = 0;
+            this.Profilebtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.Profilebtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.Profilebtn.ForeColor = System.Drawing.Color.White;
+            this.Profilebtn.Location = new System.Drawing.Point(0, 248);
+            this.Profilebtn.Name = "Profilebtn";
+            this.Profilebtn.Size = new System.Drawing.Size(186, 42);
+            this.Profilebtn.TabIndex = 1;
+            this.Profilebtn.Text = "Profile";
+            this.Profilebtn.UseVisualStyleBackColor = true;
+            // 
             // SettingBtn
             // 
             this.SettingBtn.FlatAppearance.BorderSize = 0;
@@ -99,7 +112,7 @@
             this.ManagementBtn.Name = "ManagementBtn";
             this.ManagementBtn.Size = new System.Drawing.Size(186, 42);
             this.ManagementBtn.TabIndex = 1;
-            this.ManagementBtn.Text = "Management";
+            this.ManagementBtn.Text = "Employee";
             this.ManagementBtn.UseVisualStyleBackColor = true;
             this.ManagementBtn.Click += new System.EventHandler(this.ManagementBtn_Click);
             this.ManagementBtn.Leave += new System.EventHandler(this.ManagementBtn_Leave);
@@ -159,25 +172,12 @@
             this.pictureBox1.TabIndex = 0;
             this.pictureBox1.TabStop = false;
             // 
-            // Profilebtn
-            // 
-            this.Profilebtn.FlatAppearance.BorderSize = 0;
-            this.Profilebtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.Profilebtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.Profilebtn.ForeColor = System.Drawing.Color.White;
-            this.Profilebtn.Location = new System.Drawing.Point(0, 248);
-            this.Profilebtn.Name = "Profilebtn";
-            this.Profilebtn.Size = new System.Drawing.Size(186, 42);
-            this.Profilebtn.TabIndex = 1;
-            this.Profilebtn.Text = "Profile";
-            this.Profilebtn.UseVisualStyleBackColor = true;
-            // 
             // PnlFromLoader
             // 
             this.PnlFromLoader.Dock = System.Windows.Forms.DockStyle.Bottom;
-            this.PnlFromLoader.Location = new System.Drawing.Point(186, 61);
+            this.PnlFromLoader.Location = new System.Drawing.Point(186, 73);
             this.PnlFromLoader.Name = "PnlFromLoader";
-            this.PnlFromLoader.Size = new System.Drawing.Size(749, 477);
+            this.PnlFromLoader.Size = new System.Drawing.Size(749, 465);
             this.PnlFromLoader.TabIndex = 1;
             // 
             // TitleLbl
@@ -186,9 +186,8 @@
             this.TitleLbl.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.TitleLbl.Location = new System.Drawing.Point(207, 23);
             this.TitleLbl.Name = "TitleLbl";
-            this.TitleLbl.Size = new System.Drawing.Size(57, 20);
+            this.TitleLbl.Size = new System.Drawing.Size(0, 20);
             this.TitleLbl.TabIndex = 2;
-            this.TitleLbl.Text = "label2";
             // 
             // AdmintrationForm
             // 

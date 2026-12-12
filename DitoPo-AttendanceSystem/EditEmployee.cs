@@ -11,17 +11,15 @@ using MySql.Data.MySqlClient;
 
 namespace DitoPo_AttendanceSystem
 {
-    public partial class AddTeacher : Form
+    public partial class EditEmployee : Form
     {
-        string connecntionString = "Server=127.0.0.1; Database=DitoPo_db; Uid=root; Pwd=;";
-        public AddTeacher()
+        public EditEmployee()
         {
             InitializeComponent();
             ValidateFields();
             ClearFields();
-            
-        }
 
+        }
         private bool ValidateFields()
         {
             if (string.IsNullOrWhiteSpace(FirstNameTB.Text))
@@ -44,12 +42,25 @@ namespace DitoPo_AttendanceSystem
 
             if (string.IsNullOrWhiteSpace(IdTB.Text))
             {
-                IdTB.Text = "Please enter a First name.";
+                IdTB.Text = "Please enter a Last name.";
                 IdTB.ForeColor = Color.Red;
                 IdTB.Focus();
                 return false;
 
             }
+
+
+
+            if (string.IsNullOrWhiteSpace(PwdTB.Text))
+            {
+                PwdTB.Text = "Please enter a password.";
+                PwdTB.ForeColor = Color.Red;
+                PwdTB.Focus();
+                return false;
+
+            }
+
+
             return true;
         }
         private void ClearFields()
@@ -57,13 +68,9 @@ namespace DitoPo_AttendanceSystem
             FirstNameTB.Text = "";
             LastNameTB.Text = "";
             IdTB.Text = "";
-            EmailTB.Text = "";
             PwdTB.Text = "";
-            CPwdTB.Text = "";
-        }
-        private void SaveBtn_Click(object sender, EventArgs e)
-        {
 
         }
+
     }
 }
