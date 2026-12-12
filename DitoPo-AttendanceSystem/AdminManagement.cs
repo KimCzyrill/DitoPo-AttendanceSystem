@@ -36,27 +36,27 @@ namespace DitoPo_AttendanceSystem
                     {
                         DataTable dt = new DataTable();
                         adapter.Fill(dt);
-                        dataGridView1.DataSource = dt;
+                        EmpGridView.DataSource = dt;
                     }
                 }
 
-                if (dataGridView1.Columns.Contains("teacher_id"))
-                    dataGridView1.Columns["teacher_id"].Visible = false;
+                if (EmpGridView.Columns.Contains("teacher_id"))
+                    EmpGridView.Columns["teacher_id"].Visible = false;
 
 
-                if (dataGridView1.Columns.Contains("firstname"))
-                    dataGridView1.Columns["firstname"].HeaderText = "First Name";
+                if (EmpGridView.Columns.Contains("firstname"))
+                    EmpGridView.Columns["firstname"].HeaderText = "First Name";
 
-                if (dataGridView1.Columns.Contains("lastname"))
-                    dataGridView1.Columns["lastname"].HeaderText = "Last Name";
+                if (EmpGridView.Columns.Contains("lastname"))
+                    EmpGridView.Columns["lastname"].HeaderText = "Last Name";
 
-                if (dataGridView1.Columns.Contains("id_number"))
-                    dataGridView1.Columns["id_number"].HeaderText = "ID number ";
+                if (EmpGridView.Columns.Contains("id_number"))
+                    EmpGridView.Columns["id_number"].HeaderText = "ID number ";
 
-                dataGridView1.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
-                dataGridView1.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+                EmpGridView.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+                EmpGridView.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
 
-                dataGridView1.MultiSelect = false;
+                EmpGridView.MultiSelect = false;
 
             }
             catch (Exception ex)
@@ -116,8 +116,6 @@ namespace DitoPo_AttendanceSystem
                 return false;
             }
 
-
-
             return true;
         }
         private void ClearField()
@@ -128,6 +126,198 @@ namespace DitoPo_AttendanceSystem
             PwdTB.Text = "";
         }
 
+        private void InsertBtn_Click(object sender, EventArgs e)
+        {
+            if (!ValidateFields())
+            {
+                return;
+            }
 
+            try
+            {
+                using (MySqlConnection conn = new MySqlConnection(connectionString))
+                {
+                    conn.Open();
+                    string query =
+                        "INSERT INTO teacher (firstname, lastname, id_number, password) " +
+                        "VALUES (@firstname, @lastname, @id_number, @password)";
+                    using (MySqlCommand cmd = new MySqlCommand(query, conn))
+                    {
+                        cmd.Parameters.AddWithValue("@firstname", FnameTB.Text.Trim());
+                        cmd.Parameters.AddWithValue("@lastname", LnameTB.Text.Trim());
+                        cmd.Parameters.AddWithValue("@id_number", IDnoTB.Text.Trim());
+                        cmd.Parameters.AddWithValue("@password", PwdTB.Text.Trim());
+                        cmd.ExecuteNonQuery();
+                    }
+                }
+                MessageBox.Show(
+                    "Student successfully added.",
+                    "Insert Successful",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Information
+                );
+                LoadEmployeeData();
+                ClearField();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(
+                    "Unable to insert Employee.\n\n" + ex.Message,
+                    "Insert Error",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error
+                );
+            }
+        }
+
+        private void UpdateBtn_Click(object sender, EventArgs e)
+        {
+            if (selectedEmp == -1)
+            {
+                MessageBox.Show(
+                "Please select a student from the table first.",
+                "No Student Selected",
+                MessageBoxButtons.OK,
+                MessageBoxIcon.Warning
+                );
+                return;
+            }
+            if (!ValidateFields())
+            {
+                return;
+            }
+
+            try
+            {
+                using (MySqlConnection conn = new MySqlConnection(connectionString))
+                {
+                    conn.Open();
+                    string query =
+                    "UPDATE teacher SET " +
+                    "firstname = @firstname," +
+                    "lastname = @lastname," +
+                    "id_number = @id_number, " +
+                    "password = @password " +
+                    "WHERE teacher_id = @teacher_id";
+                    using (MySqlCommand cmd = new MySqlCommand(query, conn))
+                    {
+                        cmd.Parameters.AddWithValue("@firstname", FnameTB.Text.Trim());
+                        cmd.Parameters.AddWithValue("@lastname", LnameTB.Text.Trim());
+                        cmd.Parameters.AddWithValue("@id_number", IDnoTB.Text.Trim());
+                        cmd.Parameters.AddWithValue("@password", PwdTB.Text.Trim());
+                        cmd.Parameters.AddWithValue("@teacher_id", selectedEmp);
+                        cmd.ExecuteNonQuery();
+                    }
+                }
+                MessageBox.Show(
+                    "Student successfully updated.",
+                    "Edit Successful",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Information
+                );
+                LoadEmployeeData();
+                ClearField();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(
+                    "Unable to update employee.\n\n" + ex.Message,
+                    "Edit Error",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error
+                );
+            }
+        }
+
+        private void DeleteBtn_Click(object sender, EventArgs e)
+        {
+            if (selectedEmp == -1)
+            {
+                MessageBox.Show(
+                    "Please select a student from the table first.",
+
+                    "No Student Selected",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Warning
+
+                );
+                return;
+            }
+            DialogResult result = MessageBox.Show(
+                "Are you sure you want to delete this student?",
+                "Confirm Delete",
+                MessageBoxButtons.YesNo,
+                MessageBoxIcon.Question
+            );
+            if (result != DialogResult.Yes)
+            {
+                return;
+            }
+            try
+            {
+                using (MySqlConnection conn = new MySqlConnection(connectionString))
+                {
+                    conn.Open();
+                    string query =
+                    "DELETE FROM teacher WHERE teacher_id = @teacher_id";
+                    using (MySqlCommand cmd =
+                    new MySqlCommand(query, conn))
+                    {
+                        cmd.Parameters.AddWithValue("@id", selectedEmp);
+                        cmd.ExecuteNonQuery();
+                    }
+                }
+                MessageBox.Show(
+                    "Student successfully deleted.",
+                    "Delete Successful",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Information
+
+                );
+                LoadEmployeeData();
+                ClearField();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(
+                    "Unable to delete student.\n\n" + ex.Message,
+                    "Delete Error",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error
+                );
+            }
+        }
+
+        private void EmpGridView_CellClick(object sender, DataGridViewCellEventArgs e)
+        {
+            if (e.RowIndex < 0)
+            {
+                return;
+            }
+            // Ignore the empty/new record row
+            if (EmpGridView.Rows[e.RowIndex].IsNewRow)
+            {
+                return;
+            }
+            DataGridViewRow row = EmpGridView.Rows[e.RowIndex];
+
+            // Get ID safely
+            if (row.Cells["teacher_id"].Value == null || row.Cells["teacher_id"].Value == DBNull.Value)
+            {
+                return;
+            }
+            selectedEmp = Convert.ToInt32(row.Cells["teacher_id"].Value);
+            // Get Name
+            FnameTB.Text = row.Cells["firstname"].Value?.ToString() ?? "";
+
+            // Get Name
+            LnameTB.Text = row.Cells["lastname"].Value?.ToString() ?? "";
+
+            // Get ID number
+            IDnoTB.Text = row.Cells["id_number"].Value?.ToString() ?? "";
+
+            // Get Password 
+            PwdTB.Text = row.Cells["password"].Value?.ToString() ?? "";
+        }
     }
 }

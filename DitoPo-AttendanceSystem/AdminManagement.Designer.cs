@@ -30,7 +30,7 @@
         {
             this.SearchTB = new System.Windows.Forms.TextBox();
             this.SearchBtn = new System.Windows.Forms.Button();
-            this.dataGridView1 = new System.Windows.Forms.DataGridView();
+            this.EmpGridView = new System.Windows.Forms.DataGridView();
             this.FnameTB = new System.Windows.Forms.TextBox();
             this.InsertBtn = new System.Windows.Forms.Button();
             this.LnameTB = new System.Windows.Forms.TextBox();
@@ -43,7 +43,7 @@
             this.label2 = new System.Windows.Forms.Label();
             this.label3 = new System.Windows.Forms.Label();
             this.label4 = new System.Windows.Forms.Label();
-            ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.EmpGridView)).BeginInit();
             this.SuspendLayout();
             // 
             // SearchTB
@@ -62,13 +62,14 @@
             this.SearchBtn.Text = "Search";
             this.SearchBtn.UseVisualStyleBackColor = true;
             // 
-            // dataGridView1
+            // EmpGridView
             // 
-            this.dataGridView1.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dataGridView1.Location = new System.Drawing.Point(43, 71);
-            this.dataGridView1.Name = "dataGridView1";
-            this.dataGridView1.Size = new System.Drawing.Size(613, 150);
-            this.dataGridView1.TabIndex = 2;
+            this.EmpGridView.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.EmpGridView.Location = new System.Drawing.Point(43, 71);
+            this.EmpGridView.Name = "EmpGridView";
+            this.EmpGridView.Size = new System.Drawing.Size(613, 150);
+            this.EmpGridView.TabIndex = 2;
+            this.EmpGridView.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.EmpGridView_CellClick);
             // 
             // FnameTB
             // 
@@ -85,6 +86,7 @@
             this.InsertBtn.TabIndex = 1;
             this.InsertBtn.Text = "Insert";
             this.InsertBtn.UseVisualStyleBackColor = true;
+            this.InsertBtn.Click += new System.EventHandler(this.InsertBtn_Click);
             // 
             // LnameTB
             // 
@@ -101,6 +103,7 @@
             this.UpdateBtn.TabIndex = 1;
             this.UpdateBtn.Text = "Update";
             this.UpdateBtn.UseVisualStyleBackColor = true;
+            this.UpdateBtn.Click += new System.EventHandler(this.UpdateBtn_Click);
             // 
             // IDnoTB
             // 
@@ -117,6 +120,7 @@
             this.DeleteBtn.TabIndex = 1;
             this.DeleteBtn.Text = "Delete";
             this.DeleteBtn.UseVisualStyleBackColor = true;
+            this.DeleteBtn.Click += new System.EventHandler(this.DeleteBtn_Click);
             // 
             // PwdTB
             // 
@@ -180,7 +184,7 @@
             this.Controls.Add(this.label2);
             this.Controls.Add(this.label3);
             this.Controls.Add(this.label1);
-            this.Controls.Add(this.dataGridView1);
+            this.Controls.Add(this.EmpGridView);
             this.Controls.Add(this.ClearBtn);
             this.Controls.Add(this.DeleteBtn);
             this.Controls.Add(this.UpdateBtn);
@@ -194,7 +198,7 @@
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
             this.Name = "AdminManagement";
             this.Text = "AdminManagement";
-            ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.EmpGridView)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -204,7 +208,7 @@
 
         private System.Windows.Forms.TextBox SearchTB;
         private System.Windows.Forms.Button SearchBtn;
-        private System.Windows.Forms.DataGridView dataGridView1;
+        private System.Windows.Forms.DataGridView EmpGridView;
         private System.Windows.Forms.TextBox FnameTB;
         private System.Windows.Forms.Button InsertBtn;
         private System.Windows.Forms.TextBox LnameTB;
