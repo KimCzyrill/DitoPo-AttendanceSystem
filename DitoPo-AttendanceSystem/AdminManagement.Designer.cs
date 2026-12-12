@@ -28,73 +28,173 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.components = new System.ComponentModel.Container();
-            this.TeacherGridView = new System.Windows.Forms.DataGridView();
-            this.AddBtn = new System.Windows.Forms.Button();
+            this.SearchTB = new System.Windows.Forms.TextBox();
             this.SearchBtn = new System.Windows.Forms.Button();
-            this.contextMenuStrip1 = new System.Windows.Forms.ContextMenuStrip(this.components);
-            this.textBox1 = new System.Windows.Forms.TextBox();
-            ((System.ComponentModel.ISupportInitialize)(this.TeacherGridView)).BeginInit();
+            this.dataGridView1 = new System.Windows.Forms.DataGridView();
+            this.FnameTB = new System.Windows.Forms.TextBox();
+            this.InsertBtn = new System.Windows.Forms.Button();
+            this.LnameTB = new System.Windows.Forms.TextBox();
+            this.UpdateBtn = new System.Windows.Forms.Button();
+            this.IDnoTB = new System.Windows.Forms.TextBox();
+            this.DeleteBtn = new System.Windows.Forms.Button();
+            this.PwdTB = new System.Windows.Forms.TextBox();
+            this.ClearBtn = new System.Windows.Forms.Button();
+            this.label1 = new System.Windows.Forms.Label();
+            this.label2 = new System.Windows.Forms.Label();
+            this.label3 = new System.Windows.Forms.Label();
+            this.label4 = new System.Windows.Forms.Label();
+            ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
             this.SuspendLayout();
             // 
-            // TeacherGridView
+            // SearchTB
             // 
-            this.TeacherGridView.AllowUserToAddRows = false;
-            this.TeacherGridView.AllowUserToDeleteRows = false;
-            this.TeacherGridView.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.TeacherGridView.Dock = System.Windows.Forms.DockStyle.Bottom;
-            this.TeacherGridView.Location = new System.Drawing.Point(0, 66);
-            this.TeacherGridView.Name = "TeacherGridView";
-            this.TeacherGridView.ReadOnly = true;
-            this.TeacherGridView.Size = new System.Drawing.Size(717, 372);
-            this.TeacherGridView.TabIndex = 0;
-            this.TeacherGridView.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.TeacherGridView_CellClick);
-            // 
-            // AddBtn
-            // 
-            this.AddBtn.Location = new System.Drawing.Point(44, 18);
-            this.AddBtn.Name = "AddBtn";
-            this.AddBtn.Size = new System.Drawing.Size(65, 30);
-            this.AddBtn.TabIndex = 1;
-            this.AddBtn.Text = "Add";
-            this.AddBtn.UseVisualStyleBackColor = true;
-            this.AddBtn.Click += new System.EventHandler(this.AddBtn_Click);
+            this.SearchTB.Location = new System.Drawing.Point(43, 26);
+            this.SearchTB.Name = "SearchTB";
+            this.SearchTB.Size = new System.Drawing.Size(532, 20);
+            this.SearchTB.TabIndex = 0;
             // 
             // SearchBtn
             // 
-            this.SearchBtn.Location = new System.Drawing.Point(595, 18);
+            this.SearchBtn.Location = new System.Drawing.Point(581, 26);
             this.SearchBtn.Name = "SearchBtn";
-            this.SearchBtn.Size = new System.Drawing.Size(65, 30);
+            this.SearchBtn.Size = new System.Drawing.Size(75, 23);
             this.SearchBtn.TabIndex = 1;
             this.SearchBtn.Text = "Search";
             this.SearchBtn.UseVisualStyleBackColor = true;
             // 
-            // contextMenuStrip1
+            // dataGridView1
             // 
-            this.contextMenuStrip1.Name = "contextMenuStrip1";
-            this.contextMenuStrip1.Size = new System.Drawing.Size(61, 4);
+            this.dataGridView1.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dataGridView1.Location = new System.Drawing.Point(43, 71);
+            this.dataGridView1.Name = "dataGridView1";
+            this.dataGridView1.Size = new System.Drawing.Size(613, 150);
+            this.dataGridView1.TabIndex = 2;
             // 
-            // textBox1
+            // FnameTB
             // 
-            this.textBox1.Location = new System.Drawing.Point(290, 18);
-            this.textBox1.Multiline = true;
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(299, 30);
-            this.textBox1.TabIndex = 3;
+            this.FnameTB.Location = new System.Drawing.Point(43, 309);
+            this.FnameTB.Name = "FnameTB";
+            this.FnameTB.Size = new System.Drawing.Size(242, 20);
+            this.FnameTB.TabIndex = 0;
+            // 
+            // InsertBtn
+            // 
+            this.InsertBtn.Location = new System.Drawing.Point(581, 281);
+            this.InsertBtn.Name = "InsertBtn";
+            this.InsertBtn.Size = new System.Drawing.Size(75, 23);
+            this.InsertBtn.TabIndex = 1;
+            this.InsertBtn.Text = "Insert";
+            this.InsertBtn.UseVisualStyleBackColor = true;
+            // 
+            // LnameTB
+            // 
+            this.LnameTB.Location = new System.Drawing.Point(311, 309);
+            this.LnameTB.Name = "LnameTB";
+            this.LnameTB.Size = new System.Drawing.Size(242, 20);
+            this.LnameTB.TabIndex = 0;
+            // 
+            // UpdateBtn
+            // 
+            this.UpdateBtn.Location = new System.Drawing.Point(581, 307);
+            this.UpdateBtn.Name = "UpdateBtn";
+            this.UpdateBtn.Size = new System.Drawing.Size(75, 23);
+            this.UpdateBtn.TabIndex = 1;
+            this.UpdateBtn.Text = "Update";
+            this.UpdateBtn.UseVisualStyleBackColor = true;
+            // 
+            // IDnoTB
+            // 
+            this.IDnoTB.Location = new System.Drawing.Point(43, 361);
+            this.IDnoTB.Name = "IDnoTB";
+            this.IDnoTB.Size = new System.Drawing.Size(242, 20);
+            this.IDnoTB.TabIndex = 0;
+            // 
+            // DeleteBtn
+            // 
+            this.DeleteBtn.Location = new System.Drawing.Point(581, 333);
+            this.DeleteBtn.Name = "DeleteBtn";
+            this.DeleteBtn.Size = new System.Drawing.Size(75, 23);
+            this.DeleteBtn.TabIndex = 1;
+            this.DeleteBtn.Text = "Delete";
+            this.DeleteBtn.UseVisualStyleBackColor = true;
+            // 
+            // PwdTB
+            // 
+            this.PwdTB.Location = new System.Drawing.Point(311, 361);
+            this.PwdTB.Name = "PwdTB";
+            this.PwdTB.Size = new System.Drawing.Size(242, 20);
+            this.PwdTB.TabIndex = 0;
+            // 
+            // ClearBtn
+            // 
+            this.ClearBtn.Location = new System.Drawing.Point(581, 359);
+            this.ClearBtn.Name = "ClearBtn";
+            this.ClearBtn.Size = new System.Drawing.Size(75, 23);
+            this.ClearBtn.TabIndex = 1;
+            this.ClearBtn.Text = "Clear";
+            this.ClearBtn.UseVisualStyleBackColor = true;
+            // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.Location = new System.Drawing.Point(40, 293);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(55, 13);
+            this.label1.TabIndex = 3;
+            this.label1.Text = "First name";
+            // 
+            // label2
+            // 
+            this.label2.AutoSize = true;
+            this.label2.Location = new System.Drawing.Point(308, 293);
+            this.label2.Name = "label2";
+            this.label2.Size = new System.Drawing.Size(56, 13);
+            this.label2.TabIndex = 3;
+            this.label2.Text = "Last name";
+            // 
+            // label3
+            // 
+            this.label3.AutoSize = true;
+            this.label3.Location = new System.Drawing.Point(40, 345);
+            this.label3.Name = "label3";
+            this.label3.Size = new System.Drawing.Size(56, 13);
+            this.label3.TabIndex = 3;
+            this.label3.Text = "ID number";
+            // 
+            // label4
+            // 
+            this.label4.AutoSize = true;
+            this.label4.Location = new System.Drawing.Point(308, 345);
+            this.label4.Name = "label4";
+            this.label4.Size = new System.Drawing.Size(53, 13);
+            this.label4.TabIndex = 3;
+            this.label4.Text = "Password";
             // 
             // AdminManagement
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(717, 438);
-            this.Controls.Add(this.textBox1);
+            this.ClientSize = new System.Drawing.Size(722, 477);
+            this.ControlBox = false;
+            this.Controls.Add(this.label4);
+            this.Controls.Add(this.label2);
+            this.Controls.Add(this.label3);
+            this.Controls.Add(this.label1);
+            this.Controls.Add(this.dataGridView1);
+            this.Controls.Add(this.ClearBtn);
+            this.Controls.Add(this.DeleteBtn);
+            this.Controls.Add(this.UpdateBtn);
+            this.Controls.Add(this.InsertBtn);
             this.Controls.Add(this.SearchBtn);
-            this.Controls.Add(this.AddBtn);
-            this.Controls.Add(this.TeacherGridView);
+            this.Controls.Add(this.PwdTB);
+            this.Controls.Add(this.IDnoTB);
+            this.Controls.Add(this.LnameTB);
+            this.Controls.Add(this.FnameTB);
+            this.Controls.Add(this.SearchTB);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
             this.Name = "AdminManagement";
             this.Text = "AdminManagement";
-            ((System.ComponentModel.ISupportInitialize)(this.TeacherGridView)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -102,10 +202,20 @@
 
         #endregion
 
-        private System.Windows.Forms.DataGridView TeacherGridView;
-        private System.Windows.Forms.Button AddBtn;
+        private System.Windows.Forms.TextBox SearchTB;
         private System.Windows.Forms.Button SearchBtn;
-        private System.Windows.Forms.ContextMenuStrip contextMenuStrip1;
-        private System.Windows.Forms.TextBox textBox1;
+        private System.Windows.Forms.DataGridView dataGridView1;
+        private System.Windows.Forms.TextBox FnameTB;
+        private System.Windows.Forms.Button InsertBtn;
+        private System.Windows.Forms.TextBox LnameTB;
+        private System.Windows.Forms.Button UpdateBtn;
+        private System.Windows.Forms.TextBox IDnoTB;
+        private System.Windows.Forms.Button DeleteBtn;
+        private System.Windows.Forms.TextBox PwdTB;
+        private System.Windows.Forms.Button ClearBtn;
+        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.Label label2;
+        private System.Windows.Forms.Label label3;
+        private System.Windows.Forms.Label label4;
     }
 }

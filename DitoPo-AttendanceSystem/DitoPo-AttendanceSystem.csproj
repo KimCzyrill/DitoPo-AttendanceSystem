@@ -92,12 +92,6 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="AddEmployee.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="AddEmployee.Designer.cs">
-      <DependentUpon>AddEmployee.cs</DependentUpon>
-    </Compile>
     <Compile Include="AdminDashboard.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -116,18 +110,6 @@
     <Compile Include="AdmintrationForm.Designer.cs">
       <DependentUpon>AdmintrationForm.cs</DependentUpon>
     </Compile>
-    <Compile Include="DelEmployee.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="DelEmployee.Designer.cs">
-      <DependentUpon>DelEmployee.cs</DependentUpon>
-    </Compile>
-    <Compile Include="EditEmployee.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="EditEmployee.Designer.cs">
-      <DependentUpon>EditEmployee.cs</DependentUpon>
-    </Compile>
     <Compile Include="LogIn.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -142,9 +124,6 @@
     <Compile Include="Registration.Designer.cs">
       <DependentUpon>Registration.cs</DependentUpon>
     </Compile>
-    <EmbeddedResource Include="AddEmployee.resx">
-      <DependentUpon>AddEmployee.cs</DependentUpon>
-    </EmbeddedResource>
     <EmbeddedResource Include="AdminDashboard.resx">
       <DependentUpon>AdminDashboard.cs</DependentUpon>
     </EmbeddedResource>
@@ -153,9 +132,6 @@
     </EmbeddedResource>
     <EmbeddedResource Include="AdmintrationForm.resx">
       <DependentUpon>AdmintrationForm.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="EditEmployee.resx">
-      <DependentUpon>EditEmployee.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="LogIn.resx">
       <DependentUpon>LogIn.cs</DependentUpon>
