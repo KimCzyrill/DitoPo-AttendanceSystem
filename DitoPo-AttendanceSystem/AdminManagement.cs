@@ -151,7 +151,7 @@ namespace DitoPo_AttendanceSystem
                     }
                 }
                 MessageBox.Show(
-                    "Student successfully added.",
+                    "Employee successfully added.",
                     "Insert Successful",
                     MessageBoxButtons.OK,
                     MessageBoxIcon.Information
@@ -175,8 +175,8 @@ namespace DitoPo_AttendanceSystem
             if (selectedEmp == -1)
             {
                 MessageBox.Show(
-                "Please select a student from the table first.",
-                "No Student Selected",
+                "Please select a employee from the table first.",
+                "No Employee Selected",
                 MessageBoxButtons.OK,
                 MessageBoxIcon.Warning
                 );
@@ -210,7 +210,7 @@ namespace DitoPo_AttendanceSystem
                     }
                 }
                 MessageBox.Show(
-                    "Student successfully updated.",
+                    "Employee successfully updated.",
                     "Edit Successful",
                     MessageBoxButtons.OK,
                     MessageBoxIcon.Information
@@ -263,7 +263,7 @@ namespace DitoPo_AttendanceSystem
                     using (MySqlCommand cmd =
                     new MySqlCommand(query, conn))
                     {
-                        cmd.Parameters.AddWithValue("@id", selectedEmp);
+                        cmd.Parameters.AddWithValue("@teacher_id", selectedEmp);
                         cmd.ExecuteNonQuery();
                     }
                 }
@@ -280,7 +280,7 @@ namespace DitoPo_AttendanceSystem
             catch (Exception ex)
             {
                 MessageBox.Show(
-                    "Unable to delete student.\n\n" + ex.Message,
+                    "Unable to delete Employee.\n\n" + ex.Message,
                     "Delete Error",
                     MessageBoxButtons.OK,
                     MessageBoxIcon.Error

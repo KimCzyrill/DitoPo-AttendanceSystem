@@ -64,9 +64,12 @@
             // 
             // EmpGridView
             // 
+            this.EmpGridView.AllowUserToAddRows = false;
+            this.EmpGridView.AllowUserToDeleteRows = false;
             this.EmpGridView.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.EmpGridView.Location = new System.Drawing.Point(43, 71);
             this.EmpGridView.Name = "EmpGridView";
+            this.EmpGridView.ReadOnly = true;
             this.EmpGridView.Size = new System.Drawing.Size(613, 150);
             this.EmpGridView.TabIndex = 2;
             this.EmpGridView.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.EmpGridView_CellClick);
