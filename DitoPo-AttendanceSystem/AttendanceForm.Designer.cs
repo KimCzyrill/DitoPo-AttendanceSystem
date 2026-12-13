@@ -28,49 +28,49 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.StudentListdgv = new System.Windows.Forms.DataGridView();
-            this.SaveBtn = new System.Windows.Forms.Button();
-            ((System.ComponentModel.ISupportInitialize)(this.StudentListdgv)).BeginInit();
+            this.dgvStudentList = new System.Windows.Forms.DataGridView();
+            this.SRBtn = new System.Windows.Forms.Button();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvStudentList)).BeginInit();
             this.SuspendLayout();
             // 
-            // StudentListdgv
+            // dgvStudentList
             // 
-            this.StudentListdgv.AllowUserToAddRows = false;
-            this.StudentListdgv.AllowUserToDeleteRows = false;
-            this.StudentListdgv.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.StudentListdgv.Location = new System.Drawing.Point(22, 109);
-            this.StudentListdgv.Name = "StudentListdgv";
-            this.StudentListdgv.ReadOnly = true;
-            this.StudentListdgv.Size = new System.Drawing.Size(756, 372);
-            this.StudentListdgv.TabIndex = 0;
+            this.dgvStudentList.AllowUserToAddRows = false;
+            this.dgvStudentList.AllowUserToDeleteRows = false;
+            this.dgvStudentList.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dgvStudentList.Location = new System.Drawing.Point(29, 122);
+            this.dgvStudentList.Name = "dgvStudentList";
+            this.dgvStudentList.ReadOnly = true;
+            this.dgvStudentList.Size = new System.Drawing.Size(740, 302);
+            this.dgvStudentList.TabIndex = 0;
             // 
-            // SaveBtn
+            // SRBtn
             // 
-            this.SaveBtn.Location = new System.Drawing.Point(658, 72);
-            this.SaveBtn.Name = "SaveBtn";
-            this.SaveBtn.Size = new System.Drawing.Size(75, 23);
-            this.SaveBtn.TabIndex = 1;
-            this.SaveBtn.Text = "Save";
-            this.SaveBtn.UseVisualStyleBackColor = true;
-            this.SaveBtn.Click += new System.EventHandler(this.SaveBtn_Click);
+            this.SRBtn.Location = new System.Drawing.Point(684, 83);
+            this.SRBtn.Name = "SRBtn";
+            this.SRBtn.Size = new System.Drawing.Size(75, 23);
+            this.SRBtn.TabIndex = 1;
+            this.SRBtn.Text = "Save";
+            this.SRBtn.UseVisualStyleBackColor = true;
+            this.SRBtn.Click += new System.EventHandler(this.SRBtn_Click);
             // 
             // AttendanceForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 508);
-            this.Controls.Add(this.SaveBtn);
-            this.Controls.Add(this.StudentListdgv);
+            this.ClientSize = new System.Drawing.Size(800, 450);
+            this.Controls.Add(this.SRBtn);
+            this.Controls.Add(this.dgvStudentList);
             this.Name = "AttendanceForm";
             this.Text = "AttendanceForm";
-            ((System.ComponentModel.ISupportInitialize)(this.StudentListdgv)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvStudentList)).EndInit();
             this.ResumeLayout(false);
 
         }
 
         #endregion
 
-        private System.Windows.Forms.DataGridView StudentListdgv;
-        private System.Windows.Forms.Button SaveBtn;
+        private System.Windows.Forms.DataGridView dgvStudentList;
+        private System.Windows.Forms.Button SRBtn;
     }
 }
