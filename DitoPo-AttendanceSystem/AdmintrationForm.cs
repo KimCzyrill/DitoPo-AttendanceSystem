@@ -37,7 +37,7 @@ namespace DitoPo_AttendanceSystem
             Palnav.Height = DashBoardBtn.Height;
             Palnav.Top = DashBoardBtn.Top;
             Palnav.Left = DashBoardBtn.Left;
-            Palnav.BackColor = Color.FromArgb(46, 51, 73);
+            Palnav.BackColor = Color.FromArgb(255, 241, 243, 224);
 
             //Dashboard
             TitleLbl.Text = "Dashboard";
@@ -54,7 +54,7 @@ namespace DitoPo_AttendanceSystem
             Palnav.Height = ManagementBtn.Height;
             Palnav.Top = ManagementBtn.Top;
             Palnav.Left = ManagementBtn.Left;
-            Palnav.BackColor = Color.FromArgb(46, 51, 73);
+            Palnav.BackColor = Color.FromArgb(255, 241, 243, 224);
 
             //Management
             TitleLbl.Text = "Management";
@@ -67,12 +67,18 @@ namespace DitoPo_AttendanceSystem
 
         private void DashBoardBtn_Leave(object sender, EventArgs e)
         {
-            DashBoardBtn.BackColor = Color.FromArgb(24, 30, 54);
+            DashBoardBtn.BackColor = Color.FromArgb(255, 241, 243, 224);
         }
 
         private void ManagementBtn_Leave(object sender, EventArgs e)
         {
-            ManagementBtn.BackColor = Color.FromArgb(24, 30, 54);
+            ManagementBtn.BackColor = Color.FromArgb(255, 241, 243, 224);
+        }
+
+        private void LogOutBtn_Click(object sender, EventArgs e)
+        {
+            LogOutBtn.BackColor = Color.FromArgb(128, 255, 0, 0);
+            this.Close();
         }
     }
 }

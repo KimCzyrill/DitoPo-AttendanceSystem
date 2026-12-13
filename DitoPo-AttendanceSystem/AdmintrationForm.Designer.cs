@@ -37,9 +37,9 @@
             this.panel2 = new System.Windows.Forms.Panel();
             this.Palnav = new System.Windows.Forms.Panel();
             this.label1 = new System.Windows.Forms.Label();
-            this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.PnlFromLoader = new System.Windows.Forms.Panel();
             this.TitleLbl = new System.Windows.Forms.Label();
+            this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.panel1.SuspendLayout();
             this.panel2.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
@@ -62,7 +62,7 @@
             // 
             // LogOutBtn
             // 
-            this.LogOutBtn.BackColor = System.Drawing.Color.Maroon;
+            this.LogOutBtn.BackColor = System.Drawing.Color.Transparent;
             this.LogOutBtn.Dock = System.Windows.Forms.DockStyle.Bottom;
             this.LogOutBtn.FlatAppearance.BorderSize = 0;
             this.LogOutBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -74,6 +74,7 @@
             this.LogOutBtn.TabIndex = 1;
             this.LogOutBtn.Text = "Log out";
             this.LogOutBtn.UseVisualStyleBackColor = false;
+            this.LogOutBtn.Click += new System.EventHandler(this.LogOutBtn_Click);
             // 
             // Profilebtn
             // 
@@ -163,15 +164,6 @@
             this.label1.TabIndex = 1;
             this.label1.Text = "Username";
             // 
-            // pictureBox1
-            // 
-            this.pictureBox1.Location = new System.Drawing.Point(57, 23);
-            this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(63, 63);
-            this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pictureBox1.TabIndex = 0;
-            this.pictureBox1.TabStop = false;
-            // 
             // PnlFromLoader
             // 
             this.PnlFromLoader.Dock = System.Windows.Forms.DockStyle.Bottom;
@@ -188,6 +180,14 @@
             this.TitleLbl.Name = "TitleLbl";
             this.TitleLbl.Size = new System.Drawing.Size(0, 20);
             this.TitleLbl.TabIndex = 2;
+            // 
+            // pictureBox1
+            // 
+            this.pictureBox1.Location = new System.Drawing.Point(57, 23);
+            this.pictureBox1.Name = "pictureBox1";
+            this.pictureBox1.Size = new System.Drawing.Size(63, 63);
+            this.pictureBox1.TabIndex = 0;
+            this.pictureBox1.TabStop = false;
             // 
             // AdmintrationForm
             // 

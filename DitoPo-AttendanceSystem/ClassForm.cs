@@ -339,6 +339,10 @@ namespace DitoPo_AttendanceSystem
      
             SectionTB.Text = row.Cells["section"].Value?.ToString() ?? "";
 
+            AttendanceForm attendanceForm = new AttendanceForm(selectedClass);
+            attendanceForm.Show();
+
+
         }
     }
 }
