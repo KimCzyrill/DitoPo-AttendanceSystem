@@ -21,5 +21,11 @@ namespace DitoPo_AttendanceSystem
         {
 
         }
+
+        private void classBtn_Click(object sender, EventArgs e)
+        {
+            ClassForm classForm = new ClassForm();
+            classForm.Show();
+        }
     }
 }

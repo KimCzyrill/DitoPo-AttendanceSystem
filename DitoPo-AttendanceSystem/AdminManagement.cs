@@ -65,74 +65,8 @@ namespace DitoPo_AttendanceSystem
             }
         }
 
-        private bool ValidateFields()
-        {
-
-            if (string.IsNullOrWhiteSpace(FnameTB.Text))
-            {
-                MessageBox.Show(
-                    "Please enter the Employee's name.",
-                    "Validation",
-                    MessageBoxButtons.OK,
-                    MessageBoxIcon.Warning
-                );
-                FnameTB.Focus();
-                return false;
-            }
-
-            if (string.IsNullOrWhiteSpace(LnameTB.Text))
-            {
-                MessageBox.Show(
-                    "Please enter the Employee's last name.",
-                    "Validation",
-                    MessageBoxButtons.OK,
-                    MessageBoxIcon.Warning
-                );
-                LnameTB.Focus();
-                return false;
-            }
-
-            if (string.IsNullOrWhiteSpace(IDnoTB.Text))
-            {
-                MessageBox.Show(
-                    "Please enter the Employee's ID number.",
-                    "Validation",
-                    MessageBoxButtons.OK,
-                    MessageBoxIcon.Warning
-                );
-                IDnoTB.Focus();
-                return false;
-            }
-
-            if(string.IsNullOrEmpty(PwdTB.Text))
-            {
-                MessageBox.Show(
-                    "Please enter the Employee's password.",
-                    "Validation",
-                    MessageBoxButtons.OK,
-                    MessageBoxIcon.Warning
-                );
-                PwdTB.Focus();
-                return false;
-            }
-
-            return true;
-        }
-        private void ClearField()
-        {
-            FnameTB.Text = "";
-            LnameTB.Text = "";
-            IDnoTB.Text = "";
-            PwdTB.Text = "";
-        }
-
         private void InsertBtn_Click(object sender, EventArgs e)
         {
-            if (!ValidateFields())
-            {
-                return;
-            }
-
             try
             {
                 using (MySqlConnection conn = new MySqlConnection(connectionString))
@@ -167,6 +101,11 @@ namespace DitoPo_AttendanceSystem
                     MessageBoxButtons.OK,
                     MessageBoxIcon.Error
                 );
+            }
+
+            if (!ValidateFields())
+            {
+                return;
             }
         }
 
@@ -227,6 +166,8 @@ namespace DitoPo_AttendanceSystem
                     MessageBoxIcon.Error
                 );
             }
+
+         
         }
 
         private void DeleteBtn_Click(object sender, EventArgs e)
@@ -324,5 +265,68 @@ namespace DitoPo_AttendanceSystem
         {
             ClearField();
         }
+
+        private bool ValidateFields()
+        {
+
+            if (string.IsNullOrWhiteSpace(FnameTB.Text))
+            {
+                MessageBox.Show(
+                    "Please enter the Employee's name.",
+                    "Validation",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Warning
+                );
+                FnameTB.Focus();
+                return false;
+            }
+
+            if (string.IsNullOrWhiteSpace(LnameTB.Text))
+            {
+                MessageBox.Show(
+                    "Please enter the Employee's last name.",
+                    "Validation",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Warning
+                );
+                LnameTB.Focus();
+                return false;
+            }
+
+            if (string.IsNullOrWhiteSpace(IDnoTB.Text))
+            {
+                MessageBox.Show(
+                    "Please enter the Employee's ID number.",
+                    "Validation",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Warning
+                );
+                IDnoTB.Focus();
+                return false;
+            }
+
+            if (string.IsNullOrEmpty(PwdTB.Text))
+            {
+                MessageBox.Show(
+                    "Please enter the Employee's password.",
+                    "Validation",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Warning
+                );
+                PwdTB.Focus();
+                return false;
+            }
+
+            return true;
+        }
+
+        private void ClearField()
+        {
+            FnameTB.Text = "";
+            LnameTB.Text = "";
+            IDnoTB.Text = "";
+            PwdTB.Text = "";
+        }
+
     }
 }
