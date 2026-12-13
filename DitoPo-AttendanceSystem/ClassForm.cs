@@ -54,7 +54,12 @@ namespace DitoPo_AttendanceSystem
                     ClassGridView.Columns["section"].HeaderText = "Section";
 
 
-
+                DataGridViewButtonColumn btn = new DataGridViewButtonColumn();
+                btn.HeaderText = "Action";
+                btn.Text = "Click to Me!";
+                btn.Name = "btn";
+                btn.UseColumnTextForButtonValue = true;
+                ClassGridView.Columns.Add(btn);
 
 
                 ClassGridView.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
