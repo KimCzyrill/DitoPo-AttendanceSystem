@@ -28,7 +28,6 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(AdmintrationForm));
             this.panel1 = new System.Windows.Forms.Panel();
             this.LogOutBtn = new System.Windows.Forms.Button();
             this.Profilebtn = new System.Windows.Forms.Button();
@@ -38,12 +37,8 @@
             this.panel2 = new System.Windows.Forms.Panel();
             this.Palnav = new System.Windows.Forms.Panel();
             this.label1 = new System.Windows.Forms.Label();
-            this.pictureBox1 = new System.Windows.Forms.PictureBox();
-            this.PnlFromLoader = new System.Windows.Forms.Panel();
-            this.TitleLbl = new System.Windows.Forms.Label();
             this.panel1.SuspendLayout();
             this.panel2.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.SuspendLayout();
             // 
             // panel1
@@ -137,7 +132,6 @@
             // 
             // panel2
             // 
-            this.panel2.Controls.Add(this.pictureBox1);
             this.panel2.Controls.Add(this.Palnav);
             this.panel2.Controls.Add(this.label1);
             this.panel2.Dock = System.Windows.Forms.DockStyle.Top;
@@ -165,49 +159,19 @@
             this.label1.TabIndex = 1;
             this.label1.Text = "Username";
             // 
-            // pictureBox1
-            // 
-            this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
-            this.pictureBox1.Location = new System.Drawing.Point(32, 3);
-            this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(117, 96);
-            this.pictureBox1.TabIndex = 0;
-            this.pictureBox1.TabStop = false;
-            // 
-            // PnlFromLoader
-            // 
-            this.PnlFromLoader.Dock = System.Windows.Forms.DockStyle.Bottom;
-            this.PnlFromLoader.Location = new System.Drawing.Point(186, 73);
-            this.PnlFromLoader.Name = "PnlFromLoader";
-            this.PnlFromLoader.Size = new System.Drawing.Size(749, 465);
-            this.PnlFromLoader.TabIndex = 1;
-            // 
-            // TitleLbl
-            // 
-            this.TitleLbl.AutoSize = true;
-            this.TitleLbl.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.TitleLbl.Location = new System.Drawing.Point(207, 23);
-            this.TitleLbl.Name = "TitleLbl";
-            this.TitleLbl.Size = new System.Drawing.Size(0, 20);
-            this.TitleLbl.TabIndex = 2;
-            // 
             // AdmintrationForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.White;
             this.ClientSize = new System.Drawing.Size(935, 538);
-            this.Controls.Add(this.TitleLbl);
-            this.Controls.Add(this.PnlFromLoader);
             this.Controls.Add(this.panel1);
             this.Location = new System.Drawing.Point(66, 22);
             this.Name = "AdmintrationForm";
             this.panel1.ResumeLayout(false);
             this.panel2.ResumeLayout(false);
             this.panel2.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.ResumeLayout(false);
-            this.PerformLayout();
 
         }
 
@@ -215,7 +179,6 @@
 
         private System.Windows.Forms.Panel panel1;
         private System.Windows.Forms.Panel panel2;
-        private System.Windows.Forms.PictureBox pictureBox1;
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Button DashBoardBtn;
         private System.Windows.Forms.Button ManagementBtn;
@@ -223,7 +186,5 @@
         private System.Windows.Forms.Button LogOutBtn;
         private System.Windows.Forms.Panel Palnav;
         private System.Windows.Forms.Button Profilebtn;
-        private System.Windows.Forms.Panel PnlFromLoader;
-        private System.Windows.Forms.Label TitleLbl;
     }
 }
