@@ -33,7 +33,7 @@ namespace DitoPo_AttendanceSystem
         {
             AdminManagement adminManagement = new AdminManagement();
             adminManagement.Show();
-            this.Hide();
+            this.Close();
         }
 
         private void DashBoardBtn_Leave(object sender, EventArgs e)
@@ -48,7 +48,6 @@ namespace DitoPo_AttendanceSystem
 
         private void LogOutBtn_Click(object sender, EventArgs e)
         {
-            LogOutBtn.BackColor = Color.FromArgb(128, 255, 0, 0);
             this.Close();
         }
     }

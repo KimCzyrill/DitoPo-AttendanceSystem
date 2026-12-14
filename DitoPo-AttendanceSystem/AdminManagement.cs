@@ -328,5 +328,16 @@ namespace DitoPo_AttendanceSystem
             PwdTB.Text = "";
         }
 
+        private void LogOutBtn_Click(object sender, EventArgs e)
+        {
+            this.Close();
+        }
+
+        private void DashBoardBtn_Click(object sender, EventArgs e)
+        {
+            AdmintrationForm admintrationForm = new AdmintrationForm();
+            admintrationForm.Show();
+            this.Close();
+        }
     }
 }

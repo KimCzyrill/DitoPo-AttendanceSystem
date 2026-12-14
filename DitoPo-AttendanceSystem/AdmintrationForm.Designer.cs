@@ -116,6 +116,7 @@
             // 
             // DashBoardBtn
             // 
+            this.DashBoardBtn.BackColor = System.Drawing.Color.DarkSeaGreen;
             this.DashBoardBtn.Dock = System.Windows.Forms.DockStyle.Top;
             this.DashBoardBtn.FlatAppearance.BorderSize = 0;
             this.DashBoardBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -126,7 +127,7 @@
             this.DashBoardBtn.Size = new System.Drawing.Size(186, 42);
             this.DashBoardBtn.TabIndex = 1;
             this.DashBoardBtn.Text = "Dashboard";
-            this.DashBoardBtn.UseVisualStyleBackColor = true;
+            this.DashBoardBtn.UseVisualStyleBackColor = false;
             this.DashBoardBtn.Click += new System.EventHandler(this.DashBoardBtn_Click);
             this.DashBoardBtn.Leave += new System.EventHandler(this.DashBoardBtn_Leave);
             // 
