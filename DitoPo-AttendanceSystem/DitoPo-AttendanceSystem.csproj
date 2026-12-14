@@ -214,5 +214,8 @@
   <ItemGroup>
     <None Include="Properties\wave.png" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Weving hands.png" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

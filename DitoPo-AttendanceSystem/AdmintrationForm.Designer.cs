@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(AdmintrationForm));
             this.panel1 = new System.Windows.Forms.Panel();
             this.LogOutBtn = new System.Windows.Forms.Button();
             this.Profilebtn = new System.Windows.Forms.Button();
@@ -37,12 +38,13 @@
             this.panel2 = new System.Windows.Forms.Panel();
             this.Palnav = new System.Windows.Forms.Panel();
             this.label1 = new System.Windows.Forms.Label();
+            this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.PnlFromLoader = new System.Windows.Forms.Panel();
             this.TitleLbl = new System.Windows.Forms.Label();
-            this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.panel1.SuspendLayout();
             this.panel2.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
+            this.PnlFromLoader.SuspendLayout();
             this.SuspendLayout();
             // 
             // panel1
@@ -138,7 +140,6 @@
             // 
             this.panel2.Controls.Add(this.Palnav);
             this.panel2.Controls.Add(this.label1);
-            this.panel2.Controls.Add(this.pictureBox1);
             this.panel2.Dock = System.Windows.Forms.DockStyle.Top;
             this.panel2.Location = new System.Drawing.Point(0, 0);
             this.panel2.Name = "panel2";
@@ -164,8 +165,18 @@
             this.label1.TabIndex = 1;
             this.label1.Text = "Username";
             // 
+            // pictureBox1
+            // 
+            this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
+            this.pictureBox1.Location = new System.Drawing.Point(279, 3);
+            this.pictureBox1.Name = "pictureBox1";
+            this.pictureBox1.Size = new System.Drawing.Size(336, 393);
+            this.pictureBox1.TabIndex = 0;
+            this.pictureBox1.TabStop = false;
+            // 
             // PnlFromLoader
             // 
+            this.PnlFromLoader.Controls.Add(this.pictureBox1);
             this.PnlFromLoader.Dock = System.Windows.Forms.DockStyle.Bottom;
             this.PnlFromLoader.Location = new System.Drawing.Point(186, 73);
             this.PnlFromLoader.Name = "PnlFromLoader";
@@ -180,14 +191,6 @@
             this.TitleLbl.Name = "TitleLbl";
             this.TitleLbl.Size = new System.Drawing.Size(0, 20);
             this.TitleLbl.TabIndex = 2;
-            // 
-            // pictureBox1
-            // 
-            this.pictureBox1.Location = new System.Drawing.Point(57, 23);
-            this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(63, 63);
-            this.pictureBox1.TabIndex = 0;
-            this.pictureBox1.TabStop = false;
             // 
             // AdmintrationForm
             // 
@@ -204,6 +207,7 @@
             this.panel2.ResumeLayout(false);
             this.panel2.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
+            this.PnlFromLoader.ResumeLayout(false);
             this.ResumeLayout(false);
             this.PerformLayout();
 
