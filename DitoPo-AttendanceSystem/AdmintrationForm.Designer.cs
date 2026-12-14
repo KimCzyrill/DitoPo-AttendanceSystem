@@ -44,7 +44,6 @@
             this.panel1.SuspendLayout();
             this.panel2.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
-            this.PnlFromLoader.SuspendLayout();
             this.SuspendLayout();
             // 
             // panel1
@@ -138,6 +137,7 @@
             // 
             // panel2
             // 
+            this.panel2.Controls.Add(this.pictureBox1);
             this.panel2.Controls.Add(this.Palnav);
             this.panel2.Controls.Add(this.label1);
             this.panel2.Dock = System.Windows.Forms.DockStyle.Top;
@@ -168,15 +168,14 @@
             // pictureBox1
             // 
             this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
-            this.pictureBox1.Location = new System.Drawing.Point(279, 3);
+            this.pictureBox1.Location = new System.Drawing.Point(32, 3);
             this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(336, 393);
+            this.pictureBox1.Size = new System.Drawing.Size(117, 96);
             this.pictureBox1.TabIndex = 0;
             this.pictureBox1.TabStop = false;
             // 
             // PnlFromLoader
             // 
-            this.PnlFromLoader.Controls.Add(this.pictureBox1);
             this.PnlFromLoader.Dock = System.Windows.Forms.DockStyle.Bottom;
             this.PnlFromLoader.Location = new System.Drawing.Point(186, 73);
             this.PnlFromLoader.Name = "PnlFromLoader";
@@ -207,7 +206,6 @@
             this.panel2.ResumeLayout(false);
             this.panel2.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
-            this.PnlFromLoader.ResumeLayout(false);
             this.ResumeLayout(false);
             this.PerformLayout();
 
