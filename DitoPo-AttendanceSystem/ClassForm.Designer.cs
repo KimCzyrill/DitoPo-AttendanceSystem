@@ -56,10 +56,10 @@
             this.ClassGridView.AllowUserToAddRows = false;
             this.ClassGridView.AllowUserToDeleteRows = false;
             this.ClassGridView.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.ClassGridView.Location = new System.Drawing.Point(16, 85);
+            this.ClassGridView.Location = new System.Drawing.Point(45, 53);
             this.ClassGridView.Name = "ClassGridView";
             this.ClassGridView.ReadOnly = true;
-            this.ClassGridView.Size = new System.Drawing.Size(572, 263);
+            this.ClassGridView.Size = new System.Drawing.Size(538, 263);
             this.ClassGridView.TabIndex = 1;
             this.ClassGridView.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.ClassGridView_CellClick);
             // 

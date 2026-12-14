@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
             this.SearchTB = new System.Windows.Forms.TextBox();
             this.SearchBtn = new System.Windows.Forms.Button();
             this.EmpGridView = new System.Windows.Forms.DataGridView();
@@ -66,24 +67,36 @@
             // 
             this.EmpGridView.AllowUserToAddRows = false;
             this.EmpGridView.AllowUserToDeleteRows = false;
+            this.EmpGridView.BackgroundColor = System.Drawing.SystemColors.ControlLight;
+            this.EmpGridView.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            this.EmpGridView.ColumnHeadersBorderStyle = System.Windows.Forms.DataGridViewHeaderBorderStyle.Single;
+            dataGridViewCellStyle1.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle1.BackColor = System.Drawing.SystemColors.InactiveBorder;
+            dataGridViewCellStyle1.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle1.ForeColor = System.Drawing.Color.Black;
+            dataGridViewCellStyle1.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle1.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle1.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.EmpGridView.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
             this.EmpGridView.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.EmpGridView.GridColor = System.Drawing.Color.OliveDrab;
             this.EmpGridView.Location = new System.Drawing.Point(43, 71);
             this.EmpGridView.Name = "EmpGridView";
             this.EmpGridView.ReadOnly = true;
-            this.EmpGridView.Size = new System.Drawing.Size(613, 150);
+            this.EmpGridView.Size = new System.Drawing.Size(613, 246);
             this.EmpGridView.TabIndex = 2;
             this.EmpGridView.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.EmpGridView_CellClick);
             // 
             // FnameTB
             // 
-            this.FnameTB.Location = new System.Drawing.Point(43, 309);
+            this.FnameTB.Location = new System.Drawing.Point(57, 359);
             this.FnameTB.Name = "FnameTB";
             this.FnameTB.Size = new System.Drawing.Size(242, 20);
             this.FnameTB.TabIndex = 0;
             // 
             // InsertBtn
             // 
-            this.InsertBtn.Location = new System.Drawing.Point(581, 281);
+            this.InsertBtn.Location = new System.Drawing.Point(581, 356);
             this.InsertBtn.Name = "InsertBtn";
             this.InsertBtn.Size = new System.Drawing.Size(75, 23);
             this.InsertBtn.TabIndex = 1;
@@ -93,14 +106,14 @@
             // 
             // LnameTB
             // 
-            this.LnameTB.Location = new System.Drawing.Point(311, 309);
+            this.LnameTB.Location = new System.Drawing.Point(325, 359);
             this.LnameTB.Name = "LnameTB";
             this.LnameTB.Size = new System.Drawing.Size(242, 20);
             this.LnameTB.TabIndex = 0;
             // 
             // UpdateBtn
             // 
-            this.UpdateBtn.Location = new System.Drawing.Point(581, 307);
+            this.UpdateBtn.Location = new System.Drawing.Point(581, 382);
             this.UpdateBtn.Name = "UpdateBtn";
             this.UpdateBtn.Size = new System.Drawing.Size(75, 23);
             this.UpdateBtn.TabIndex = 1;
@@ -110,14 +123,14 @@
             // 
             // IDnoTB
             // 
-            this.IDnoTB.Location = new System.Drawing.Point(43, 361);
+            this.IDnoTB.Location = new System.Drawing.Point(57, 411);
             this.IDnoTB.Name = "IDnoTB";
             this.IDnoTB.Size = new System.Drawing.Size(242, 20);
             this.IDnoTB.TabIndex = 0;
             // 
             // DeleteBtn
             // 
-            this.DeleteBtn.Location = new System.Drawing.Point(581, 333);
+            this.DeleteBtn.Location = new System.Drawing.Point(581, 408);
             this.DeleteBtn.Name = "DeleteBtn";
             this.DeleteBtn.Size = new System.Drawing.Size(75, 23);
             this.DeleteBtn.TabIndex = 1;
@@ -127,14 +140,14 @@
             // 
             // PwdTB
             // 
-            this.PwdTB.Location = new System.Drawing.Point(311, 361);
+            this.PwdTB.Location = new System.Drawing.Point(325, 411);
             this.PwdTB.Name = "PwdTB";
             this.PwdTB.Size = new System.Drawing.Size(242, 20);
             this.PwdTB.TabIndex = 0;
             // 
             // ClearBtn
             // 
-            this.ClearBtn.Location = new System.Drawing.Point(581, 359);
+            this.ClearBtn.Location = new System.Drawing.Point(581, 434);
             this.ClearBtn.Name = "ClearBtn";
             this.ClearBtn.Size = new System.Drawing.Size(75, 23);
             this.ClearBtn.TabIndex = 1;
@@ -145,7 +158,7 @@
             // label1
             // 
             this.label1.AutoSize = true;
-            this.label1.Location = new System.Drawing.Point(40, 293);
+            this.label1.Location = new System.Drawing.Point(54, 343);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(55, 13);
             this.label1.TabIndex = 3;
@@ -154,7 +167,7 @@
             // label2
             // 
             this.label2.AutoSize = true;
-            this.label2.Location = new System.Drawing.Point(308, 293);
+            this.label2.Location = new System.Drawing.Point(322, 343);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(56, 13);
             this.label2.TabIndex = 3;
@@ -163,7 +176,7 @@
             // label3
             // 
             this.label3.AutoSize = true;
-            this.label3.Location = new System.Drawing.Point(40, 345);
+            this.label3.Location = new System.Drawing.Point(54, 395);
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(56, 13);
             this.label3.TabIndex = 3;
@@ -172,7 +185,7 @@
             // label4
             // 
             this.label4.AutoSize = true;
-            this.label4.Location = new System.Drawing.Point(308, 345);
+            this.label4.Location = new System.Drawing.Point(322, 395);
             this.label4.Name = "label4";
             this.label4.Size = new System.Drawing.Size(53, 13);
             this.label4.TabIndex = 3;
@@ -182,6 +195,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.BackColor = System.Drawing.Color.White;
             this.ClientSize = new System.Drawing.Size(722, 477);
             this.ControlBox = false;
             this.Controls.Add(this.label4);

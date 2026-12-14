@@ -279,7 +279,15 @@ namespace DitoPo_AttendanceSystem
 
         private void classViewGrid_CellClick(object sender, DataGridViewCellEventArgs e)
         {
-                
+            if (e.RowIndex < 0) return;
+
+            object value = dgvStudentList.Rows[e.RowIndex].Cells["class_id"].Value;
+            if (value == null || value == DBNull.Value) return;
+
+            int classId = Convert.ToInt32(value);
+
+            SubjectCb.SelectedValue = classId;   // keep the combo in sync (Save uses it)
+            loadStudent(classId);
         }
     }
 }
