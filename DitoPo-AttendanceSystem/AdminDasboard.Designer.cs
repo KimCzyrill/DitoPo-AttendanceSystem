@@ -1,6 +1,6 @@
 ﻿namespace DitoPo_AttendanceSystem
 {
-    partial class AdmintrationForm
+    partial class AdminDasboard
     {
         /// <summary>
         /// Required designer variable.
@@ -54,7 +54,7 @@
             this.panel1.Location = new System.Drawing.Point(0, 0);
             this.panel1.Name = "panel1";
             this.panel1.Size = new System.Drawing.Size(186, 538);
-            this.panel1.TabIndex = 0;
+            this.panel1.TabIndex = 1;
             // 
             // LogOutBtn
             // 
@@ -111,8 +111,6 @@
             this.ManagementBtn.TabIndex = 1;
             this.ManagementBtn.Text = "Employee";
             this.ManagementBtn.UseVisualStyleBackColor = true;
-            this.ManagementBtn.Click += new System.EventHandler(this.ManagementBtn_Click);
-            this.ManagementBtn.Leave += new System.EventHandler(this.ManagementBtn_Leave);
             // 
             // DashBoardBtn
             // 
@@ -129,7 +127,6 @@
             this.DashBoardBtn.Text = "Dashboard";
             this.DashBoardBtn.UseVisualStyleBackColor = false;
             this.DashBoardBtn.Click += new System.EventHandler(this.DashBoardBtn_Click);
-            this.DashBoardBtn.Leave += new System.EventHandler(this.DashBoardBtn_Leave);
             // 
             // panel2
             // 
@@ -160,16 +157,14 @@
             this.label1.TabIndex = 1;
             this.label1.Text = "Username";
             // 
-            // AdmintrationForm
+            // AdminDasboard
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.Color.White;
             this.ClientSize = new System.Drawing.Size(935, 538);
             this.Controls.Add(this.panel1);
-            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedToolWindow;
-            this.Location = new System.Drawing.Point(66, 22);
-            this.Name = "AdmintrationForm";
+            this.Name = "AdminDasboard";
+            this.Text = "AdminDasboard";
             this.panel1.ResumeLayout(false);
             this.panel2.ResumeLayout(false);
             this.panel2.PerformLayout();
@@ -180,13 +175,13 @@
         #endregion
 
         private System.Windows.Forms.Panel panel1;
-        private System.Windows.Forms.Panel panel2;
-        private System.Windows.Forms.Label label1;
-        private System.Windows.Forms.Button DashBoardBtn;
-        private System.Windows.Forms.Button ManagementBtn;
-        private System.Windows.Forms.Button SettingBtn;
         private System.Windows.Forms.Button LogOutBtn;
-        private System.Windows.Forms.Panel Palnav;
         private System.Windows.Forms.Button Profilebtn;
+        private System.Windows.Forms.Button SettingBtn;
+        private System.Windows.Forms.Button ManagementBtn;
+        private System.Windows.Forms.Button DashBoardBtn;
+        private System.Windows.Forms.Panel panel2;
+        private System.Windows.Forms.Panel Palnav;
+        private System.Windows.Forms.Label label1;
     }
 }

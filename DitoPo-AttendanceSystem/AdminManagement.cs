@@ -335,8 +335,8 @@ namespace DitoPo_AttendanceSystem
 
         private void DashBoardBtn_Click(object sender, EventArgs e)
         {
-            AdmintrationForm admintrationForm = new AdmintrationForm();
-            admintrationForm.Show();
+            LogIn logIn = new LogIn();
+            logIn.Show();
             this.Close();
         }
     }

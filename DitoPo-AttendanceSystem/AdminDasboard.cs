@@ -7,47 +7,27 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
-using System.Runtime.InteropServices;
-using MySql.Data.MySqlClient;
 
 namespace DitoPo_AttendanceSystem
 {
-
-    public partial class AdmintrationForm : Form
+    public partial class AdminDasboard : Form
     {
-        string connectionString = "Server=127.0.0.1; Database=DitoPo_db; Uid=root; Pwd=;";
-        public AdmintrationForm()
+        public AdminDasboard()
         {
             InitializeComponent();
-       
         }
-
 
         private void DashBoardBtn_Click(object sender, EventArgs e)
-        {
-
-
-        }
-
-        private void ManagementBtn_Click(object sender, EventArgs e)
         {
             AdminManagement adminManagement = new AdminManagement();
             adminManagement.Show();
             this.Close();
         }
 
-        private void DashBoardBtn_Leave(object sender, EventArgs e)
-        {
-           
-        }
-
-        private void ManagementBtn_Leave(object sender, EventArgs e)
-        {
-          
-        }
-
         private void LogOutBtn_Click(object sender, EventArgs e)
         {
+            LogIn logIn = new LogIn();
+            logIn.Show();
             this.Close();
         }
     }
