@@ -171,9 +171,9 @@
             this.groupBox1.Controls.Add(this.SearchTB);
             this.groupBox1.Controls.Add(this.SearchBtn);
             this.groupBox1.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.groupBox1.Location = new System.Drawing.Point(210, 75);
+            this.groupBox1.Location = new System.Drawing.Point(210, 57);
             this.groupBox1.Name = "groupBox1";
-            this.groupBox1.Size = new System.Drawing.Size(713, 451);
+            this.groupBox1.Size = new System.Drawing.Size(713, 469);
             this.groupBox1.TabIndex = 9;
             this.groupBox1.TabStop = false;
             // 
@@ -182,10 +182,10 @@
             this.ClassListdgv.AllowUserToAddRows = false;
             this.ClassListdgv.AllowUserToDeleteRows = false;
             this.ClassListdgv.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.ClassListdgv.Location = new System.Drawing.Point(12, 50);
+            this.ClassListdgv.Location = new System.Drawing.Point(12, 68);
             this.ClassListdgv.Name = "ClassListdgv";
             this.ClassListdgv.ReadOnly = true;
-            this.ClassListdgv.Size = new System.Drawing.Size(677, 391);
+            this.ClassListdgv.Size = new System.Drawing.Size(677, 373);
             this.ClassListdgv.TabIndex = 2;
             // 
             // SearchTB

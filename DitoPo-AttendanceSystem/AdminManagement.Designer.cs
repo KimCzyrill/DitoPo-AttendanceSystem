@@ -411,9 +411,9 @@
             this.label6.Font = new System.Drawing.Font("Arial Rounded MT Bold", 20.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label6.Location = new System.Drawing.Point(208, 22);
             this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(143, 32);
+            this.label6.Size = new System.Drawing.Size(123, 32);
             this.label6.TabIndex = 5;
-            this.label6.Text = "Employee";
+            this.label6.Text = "Teacher";
             // 
             // groupBox1
             // 
