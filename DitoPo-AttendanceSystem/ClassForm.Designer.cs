@@ -220,6 +220,7 @@
             this.SearchBtn.TabIndex = 7;
             this.SearchBtn.Text = "SEARCH";
             this.SearchBtn.UseVisualStyleBackColor = false;
+            this.SearchBtn.Click += new System.EventHandler(this.SearchBtn_Click);
             // 
             // groupBox2
             // 

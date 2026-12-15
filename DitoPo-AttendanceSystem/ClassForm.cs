@@ -33,6 +33,7 @@ namespace DitoPo_AttendanceSystem
         {
             try
             {
+                DataTable dt = new DataTable();
                 using (MySqlConnection conn = new MySqlConnection(connectionString))
                 {
                     conn.Open();
@@ -41,38 +42,32 @@ namespace DitoPo_AttendanceSystem
                         "CONCAT(t.firstname, ' ', t.lastname) AS teacher " +
                         "FROM class c LEFT JOIN teacher t ON c.teacher_id = t.teacher_id " +
                         "ORDER BY c.class_id DESC";
-                    using (MySqlDataAdapter adapter = new MySqlDataAdapter(query, conn))
+                    using (MySqlCommand cmd = new MySqlCommand(query, conn))
                     {
-                        DataTable dt = new DataTable();
-                        adapter.Fill(dt);
-                        ClassGridView.DataSource = dt;
+                        cmd.Connection = conn;
+
+                        int EmployId;
+                        if(ListEmpCB.SelectedValue != null && int.TryParse(ListEmpCB.SelectedValue.ToString(), out EmployId) && EmployId > 0)
+                        {
+                            query += " WHERE c.teacher_id = @teacher_id";
+                            cmd.Parameters.AddWithValue("@teacher_id", EmployId);
+                        }
+
+                        if(!string.IsNullOrWhiteSpace(SearchBtn.Text))
+                        {
+                            query += " WHERE c.grade = @grade";
+                            cmd.Parameters.AddWithValue("@grade", GracdeCB.Text.Trim());
+                        }
+
+                        query += " ORDER BY c.class_id DESC";
+                        cmd.CommandText = query;
+
+                        using(MySqlDataAdapter adapter = new MySqlDataAdapter(cmd))
+                            adapter.Fill(dt);
+                       
                     }
                 }
-
-                if (ClassGridView.Columns.Contains("teacher_id"))
-                    ClassGridView.Columns["teacher_id"].Visible = false;
-
-
-
-                if (ClassGridView.Columns.Contains("subjectname"))
-                    ClassGridView.Columns["subjectname"].HeaderText = "Subject";
-
-                if (ClassGridView.Columns.Contains("class_id"))
-                    ClassGridView.Columns["class_id"].Visible = false;
-
-
-                if (ClassGridView.Columns.Contains("grade"))
-                    ClassGridView.Columns["grade"].HeaderText = "Grade";
-
-                if (ClassGridView.Columns.Contains("section"))
-                    ClassGridView.Columns["section"].HeaderText = "Section";
-
-
-                ClassGridView.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
-                ClassGridView.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-
-                ClassGridView.MultiSelect = false;
-
+                ClassGridView.DataSource = dt;
             }
             catch (Exception ex)
             {
@@ -92,9 +87,8 @@ namespace DitoPo_AttendanceSystem
                         "SELECT teacher_id, CONCAT(firstname, ' ', lastname) AS fullname " +
                         "FROM teacher ORDER BY lastname, firstname";
                     using (MySqlDataAdapter adapter = new MySqlDataAdapter(query, conn))
-                    {
                         adapter.Fill(dt);
-                    }
+                    
                 }
 
                 // First item = show everything
@@ -448,5 +442,11 @@ namespace DitoPo_AttendanceSystem
         {
             loadClass();
         }
+
+        private void SearchBtn_Click(object sender, EventArgs e)
+        {
+            loadClass();
+        }
     }
 }
+

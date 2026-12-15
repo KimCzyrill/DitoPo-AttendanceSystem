@@ -44,8 +44,9 @@ namespace DitoPo_AttendanceSystem
                             if (reader.HasRows)
                             {
                                 this.Hide();
-                                EmployeeForm employee = new EmployeeForm();
+                                EmployDashboard employee = new EmployDashboard();
                                 employee.Show();
+                        
                             }
                             else
                             {
