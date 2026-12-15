@@ -20,8 +20,7 @@ namespace DitoPo_AttendanceSystem
             InitializeComponent();
             LoadGrade();
             loadClass();
-            loadTeacher();
-            loadFilterTeacher();
+            LoadTeachers();
             ValidateField();
             ClearFeald();
 
@@ -41,71 +40,45 @@ namespace DitoPo_AttendanceSystem
                         "SELECT c.class_id, c.subjectname, c.grade, c.section, c.teacher_id, " +
                         "CONCAT(t.firstname, ' ', t.lastname) AS teacher " +
                         "FROM class c LEFT JOIN teacher t ON c.teacher_id = t.teacher_id " +
-                        "ORDER BY c.class_id DESC";
-                    using (MySqlCommand cmd = new MySqlCommand(query, conn))
+                        "WHERE 1=1 ";
+
+                    using (MySqlCommand cmd = new MySqlCommand())
                     {
                         cmd.Connection = conn;
 
-                        int EmployId;
-                        if(ListEmpCB.SelectedValue != null && int.TryParse(ListEmpCB.SelectedValue.ToString(), out EmployId) && EmployId > 0)
+                        if (!string.IsNullOrWhiteSpace(SearchTB.Text))
                         {
-                            query += " WHERE c.teacher_id = @teacher_id";
-                            cmd.Parameters.AddWithValue("@teacher_id", EmployId);
-                        }
-
-                        if(!string.IsNullOrWhiteSpace(SearchBtn.Text))
-                        {
-                            query += " WHERE c.grade = @grade";
-                            cmd.Parameters.AddWithValue("@grade", GracdeCB.Text.Trim());
+                            query += " AND (c.subjectname LIKE @search OR c.grade LIKE @search " +
+                                     "OR c.section LIKE @search OR t.firstname LIKE @search OR t.lastname LIKE @search) ";
+                            cmd.Parameters.AddWithValue("@search", "%" + SearchTB.Text.Trim() + "%");
                         }
 
                         query += " ORDER BY c.class_id DESC";
                         cmd.CommandText = query;
 
-                        using(MySqlDataAdapter adapter = new MySqlDataAdapter(cmd))
+                        using (MySqlDataAdapter adapter = new MySqlDataAdapter(cmd))
+                        {
                             adapter.Fill(dt);
-                       
+                        }
                     }
                 }
+
                 ClassGridView.DataSource = dt;
+
+                ClassGridView.Columns["class_id"].Visible = false;
+                ClassGridView.Columns["teacher_id"].Visible = false;
+                ClassGridView.Columns["subjectname"].HeaderText = "Subject";
+                ClassGridView.Columns["grade"].HeaderText = "Grade";
+                ClassGridView.Columns["section"].HeaderText = "Section";
+                ClassGridView.Columns["teacher"].HeaderText = "Teacher";
+
+                ClassGridView.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+                ClassGridView.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+                ClassGridView.MultiSelect = false;
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Error clearing fields: " + ex.Message);
-            }
-        }
-
-        private void loadFilterTeacher()
-        {
-            try
-            {
-                DataTable dt = new DataTable();
-                using (MySqlConnection conn = new MySqlConnection(connectionString))
-                {
-                    conn.Open();
-                    string query =
-                        "SELECT teacher_id, CONCAT(firstname, ' ', lastname) AS fullname " +
-                        "FROM teacher ORDER BY lastname, firstname";
-                    using (MySqlDataAdapter adapter = new MySqlDataAdapter(query, conn))
-                        adapter.Fill(dt);
-                    
-                }
-
-                // First item = show everything
-                DataRow all = dt.NewRow();
-                all["teacher_id"] = 0;
-                all["fullname"] = "All teachers";
-                dt.Rows.InsertAt(all, 0);
-
-                ListEmpCB.DisplayMember = "fullname";
-                ListEmpCB.ValueMember = "teacher_id";
-                ListEmpCB.DataSource = dt;
-                ListEmpCB.DropDownStyle = ComboBoxStyle.DropDownList;
-                ListEmpCB.SelectedIndex = 0;
-            }
-            catch (Exception ex)
-            {
-                MessageBox.Show("Unable to load teacher filter.\n\n" + ex.Message,"Database Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("Error loading classes:\n\n" + ex.Message);
             }
         }
 
@@ -173,79 +146,63 @@ namespace DitoPo_AttendanceSystem
             }
         }
 
-        private void loadTeacher()
+        private void LoadTeachers()
         {
             try
             {
-                object previous = ListEmpCB.SelectedValue;
-
                 DataTable dt = new DataTable();
-                using(MySqlConnection conn = new MySqlConnection(connectionString))
+                using (MySqlConnection conn = new MySqlConnection(connectionString))
                 {
                     conn.Open();
-                    string query = "SELECT teacher_id, CONCAT(firstname, ' ', lastname) AS fullname " +
-                "FROM teacher ORDER BY lastname, firstname";
-                    using(MySqlDataAdapter adapter = new MySqlDataAdapter(query, conn))
+                    string query =
+                        "SELECT teacher_id, CONCAT(firstname, ' ', lastname) AS fullname " +
+                        "FROM teacher ORDER BY lastname, firstname";
+                    using (MySqlDataAdapter adapter = new MySqlDataAdapter(query, conn))
+                    {
                         adapter.Fill(dt);
+                    }
                 }
 
+                ListEmpCB.DataSource = dt;
                 ListEmpCB.DisplayMember = "fullname";
                 ListEmpCB.ValueMember = "teacher_id";
-                ListEmpCB.DataSource = dt;
-                ListEmpCB.DropDownStyle = ComboBoxStyle.DropDown;
-
-                if (previous != null && previous != DBNull.Value)
-                    ListEmpCB.SelectedValue = previous;
-                else
-                    ListEmpCB.SelectedIndex = -1;
+                ListEmpCB.DropDownStyle = ComboBoxStyle.DropDownList;
+                ListEmpCB.SelectedIndex = -1;
             }
-
             catch (Exception ex)
             {
-
+                MessageBox.Show("Unable to load teachers:\n\n" + ex.Message);
             }
         }
 
         private void AddClassBtn_Click(object sender, EventArgs e)
         {
+            if (!ValidateField()) return;
+
             try
             {
                 using (MySqlConnection conn = new MySqlConnection(connectionString))
                 {
                     conn.Open();
                     string query =
-                        "INSERT INTO class (subjectname, grade, section) " +
-                        "VALUES (@subjectname, @grade, @section)";
+                        "INSERT INTO class (subjectname, grade, section, teacher_id) " +
+                        "VALUES (@subjectname, @grade, @section, @teacher_id)";
                     using (MySqlCommand cmd = new MySqlCommand(query, conn))
                     {
                         cmd.Parameters.AddWithValue("@subjectname", SubjectTB.Text.Trim());
                         cmd.Parameters.AddWithValue("@grade", GracdeCB.Text.Trim());
                         cmd.Parameters.AddWithValue("@section", SectionTB.Text.Trim());
+                        cmd.Parameters.AddWithValue("@teacher_id", ListEmpCB.SelectedValue);
                         cmd.ExecuteNonQuery();
                     }
                 }
-                MessageBox.Show(
-                    "Class successfully added.",
-                    "Insert Successful",
-                    MessageBoxButtons.OK,
-                    MessageBoxIcon.Information
-                );
+                MessageBox.Show("Class successfully added.");
                 loadClass();
                 ClearFeald();
             }
             catch (Exception ex)
             {
-                MessageBox.Show(
-                    "Unable to insert Class.\n\n" + ex.Message,
-                    "Insert Error",
-                    MessageBoxButtons.OK,
-                    MessageBoxIcon.Error
-                );
-            }
-
-            if (!ValidateField())
-            {
-                return;
+                MessageBox.Show("Unable to insert Class.\n\n" + ex.Message);
             }
         }
 
@@ -310,66 +267,52 @@ namespace DitoPo_AttendanceSystem
         {
             if (selectedClass == -1)
             {
-                MessageBox.Show(
-                    "Please select a Class from the table first.",
-
-                    "No Class Selected",
-                    MessageBoxButtons.OK,
-                    MessageBoxIcon.Warning
-
-                );
+                MessageBox.Show("Please select a Class from the table first.");
                 return;
             }
-            DialogResult result = MessageBox.Show(
-                "Are you sure you want to delete this class?",
-                "Confirm Delete",
-                MessageBoxButtons.YesNo,
-                MessageBoxIcon.Question
-            );
-            if (result != DialogResult.Yes)
-            {
-                return;
-            }
+            if (!ValidateField()) return;
+
             try
             {
                 using (MySqlConnection conn = new MySqlConnection(connectionString))
                 {
                     conn.Open();
                     string query =
-                    "DELETE FROM class WHERE class_id = @class_id";
-                    using (MySqlCommand cmd =
-                    new MySqlCommand(query, conn))
+                        "UPDATE class SET " +
+                        "subjectname = @subjectname, " +
+                        "grade = @grade, " +
+                        "section = @section, " +
+                        "teacher_id = @teacher_id " +
+                        "WHERE class_id = @class_id";
+                    using (MySqlCommand cmd = new MySqlCommand(query, conn))
                     {
+                        cmd.Parameters.AddWithValue("@subjectname", SubjectTB.Text.Trim());
+                        cmd.Parameters.AddWithValue("@grade", GracdeCB.Text.Trim());
+                        cmd.Parameters.AddWithValue("@section", SectionTB.Text.Trim());
+                        cmd.Parameters.AddWithValue("@teacher_id", ListEmpCB.SelectedValue);
                         cmd.Parameters.AddWithValue("@class_id", selectedClass);
                         cmd.ExecuteNonQuery();
                     }
                 }
-                MessageBox.Show(
-                    "Class successfully deleted.",
-                    "Delete Successful",
-                    MessageBoxButtons.OK,
-                    MessageBoxIcon.Information
-
-                );
+                MessageBox.Show("Class successfully updated.");
                 loadClass();
                 ClearFeald();
             }
             catch (Exception ex)
             {
-                MessageBox.Show(
-                    "Unable to delete Class.\n\n" + ex.Message,
-                    "Delete Error",
-                    MessageBoxButtons.OK,
-                    MessageBoxIcon.Error
-                );
+                MessageBox.Show("Unable to update class.\n\n" + ex.Message);
             }
         }
 
         private bool ValidateField()
         {
-            if (string.IsNullOrWhiteSpace(SubjectTB.Text) || string.IsNullOrWhiteSpace(GracdeCB.Text) || string.IsNullOrWhiteSpace(SectionTB.Text))
+            if (string.IsNullOrWhiteSpace(SubjectTB.Text) ||
+                string.IsNullOrWhiteSpace(GracdeCB.Text) ||
+                string.IsNullOrWhiteSpace(SectionTB.Text) ||
+                ListEmpCB.SelectedValue == null)
             {
-                MessageBox.Show("Please fill in all fields.", "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show("Please fill in all fields and select a teacher.",
+                    "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return false;
             }
             return true;
@@ -380,33 +323,27 @@ namespace DitoPo_AttendanceSystem
             SubjectTB.Text = "";
             GracdeCB.Text = "";
             SectionTB.Text = "";
+            ListEmpCB.SelectedIndex = -1;
+            selectedClass = -1;
         }
 
         private void ClassGridView_CellClick(object sender, DataGridViewCellEventArgs e)
         {
-            if (e.RowIndex < 0)
-            {
-                return;
-            }
-            // Ignore the empty/new record row
-            if (ClassGridView.Rows[e.RowIndex].IsNewRow)
-            {
-                return;
-            }
+            if (e.RowIndex < 0 || ClassGridView.Rows[e.RowIndex].IsNewRow) return;
+
             DataGridViewRow row = ClassGridView.Rows[e.RowIndex];
+            if (row.Cells["class_id"].Value == null || row.Cells["class_id"].Value == DBNull.Value) return;
 
-            // Get ID safely
-            if (row.Cells["class_id"].Value == null || row.Cells["class_id"].Value == DBNull.Value)
-            {
-                return;
-            }
             selectedClass = Convert.ToInt32(row.Cells["class_id"].Value);
-    
+            SubjectTB.Text = row.Cells["subjectname"].Value?.ToString() ?? "";
             GracdeCB.Text = row.Cells["grade"].Value?.ToString() ?? "";
-
-     
             SectionTB.Text = row.Cells["section"].Value?.ToString() ?? "";
 
+            object tid = row.Cells["teacher_id"].Value;
+            if (tid == null || tid == DBNull.Value)
+                ListEmpCB.SelectedIndex = -1;
+            else
+                ListEmpCB.SelectedValue = Convert.ToInt32(tid);
 
         }
 

@@ -53,8 +53,9 @@
             this.SearchTB = new System.Windows.Forms.TextBox();
             this.SearchBtn = new System.Windows.Forms.Button();
             this.groupBox2 = new System.Windows.Forms.GroupBox();
-            this.label6 = new System.Windows.Forms.Label();
             this.ListClassCB = new System.Windows.Forms.ComboBox();
+            this.label6 = new System.Windows.Forms.Label();
+            this.label5 = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.StudentGridView)).BeginInit();
             this.panel1.SuspendLayout();
             this.panel2.SuspendLayout();
@@ -69,7 +70,7 @@
             this.GenderCB.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.GenderCB.Font = new System.Drawing.Font("Arial Narrow", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.GenderCB.FormattingEnabled = true;
-            this.GenderCB.Location = new System.Drawing.Point(64, 99);
+            this.GenderCB.Location = new System.Drawing.Point(365, 72);
             this.GenderCB.Name = "GenderCB";
             this.GenderCB.Size = new System.Drawing.Size(186, 24);
             this.GenderCB.TabIndex = 14;
@@ -109,7 +110,7 @@
             // 
             this.label1.AutoSize = true;
             this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.Location = new System.Drawing.Point(9, 102);
+            this.label1.Location = new System.Drawing.Point(300, 80);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(48, 13);
             this.label1.TabIndex = 13;
@@ -314,7 +315,6 @@
             // groupBox1
             // 
             this.groupBox1.BackColor = System.Drawing.Color.Transparent;
-            this.groupBox1.Controls.Add(this.ListClassCB);
             this.groupBox1.Controls.Add(this.SearchTB);
             this.groupBox1.Controls.Add(this.SearchBtn);
             this.groupBox1.Controls.Add(this.StudentGridView);
@@ -352,11 +352,13 @@
             // groupBox2
             // 
             this.groupBox2.BackColor = System.Drawing.Color.Transparent;
+            this.groupBox2.Controls.Add(this.ListClassCB);
             this.groupBox2.Controls.Add(this.AddSTudentBtn);
             this.groupBox2.Controls.Add(this.UpdateStudentBtn);
             this.groupBox2.Controls.Add(this.DeleteStudentBtn);
             this.groupBox2.Controls.Add(this.GenderCB);
             this.groupBox2.Controls.Add(this.label3);
+            this.groupBox2.Controls.Add(this.label5);
             this.groupBox2.Controls.Add(this.label1);
             this.groupBox2.Controls.Add(this.label2);
             this.groupBox2.Controls.Add(this.IdNumberTB);
@@ -366,6 +368,16 @@
             this.groupBox2.Size = new System.Drawing.Size(717, 133);
             this.groupBox2.TabIndex = 17;
             this.groupBox2.TabStop = false;
+            // 
+            // ListClassCB
+            // 
+            this.ListClassCB.BackColor = System.Drawing.SystemColors.ControlLight;
+            this.ListClassCB.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.ListClassCB.FormattingEnabled = true;
+            this.ListClassCB.Location = new System.Drawing.Point(121, 102);
+            this.ListClassCB.Name = "ListClassCB";
+            this.ListClassCB.Size = new System.Drawing.Size(227, 21);
+            this.ListClassCB.TabIndex = 19;
             // 
             // label6
             // 
@@ -377,15 +389,15 @@
             this.label6.TabIndex = 18;
             this.label6.Text = "Student Record";
             // 
-            // ListClassCB
+            // label5
             // 
-            this.ListClassCB.BackColor = System.Drawing.SystemColors.ControlLight;
-            this.ListClassCB.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.ListClassCB.FormattingEnabled = true;
-            this.ListClassCB.Location = new System.Drawing.Point(18, 19);
-            this.ListClassCB.Name = "ListClassCB";
-            this.ListClassCB.Size = new System.Drawing.Size(227, 21);
-            this.ListClassCB.TabIndex = 19;
+            this.label5.AutoSize = true;
+            this.label5.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label5.Location = new System.Drawing.Point(15, 103);
+            this.label5.Name = "label5";
+            this.label5.Size = new System.Drawing.Size(86, 13);
+            this.label5.TabIndex = 13;
+            this.label5.Text = "Class/Subject";
             // 
             // StudentForm
             // 
@@ -441,5 +453,6 @@
         private System.Windows.Forms.PictureBox pictureBox1;
         private System.Windows.Forms.Label label4;
         private System.Windows.Forms.ComboBox ListClassCB;
+        private System.Windows.Forms.Label label5;
     }
 }
