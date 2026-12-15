@@ -330,6 +330,8 @@ namespace DitoPo_AttendanceSystem
 
         private void LogOutBtn_Click(object sender, EventArgs e)
         {
+            LogIn logIn = new LogIn();
+            logIn.Show();
             this.Close();
         }
 
@@ -337,6 +339,20 @@ namespace DitoPo_AttendanceSystem
         {
             LogIn logIn = new LogIn();
             logIn.Show();
+            this.Close();
+        }
+
+        private void ClassBtn_Click(object sender, EventArgs e)
+        {
+            ClassForm classForm = new ClassForm();
+            classForm.Show();
+            this.Close();
+        }
+
+        private void Studentbtn_Click(object sender, EventArgs e)
+        {
+            StudentForm studentForm = new StudentForm();
+            studentForm.Show();
             this.Close();
         }
     }

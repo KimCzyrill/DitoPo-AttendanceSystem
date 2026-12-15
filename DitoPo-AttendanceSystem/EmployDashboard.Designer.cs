@@ -1,0 +1,185 @@
+﻿namespace DitoPo_AttendanceSystem
+{
+    partial class EmployDashboard
+    {
+        /// <summary>
+        /// Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        /// Required method for Designer support - do not modify
+        /// the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            this.panel1 = new System.Windows.Forms.Panel();
+            this.LogOutBtn = new System.Windows.Forms.Button();
+            this.Profilebtn = new System.Windows.Forms.Button();
+            this.SettingBtn = new System.Windows.Forms.Button();
+            this.ManagementBtn = new System.Windows.Forms.Button();
+            this.DashBoardBtn = new System.Windows.Forms.Button();
+            this.panel2 = new System.Windows.Forms.Panel();
+            this.Palnav = new System.Windows.Forms.Panel();
+            this.label1 = new System.Windows.Forms.Label();
+            this.panel1.SuspendLayout();
+            this.panel2.SuspendLayout();
+            this.SuspendLayout();
+            // 
+            // panel1
+            // 
+            this.panel1.BackColor = System.Drawing.Color.OliveDrab;
+            this.panel1.Controls.Add(this.LogOutBtn);
+            this.panel1.Controls.Add(this.Profilebtn);
+            this.panel1.Controls.Add(this.SettingBtn);
+            this.panel1.Controls.Add(this.ManagementBtn);
+            this.panel1.Controls.Add(this.DashBoardBtn);
+            this.panel1.Controls.Add(this.panel2);
+            this.panel1.Dock = System.Windows.Forms.DockStyle.Left;
+            this.panel1.Location = new System.Drawing.Point(0, 0);
+            this.panel1.Name = "panel1";
+            this.panel1.Size = new System.Drawing.Size(186, 538);
+            this.panel1.TabIndex = 2;
+            // 
+            // LogOutBtn
+            // 
+            this.LogOutBtn.BackColor = System.Drawing.Color.Transparent;
+            this.LogOutBtn.Dock = System.Windows.Forms.DockStyle.Bottom;
+            this.LogOutBtn.FlatAppearance.BorderSize = 0;
+            this.LogOutBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.LogOutBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.LogOutBtn.ForeColor = System.Drawing.Color.White;
+            this.LogOutBtn.Location = new System.Drawing.Point(0, 496);
+            this.LogOutBtn.Name = "LogOutBtn";
+            this.LogOutBtn.Size = new System.Drawing.Size(186, 42);
+            this.LogOutBtn.TabIndex = 1;
+            this.LogOutBtn.Text = "Log out";
+            this.LogOutBtn.UseVisualStyleBackColor = false;
+            // 
+            // Profilebtn
+            // 
+            this.Profilebtn.FlatAppearance.BorderSize = 0;
+            this.Profilebtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.Profilebtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.Profilebtn.ForeColor = System.Drawing.Color.White;
+            this.Profilebtn.Location = new System.Drawing.Point(0, 248);
+            this.Profilebtn.Name = "Profilebtn";
+            this.Profilebtn.Size = new System.Drawing.Size(186, 42);
+            this.Profilebtn.TabIndex = 1;
+            this.Profilebtn.Text = "Profile";
+            this.Profilebtn.UseVisualStyleBackColor = true;
+            // 
+            // SettingBtn
+            // 
+            this.SettingBtn.FlatAppearance.BorderSize = 0;
+            this.SettingBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.SettingBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.SettingBtn.ForeColor = System.Drawing.Color.White;
+            this.SettingBtn.Location = new System.Drawing.Point(0, 287);
+            this.SettingBtn.Name = "SettingBtn";
+            this.SettingBtn.Size = new System.Drawing.Size(186, 42);
+            this.SettingBtn.TabIndex = 1;
+            this.SettingBtn.Text = "Setting";
+            this.SettingBtn.UseVisualStyleBackColor = true;
+            // 
+            // ManagementBtn
+            // 
+            this.ManagementBtn.Dock = System.Windows.Forms.DockStyle.Top;
+            this.ManagementBtn.FlatAppearance.BorderSize = 0;
+            this.ManagementBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.ManagementBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.ManagementBtn.ForeColor = System.Drawing.Color.White;
+            this.ManagementBtn.Location = new System.Drawing.Point(0, 203);
+            this.ManagementBtn.Name = "ManagementBtn";
+            this.ManagementBtn.Size = new System.Drawing.Size(186, 42);
+            this.ManagementBtn.TabIndex = 1;
+            this.ManagementBtn.Text = "Student";
+            this.ManagementBtn.UseVisualStyleBackColor = true;
+            // 
+            // DashBoardBtn
+            // 
+            this.DashBoardBtn.BackColor = System.Drawing.Color.DarkSeaGreen;
+            this.DashBoardBtn.Dock = System.Windows.Forms.DockStyle.Top;
+            this.DashBoardBtn.FlatAppearance.BorderSize = 0;
+            this.DashBoardBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.DashBoardBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.DashBoardBtn.ForeColor = System.Drawing.Color.White;
+            this.DashBoardBtn.Location = new System.Drawing.Point(0, 161);
+            this.DashBoardBtn.Name = "DashBoardBtn";
+            this.DashBoardBtn.Size = new System.Drawing.Size(186, 42);
+            this.DashBoardBtn.TabIndex = 1;
+            this.DashBoardBtn.Text = "Dashboard";
+            this.DashBoardBtn.UseVisualStyleBackColor = false;
+            // 
+            // panel2
+            // 
+            this.panel2.Controls.Add(this.Palnav);
+            this.panel2.Controls.Add(this.label1);
+            this.panel2.Dock = System.Windows.Forms.DockStyle.Top;
+            this.panel2.Location = new System.Drawing.Point(0, 0);
+            this.panel2.Name = "panel2";
+            this.panel2.Size = new System.Drawing.Size(186, 161);
+            this.panel2.TabIndex = 0;
+            // 
+            // Palnav
+            // 
+            this.Palnav.BackColor = System.Drawing.Color.LawnGreen;
+            this.Palnav.Location = new System.Drawing.Point(0, 193);
+            this.Palnav.Name = "Palnav";
+            this.Palnav.Size = new System.Drawing.Size(3, 100);
+            this.Palnav.TabIndex = 2;
+            // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.ForeColor = System.Drawing.Color.White;
+            this.label1.Location = new System.Drawing.Point(43, 102);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(91, 20);
+            this.label1.TabIndex = 1;
+            this.label1.Text = "Username";
+            // 
+            // EmployDashboard
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.ClientSize = new System.Drawing.Size(935, 538);
+            this.Controls.Add(this.panel1);
+            this.Name = "EmployDashboard";
+            this.Text = "EmployDashboard";
+            this.panel1.ResumeLayout(false);
+            this.panel2.ResumeLayout(false);
+            this.panel2.PerformLayout();
+            this.ResumeLayout(false);
+
+        }
+
+        #endregion
+
+        private System.Windows.Forms.Panel panel1;
+        private System.Windows.Forms.Button LogOutBtn;
+        private System.Windows.Forms.Button Profilebtn;
+        private System.Windows.Forms.Button SettingBtn;
+        private System.Windows.Forms.Button ManagementBtn;
+        private System.Windows.Forms.Button DashBoardBtn;
+        private System.Windows.Forms.Panel panel2;
+        private System.Windows.Forms.Panel Palnav;
+        private System.Windows.Forms.Label label1;
+    }
+}

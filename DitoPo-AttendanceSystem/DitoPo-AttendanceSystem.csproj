@@ -92,17 +92,17 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="AdminDasboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AdminDasboard.Designer.cs">
+      <DependentUpon>AdminDasboard.cs</DependentUpon>
+    </Compile>
     <Compile Include="AdminManagement.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="AdminManagement.Designer.cs">
       <DependentUpon>AdminManagement.cs</DependentUpon>
-    </Compile>
-    <Compile Include="AdmintrationForm.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="AdmintrationForm.Designer.cs">
-      <DependentUpon>AdmintrationForm.cs</DependentUpon>
     </Compile>
     <Compile Include="AttendanceForm.cs">
       <SubType>Form</SubType>
@@ -122,11 +122,11 @@
     <Compile Include="EmpLogin.Designer.cs">
       <DependentUpon>EmpLogin.cs</DependentUpon>
     </Compile>
-    <Compile Include="EmployeeForm.cs">
+    <Compile Include="EmployDashboard.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="EmployeeForm.Designer.cs">
-      <DependentUpon>EmployeeForm.cs</DependentUpon>
+    <Compile Include="EmployDashboard.Designer.cs">
+      <DependentUpon>EmployDashboard.cs</DependentUpon>
     </Compile>
     <Compile Include="LogIn.cs">
       <SubType>Form</SubType>
@@ -153,11 +153,11 @@
     <Compile Include="StudentForm.Designer.cs">
       <DependentUpon>StudentForm.cs</DependentUpon>
     </Compile>
+    <EmbeddedResource Include="AdminDasboard.resx">
+      <DependentUpon>AdminDasboard.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="AdminManagement.resx">
       <DependentUpon>AdminManagement.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="AdmintrationForm.resx">
-      <DependentUpon>AdmintrationForm.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="AttendanceForm.resx">
       <DependentUpon>AttendanceForm.cs</DependentUpon>
@@ -168,8 +168,8 @@
     <EmbeddedResource Include="EmpLogin.resx">
       <DependentUpon>EmpLogin.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="EmployeeForm.resx">
-      <DependentUpon>EmployeeForm.cs</DependentUpon>
+    <EmbeddedResource Include="EmployDashboard.resx">
+      <DependentUpon>EmployDashboard.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="LogIn.resx">
       <DependentUpon>LogIn.cs</DependentUpon>

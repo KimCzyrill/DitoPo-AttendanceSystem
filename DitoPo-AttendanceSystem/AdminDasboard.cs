@@ -19,15 +19,34 @@ namespace DitoPo_AttendanceSystem
 
         private void DashBoardBtn_Click(object sender, EventArgs e)
         {
-            AdminManagement adminManagement = new AdminManagement();
-            adminManagement.Show();
-            this.Close();
+            //Nothing here
         }
 
         private void LogOutBtn_Click(object sender, EventArgs e)
         {
             LogIn logIn = new LogIn();
             logIn.Show();
+            this.Close();
+        }
+
+        private void ManagementBtn_Click(object sender, EventArgs e)
+        {
+            AdminManagement adminManagement = new AdminManagement();
+            adminManagement.Show();
+            this.Close();
+        }
+
+        private void ClassBtn_Click(object sender, EventArgs e)
+        {
+            ClassForm frm = new ClassForm();
+            frm.Show();
+            this.Close();
+        }
+
+        private void StudentBtn_Click(object sender, EventArgs e)
+        {
+            StudentForm frm = new StudentForm();
+            frm.Show();
             this.Close();
         }
     }

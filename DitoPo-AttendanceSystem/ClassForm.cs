@@ -342,7 +342,27 @@ namespace DitoPo_AttendanceSystem
             AttendanceForm attendanceForm = new AttendanceForm(selectedClass);
             attendanceForm.Show();
 
+        }
 
+        private void DashBoardBtn_Click(object sender, EventArgs e)
+        {
+            AdminDasboard adminDasboard = new AdminDasboard();
+            adminDasboard.Show();
+            this.Close();
+        }
+
+        private void ManagementBtn_Click(object sender, EventArgs e)
+        {
+            AdminManagement adminManagement = new AdminManagement();
+            adminManagement.Show();
+            this.Close();
+        }
+
+        private void StudentBtn_Click(object sender, EventArgs e)
+        {
+            StudentForm studentForm = new StudentForm();
+            studentForm.Show();
+            this.Close();
         }
     }
 }

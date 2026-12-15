@@ -345,5 +345,26 @@ namespace DitoPo_AttendanceSystem
             IdNumberTB.Text = row.Cells["idnumber"].Value?.ToString() ?? string.Empty;
             GenderCB.Text = row.Cells["gender"].Value?.ToString() ?? string.Empty;
         }
+
+        private void ManagementBtn_Click(object sender, EventArgs e)
+        {
+            AdminManagement adminManagement = new AdminManagement();
+            adminManagement.Show();
+            this.Close();
+        }
+
+        private void DashBoardBtn_Click(object sender, EventArgs e)
+        {
+            AdminDasboard adminDasboard = new AdminDasboard();
+            adminDasboard.Show();
+            this.Close();
+        }
+
+        private void ClassBtn_Click(object sender, EventArgs e)
+        {
+            ClassForm classForm = new ClassForm();
+            classForm.Show();
+            this.Close();
+        }
     }
 }
