@@ -54,6 +54,7 @@
             this.SearchBtn = new System.Windows.Forms.Button();
             this.groupBox2 = new System.Windows.Forms.GroupBox();
             this.label6 = new System.Windows.Forms.Label();
+            this.ListClassCB = new System.Windows.Forms.ComboBox();
             ((System.ComponentModel.ISupportInitialize)(this.StudentGridView)).BeginInit();
             this.panel1.SuspendLayout();
             this.panel2.SuspendLayout();
@@ -313,6 +314,7 @@
             // groupBox1
             // 
             this.groupBox1.BackColor = System.Drawing.Color.Transparent;
+            this.groupBox1.Controls.Add(this.ListClassCB);
             this.groupBox1.Controls.Add(this.SearchTB);
             this.groupBox1.Controls.Add(this.SearchBtn);
             this.groupBox1.Controls.Add(this.StudentGridView);
@@ -371,9 +373,19 @@
             this.label6.Font = new System.Drawing.Font("Arial Rounded MT Bold", 20.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label6.Location = new System.Drawing.Point(212, 20);
             this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(190, 32);
+            this.label6.Size = new System.Drawing.Size(220, 32);
             this.label6.TabIndex = 18;
-            this.label6.Text = "Class Record";
+            this.label6.Text = "Student Record";
+            // 
+            // ListClassCB
+            // 
+            this.ListClassCB.BackColor = System.Drawing.SystemColors.ControlLight;
+            this.ListClassCB.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.ListClassCB.FormattingEnabled = true;
+            this.ListClassCB.Location = new System.Drawing.Point(18, 19);
+            this.ListClassCB.Name = "ListClassCB";
+            this.ListClassCB.Size = new System.Drawing.Size(227, 21);
+            this.ListClassCB.TabIndex = 19;
             // 
             // StudentForm
             // 
@@ -428,5 +440,6 @@
         private System.Windows.Forms.Label label6;
         private System.Windows.Forms.PictureBox pictureBox1;
         private System.Windows.Forms.Label label4;
+        private System.Windows.Forms.ComboBox ListClassCB;
     }
 }

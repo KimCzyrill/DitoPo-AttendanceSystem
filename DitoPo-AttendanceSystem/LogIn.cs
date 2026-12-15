@@ -47,9 +47,10 @@ namespace DitoPo_AttendanceSystem
                         {
                             if (reader.HasRows)
                             {
-                                this.Hide();
-                                AdmintrationForm admin = new AdmintrationForm();
+                               
+                                AdminDasboard admin = new AdminDasboard();
                                 admin.Show();
+                                this.Hide();
                             }
                             else
                             {

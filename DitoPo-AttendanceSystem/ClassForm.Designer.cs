@@ -56,6 +56,7 @@
             this.label7 = new System.Windows.Forms.Label();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.Palnav = new System.Windows.Forms.Panel();
+            this.ListEmpCB = new System.Windows.Forms.ComboBox();
             ((System.ComponentModel.ISupportInitialize)(this.ClassGridView)).BeginInit();
             this.groupBox1.SuspendLayout();
             this.groupBox2.SuspendLayout();
@@ -185,6 +186,7 @@
             // 
             // groupBox1
             // 
+            this.groupBox1.Controls.Add(this.ListEmpCB);
             this.groupBox1.Controls.Add(this.SearchTB);
             this.groupBox1.Controls.Add(this.SearchBtn);
             this.groupBox1.Controls.Add(this.ClassGridView);
@@ -262,7 +264,7 @@
             // 
             this.label6.AutoSize = true;
             this.label6.Font = new System.Drawing.Font("Arial Rounded MT Bold", 20.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label6.Location = new System.Drawing.Point(242, 22);
+            this.label6.Location = new System.Drawing.Point(221, 22);
             this.label6.Name = "label6";
             this.label6.Size = new System.Drawing.Size(190, 32);
             this.label6.TabIndex = 9;
@@ -398,6 +400,17 @@
             this.Palnav.Size = new System.Drawing.Size(3, 100);
             this.Palnav.TabIndex = 2;
             // 
+            // ListEmpCB
+            // 
+            this.ListEmpCB.BackColor = System.Drawing.SystemColors.ControlLight;
+            this.ListEmpCB.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.ListEmpCB.FormattingEnabled = true;
+            this.ListEmpCB.Location = new System.Drawing.Point(19, 22);
+            this.ListEmpCB.Name = "ListEmpCB";
+            this.ListEmpCB.Size = new System.Drawing.Size(227, 21);
+            this.ListEmpCB.TabIndex = 8;
+            this.ListEmpCB.SelectedIndexChanged += new System.EventHandler(this.ListEmpCB_SelectedIndexChanged);
+            // 
             // ClassForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -453,5 +466,6 @@
         private System.Windows.Forms.Panel Palnav;
         private System.Windows.Forms.PictureBox pictureBox1;
         private System.Windows.Forms.Label label7;
+        private System.Windows.Forms.ComboBox ListEmpCB;
     }
 }

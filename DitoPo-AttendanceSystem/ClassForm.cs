@@ -20,8 +20,13 @@ namespace DitoPo_AttendanceSystem
             InitializeComponent();
             LoadGrade();
             loadClass();
+            loadTeacher();
+            loadFilterTeacher();
             ValidateField();
             ClearFeald();
+
+            ListEmpCB.SelectedIndexChanged += ListEmpCB_SelectedIndexChanged;
+
         }
 
         private void loadClass()
@@ -31,7 +36,11 @@ namespace DitoPo_AttendanceSystem
                 using (MySqlConnection conn = new MySqlConnection(connectionString))
                 {
                     conn.Open();
-                    string query = "SELECT class_id, subjectname, grade, section FROM class ORDER BY class_id DESC";
+                    string query =
+                        "SELECT c.class_id, c.subjectname, c.grade, c.section, c.teacher_id, " +
+                        "CONCAT(t.firstname, ' ', t.lastname) AS teacher " +
+                        "FROM class c LEFT JOIN teacher t ON c.teacher_id = t.teacher_id " +
+                        "ORDER BY c.class_id DESC";
                     using (MySqlDataAdapter adapter = new MySqlDataAdapter(query, conn))
                     {
                         DataTable dt = new DataTable();
@@ -39,6 +48,11 @@ namespace DitoPo_AttendanceSystem
                         ClassGridView.DataSource = dt;
                     }
                 }
+
+                if (ClassGridView.Columns.Contains("teacher_id"))
+                    ClassGridView.Columns["teacher_id"].Visible = false;
+
+
 
                 if (ClassGridView.Columns.Contains("subjectname"))
                     ClassGridView.Columns["subjectname"].HeaderText = "Subject";
@@ -54,14 +68,6 @@ namespace DitoPo_AttendanceSystem
                     ClassGridView.Columns["section"].HeaderText = "Section";
 
 
-                DataGridViewButtonColumn btn = new DataGridViewButtonColumn();
-                btn.HeaderText = "Action";
-                btn.Text = "Click to Me!";
-                btn.Name = "btn";
-                btn.UseColumnTextForButtonValue = true;
-                ClassGridView.Columns.Add(btn);
-
-
                 ClassGridView.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
                 ClassGridView.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
 
@@ -71,6 +77,41 @@ namespace DitoPo_AttendanceSystem
             catch (Exception ex)
             {
                 MessageBox.Show("Error clearing fields: " + ex.Message);
+            }
+        }
+
+        private void loadFilterTeacher()
+        {
+            try
+            {
+                DataTable dt = new DataTable();
+                using (MySqlConnection conn = new MySqlConnection(connectionString))
+                {
+                    conn.Open();
+                    string query =
+                        "SELECT teacher_id, CONCAT(firstname, ' ', lastname) AS fullname " +
+                        "FROM teacher ORDER BY lastname, firstname";
+                    using (MySqlDataAdapter adapter = new MySqlDataAdapter(query, conn))
+                    {
+                        adapter.Fill(dt);
+                    }
+                }
+
+                // First item = show everything
+                DataRow all = dt.NewRow();
+                all["teacher_id"] = 0;
+                all["fullname"] = "All teachers";
+                dt.Rows.InsertAt(all, 0);
+
+                ListEmpCB.DisplayMember = "fullname";
+                ListEmpCB.ValueMember = "teacher_id";
+                ListEmpCB.DataSource = dt;
+                ListEmpCB.DropDownStyle = ComboBoxStyle.DropDownList;
+                ListEmpCB.SelectedIndex = 0;
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Unable to load teacher filter.\n\n" + ex.Message,"Database Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
 
@@ -135,6 +176,39 @@ namespace DitoPo_AttendanceSystem
                     MessageBoxButtons.OK,
                     MessageBoxIcon.Error
                 );
+            }
+        }
+
+        private void loadTeacher()
+        {
+            try
+            {
+                object previous = ListEmpCB.SelectedValue;
+
+                DataTable dt = new DataTable();
+                using(MySqlConnection conn = new MySqlConnection(connectionString))
+                {
+                    conn.Open();
+                    string query = "SELECT teacher_id, CONCAT(firstname, ' ', lastname) AS fullname " +
+                "FROM teacher ORDER BY lastname, firstname";
+                    using(MySqlDataAdapter adapter = new MySqlDataAdapter(query, conn))
+                        adapter.Fill(dt);
+                }
+
+                ListEmpCB.DisplayMember = "fullname";
+                ListEmpCB.ValueMember = "teacher_id";
+                ListEmpCB.DataSource = dt;
+                ListEmpCB.DropDownStyle = ComboBoxStyle.DropDown;
+
+                if (previous != null && previous != DBNull.Value)
+                    ListEmpCB.SelectedValue = previous;
+                else
+                    ListEmpCB.SelectedIndex = -1;
+            }
+
+            catch (Exception ex)
+            {
+
             }
         }
 
@@ -339,8 +413,6 @@ namespace DitoPo_AttendanceSystem
      
             SectionTB.Text = row.Cells["section"].Value?.ToString() ?? "";
 
-            AttendanceForm attendanceForm = new AttendanceForm(selectedClass);
-            attendanceForm.Show();
 
         }
 
@@ -348,28 +420,33 @@ namespace DitoPo_AttendanceSystem
         {
             AdminDasboard adminDasboard = new AdminDasboard();
             adminDasboard.Show();
-            this.Close();
+            this.Hide();
         }
 
         private void ManagementBtn_Click(object sender, EventArgs e)
         {
             AdminManagement adminManagement = new AdminManagement();
             adminManagement.Show();
-            this.Close();
+            this.Hide();
         }
 
         private void StudentBtn_Click(object sender, EventArgs e)
         {
             StudentForm studentForm = new StudentForm();
             studentForm.Show();
-            this.Close();
+            this.Hide();
         }
 
         private void LogOutBtn_Click(object sender, EventArgs e)
         {
             LogIn logIn = new LogIn();
             logIn.Show();
-            this.Close();
+            this.Hide();
+        }
+
+        private void ListEmpCB_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            loadClass();
         }
     }
 }
