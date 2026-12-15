@@ -16,5 +16,26 @@ namespace DitoPo_AttendanceSystem
         {
             InitializeComponent();
         }
+
+        private void ClassListBtn_Click(object sender, EventArgs e)
+        {
+            EmpClassList empClassList = new EmpClassList();
+            empClassList.Show();
+            this.Hide();
+        }
+
+        private void StudentListBtn_Click(object sender, EventArgs e)
+        {
+            EmpStudentList empStudentList = new EmpStudentList();
+            empStudentList.Show();
+            this.Hide();
+        }
+
+        private void LogOutBtn_Click(object sender, EventArgs e)
+        {
+            EmpLogin empLogin = new EmpLogin();
+            empLogin.Show();
+            this.Close();
+        }
     }
 }

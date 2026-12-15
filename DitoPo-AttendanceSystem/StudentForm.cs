@@ -366,5 +366,12 @@ namespace DitoPo_AttendanceSystem
             classForm.Show();
             this.Close();
         }
+
+        private void LogOutBtn_Click(object sender, EventArgs e)
+        {
+            LogIn logIn = new LogIn();
+            logIn.Show();
+            this.Close();
+        }
     }
 }

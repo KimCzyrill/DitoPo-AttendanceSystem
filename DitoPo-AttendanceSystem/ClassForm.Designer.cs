@@ -43,9 +43,9 @@
             this.SearchTB = new System.Windows.Forms.TextBox();
             this.SearchBtn = new System.Windows.Forms.Button();
             this.groupBox2 = new System.Windows.Forms.GroupBox();
-            this.label6 = new System.Windows.Forms.Label();
-            this.label9 = new System.Windows.Forms.Label();
             this.label4 = new System.Windows.Forms.Label();
+            this.label9 = new System.Windows.Forms.Label();
+            this.label6 = new System.Windows.Forms.Label();
             this.panel1 = new System.Windows.Forms.Panel();
             this.LogOutBtn = new System.Windows.Forms.Button();
             this.StudentBtn = new System.Windows.Forms.Button();
@@ -53,9 +53,9 @@
             this.ManagementBtn = new System.Windows.Forms.Button();
             this.DashBoardBtn = new System.Windows.Forms.Button();
             this.panel2 = new System.Windows.Forms.Panel();
-            this.Palnav = new System.Windows.Forms.Panel();
-            this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.label7 = new System.Windows.Forms.Label();
+            this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            this.Palnav = new System.Windows.Forms.Panel();
             ((System.ComponentModel.ISupportInitialize)(this.ClassGridView)).BeginInit();
             this.groupBox1.SuspendLayout();
             this.groupBox2.SuspendLayout();
@@ -71,7 +71,7 @@
             this.AddClassBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.AddClassBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.AddClassBtn.ForeColor = System.Drawing.Color.White;
-            this.AddClassBtn.Location = new System.Drawing.Point(529, 52);
+            this.AddClassBtn.Location = new System.Drawing.Point(557, 50);
             this.AddClassBtn.Name = "AddClassBtn";
             this.AddClassBtn.Size = new System.Drawing.Size(97, 23);
             this.AddClassBtn.TabIndex = 0;
@@ -87,7 +87,7 @@
             this.ClassGridView.Location = new System.Drawing.Point(19, 60);
             this.ClassGridView.Name = "ClassGridView";
             this.ClassGridView.ReadOnly = true;
-            this.ClassGridView.Size = new System.Drawing.Size(607, 263);
+            this.ClassGridView.Size = new System.Drawing.Size(677, 263);
             this.ClassGridView.TabIndex = 1;
             this.ClassGridView.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.ClassGridView_CellClick);
             // 
@@ -98,7 +98,7 @@
             this.UpdateClassBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.UpdateClassBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.UpdateClassBtn.ForeColor = System.Drawing.Color.White;
-            this.UpdateClassBtn.Location = new System.Drawing.Point(528, 80);
+            this.UpdateClassBtn.Location = new System.Drawing.Point(556, 78);
             this.UpdateClassBtn.Name = "UpdateClassBtn";
             this.UpdateClassBtn.Size = new System.Drawing.Size(97, 23);
             this.UpdateClassBtn.TabIndex = 0;
@@ -112,7 +112,7 @@
             this.DeleteClassBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.DeleteClassBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.DeleteClassBtn.ForeColor = System.Drawing.Color.White;
-            this.DeleteClassBtn.Location = new System.Drawing.Point(528, 109);
+            this.DeleteClassBtn.Location = new System.Drawing.Point(556, 107);
             this.DeleteClassBtn.Name = "DeleteClassBtn";
             this.DeleteClassBtn.Size = new System.Drawing.Size(97, 23);
             this.DeleteClassBtn.TabIndex = 0;
@@ -125,7 +125,7 @@
             this.SectionTB.BackColor = System.Drawing.SystemColors.ControlLight;
             this.SectionTB.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.SectionTB.Font = new System.Drawing.Font("Arial Narrow", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.SectionTB.Location = new System.Drawing.Point(82, 114);
+            this.SectionTB.Location = new System.Drawing.Point(110, 112);
             this.SectionTB.Multiline = true;
             this.SectionTB.Name = "SectionTB";
             this.SectionTB.Size = new System.Drawing.Size(136, 20);
@@ -135,7 +135,7 @@
             // 
             this.label1.AutoSize = true;
             this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.Location = new System.Drawing.Point(25, 89);
+            this.label1.Location = new System.Drawing.Point(53, 87);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(50, 15);
             this.label1.TabIndex = 3;
@@ -145,7 +145,7 @@
             // 
             this.label2.AutoSize = true;
             this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.Location = new System.Drawing.Point(17, 119);
+            this.label2.Location = new System.Drawing.Point(45, 117);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(59, 15);
             this.label2.TabIndex = 3;
@@ -157,7 +157,7 @@
             this.GracdeCB.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.GracdeCB.Font = new System.Drawing.Font("Arial Narrow", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.GracdeCB.FormattingEnabled = true;
-            this.GracdeCB.Location = new System.Drawing.Point(81, 83);
+            this.GracdeCB.Location = new System.Drawing.Point(109, 81);
             this.GracdeCB.Name = "GracdeCB";
             this.GracdeCB.Size = new System.Drawing.Size(245, 24);
             this.GracdeCB.TabIndex = 4;
@@ -167,7 +167,7 @@
             this.SubjectTB.BackColor = System.Drawing.SystemColors.ControlLight;
             this.SubjectTB.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.SubjectTB.Font = new System.Drawing.Font("Arial Narrow", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.SubjectTB.Location = new System.Drawing.Point(81, 52);
+            this.SubjectTB.Location = new System.Drawing.Point(109, 50);
             this.SubjectTB.Multiline = true;
             this.SubjectTB.Name = "SubjectTB";
             this.SubjectTB.Size = new System.Drawing.Size(420, 20);
@@ -177,7 +177,7 @@
             // 
             this.label3.AutoSize = true;
             this.label3.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label3.Location = new System.Drawing.Point(16, 57);
+            this.label3.Location = new System.Drawing.Point(44, 55);
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(59, 15);
             this.label3.TabIndex = 3;
@@ -188,9 +188,9 @@
             this.groupBox1.Controls.Add(this.SearchTB);
             this.groupBox1.Controls.Add(this.SearchBtn);
             this.groupBox1.Controls.Add(this.ClassGridView);
-            this.groupBox1.Location = new System.Drawing.Point(248, 57);
+            this.groupBox1.Location = new System.Drawing.Point(208, 57);
             this.groupBox1.Name = "groupBox1";
-            this.groupBox1.Size = new System.Drawing.Size(645, 342);
+            this.groupBox1.Size = new System.Drawing.Size(718, 342);
             this.groupBox1.TabIndex = 5;
             this.groupBox1.TabStop = false;
             // 
@@ -199,7 +199,7 @@
             this.SearchTB.BackColor = System.Drawing.SystemColors.ControlLight;
             this.SearchTB.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.SearchTB.Font = new System.Drawing.Font("Arial", 18F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.SearchTB.Location = new System.Drawing.Point(245, 19);
+            this.SearchTB.Location = new System.Drawing.Point(310, 19);
             this.SearchTB.Multiline = true;
             this.SearchTB.Name = "SearchTB";
             this.SearchTB.Size = new System.Drawing.Size(300, 25);
@@ -212,7 +212,7 @@
             this.SearchBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.SearchBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.SearchBtn.ForeColor = System.Drawing.Color.White;
-            this.SearchBtn.Location = new System.Drawing.Point(551, 19);
+            this.SearchBtn.Location = new System.Drawing.Point(621, 19);
             this.SearchBtn.Name = "SearchBtn";
             this.SearchBtn.Size = new System.Drawing.Size(75, 25);
             this.SearchBtn.TabIndex = 7;
@@ -232,21 +232,21 @@
             this.groupBox2.Controls.Add(this.SectionTB);
             this.groupBox2.Controls.Add(this.AddClassBtn);
             this.groupBox2.Controls.Add(this.label1);
-            this.groupBox2.Location = new System.Drawing.Point(248, 405);
+            this.groupBox2.Location = new System.Drawing.Point(208, 405);
             this.groupBox2.Name = "groupBox2";
-            this.groupBox2.Size = new System.Drawing.Size(645, 156);
+            this.groupBox2.Size = new System.Drawing.Size(718, 156);
             this.groupBox2.TabIndex = 8;
             this.groupBox2.TabStop = false;
             // 
-            // label6
+            // label4
             // 
-            this.label6.AutoSize = true;
-            this.label6.Font = new System.Drawing.Font("Arial Rounded MT Bold", 20.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label6.Location = new System.Drawing.Point(242, 22);
-            this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(190, 32);
-            this.label6.TabIndex = 9;
-            this.label6.Text = "Class Record";
+            this.label4.AutoSize = true;
+            this.label4.Font = new System.Drawing.Font("Arial Rounded MT Bold", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label4.Location = new System.Drawing.Point(14, 16);
+            this.label4.Name = "label4";
+            this.label4.Size = new System.Drawing.Size(107, 18);
+            this.label4.TabIndex = 10;
+            this.label4.Text = "Class Detail:";
             // 
             // label9
             // 
@@ -258,15 +258,15 @@
             this.label9.TabIndex = 10;
             this.label9.Text = "Select a row to edit or delete, or fill in the fields to add a new Class";
             // 
-            // label4
+            // label6
             // 
-            this.label4.AutoSize = true;
-            this.label4.Font = new System.Drawing.Font("Arial Rounded MT Bold", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label4.Location = new System.Drawing.Point(14, 16);
-            this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(107, 18);
-            this.label4.TabIndex = 10;
-            this.label4.Text = "Class Detail:";
+            this.label6.AutoSize = true;
+            this.label6.Font = new System.Drawing.Font("Arial Rounded MT Bold", 20.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label6.Location = new System.Drawing.Point(242, 22);
+            this.label6.Name = "label6";
+            this.label6.Size = new System.Drawing.Size(190, 32);
+            this.label6.TabIndex = 9;
+            this.label6.Text = "Class Record";
             // 
             // panel1
             // 
@@ -297,6 +297,7 @@
             this.LogOutBtn.TabIndex = 1;
             this.LogOutBtn.Text = "Log out";
             this.LogOutBtn.UseVisualStyleBackColor = false;
+            this.LogOutBtn.Click += new System.EventHandler(this.LogOutBtn_Click);
             // 
             // StudentBtn
             // 
@@ -368,13 +369,16 @@
             this.panel2.Size = new System.Drawing.Size(186, 161);
             this.panel2.TabIndex = 0;
             // 
-            // Palnav
+            // label7
             // 
-            this.Palnav.BackColor = System.Drawing.Color.LawnGreen;
-            this.Palnav.Location = new System.Drawing.Point(0, 193);
-            this.Palnav.Name = "Palnav";
-            this.Palnav.Size = new System.Drawing.Size(3, 100);
-            this.Palnav.TabIndex = 2;
+            this.label7.AutoSize = true;
+            this.label7.Font = new System.Drawing.Font("Arial Rounded MT Bold", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label7.ForeColor = System.Drawing.Color.White;
+            this.label7.Location = new System.Drawing.Point(46, 92);
+            this.label7.Name = "label7";
+            this.label7.Size = new System.Drawing.Size(89, 28);
+            this.label7.TabIndex = 5;
+            this.label7.Text = "DitoPo";
             // 
             // pictureBox1
             // 
@@ -386,16 +390,13 @@
             this.pictureBox1.TabIndex = 4;
             this.pictureBox1.TabStop = false;
             // 
-            // label7
+            // Palnav
             // 
-            this.label7.AutoSize = true;
-            this.label7.Font = new System.Drawing.Font("Arial Rounded MT Bold", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label7.ForeColor = System.Drawing.Color.White;
-            this.label7.Location = new System.Drawing.Point(46, 92);
-            this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(89, 28);
-            this.label7.TabIndex = 5;
-            this.label7.Text = "DitoPo";
+            this.Palnav.BackColor = System.Drawing.Color.LawnGreen;
+            this.Palnav.Location = new System.Drawing.Point(0, 193);
+            this.Palnav.Name = "Palnav";
+            this.Palnav.Size = new System.Drawing.Size(3, 100);
+            this.Palnav.TabIndex = 2;
             // 
             // ClassForm
             // 
