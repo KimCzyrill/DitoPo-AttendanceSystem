@@ -36,9 +36,9 @@
             this.ManagementBtn = new System.Windows.Forms.Button();
             this.DashBoardBtn = new System.Windows.Forms.Button();
             this.panel2 = new System.Windows.Forms.Panel();
+            this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.Palnav = new System.Windows.Forms.Panel();
             this.label1 = new System.Windows.Forms.Label();
-            this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.panel1.SuspendLayout();
             this.panel2.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
@@ -95,6 +95,7 @@
             this.ClassBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.ClassBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.ClassBtn.ForeColor = System.Drawing.Color.White;
+            this.ClassBtn.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.ClassBtn.Location = new System.Drawing.Point(0, 248);
             this.ClassBtn.Name = "ClassBtn";
             this.ClassBtn.Size = new System.Drawing.Size(186, 42);
@@ -121,11 +122,13 @@
             // DashBoardBtn
             // 
             this.DashBoardBtn.BackColor = System.Drawing.Color.DarkSeaGreen;
+            this.DashBoardBtn.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
             this.DashBoardBtn.Dock = System.Windows.Forms.DockStyle.Top;
             this.DashBoardBtn.FlatAppearance.BorderSize = 0;
             this.DashBoardBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.DashBoardBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.DashBoardBtn.ForeColor = System.Drawing.Color.White;
+            this.DashBoardBtn.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.DashBoardBtn.Location = new System.Drawing.Point(0, 161);
             this.DashBoardBtn.Name = "DashBoardBtn";
             this.DashBoardBtn.Size = new System.Drawing.Size(186, 42);
@@ -145,6 +148,16 @@
             this.panel2.Size = new System.Drawing.Size(186, 161);
             this.panel2.TabIndex = 0;
             // 
+            // pictureBox1
+            // 
+            this.pictureBox1.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox1.BackgroundImage")));
+            this.pictureBox1.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+            this.pictureBox1.Location = new System.Drawing.Point(38, 12);
+            this.pictureBox1.Name = "pictureBox1";
+            this.pictureBox1.Size = new System.Drawing.Size(110, 77);
+            this.pictureBox1.TabIndex = 4;
+            this.pictureBox1.TabStop = false;
+            // 
             // Palnav
             // 
             this.Palnav.BackColor = System.Drawing.Color.LawnGreen;
@@ -163,16 +176,6 @@
             this.label1.Size = new System.Drawing.Size(89, 28);
             this.label1.TabIndex = 1;
             this.label1.Text = "DitoPo";
-            // 
-            // pictureBox1
-            // 
-            this.pictureBox1.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox1.BackgroundImage")));
-            this.pictureBox1.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.pictureBox1.Location = new System.Drawing.Point(38, 12);
-            this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(110, 77);
-            this.pictureBox1.TabIndex = 4;
-            this.pictureBox1.TabStop = false;
             // 
             // AdminDasboard
             // 
