@@ -215,11 +215,12 @@
             // StudentBtn
             // 
             this.StudentBtn.BackColor = System.Drawing.Color.DarkSeaGreen;
+            this.StudentBtn.Dock = System.Windows.Forms.DockStyle.Top;
             this.StudentBtn.FlatAppearance.BorderSize = 0;
             this.StudentBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.StudentBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.StudentBtn.ForeColor = System.Drawing.Color.White;
-            this.StudentBtn.Location = new System.Drawing.Point(0, 296);
+            this.StudentBtn.Location = new System.Drawing.Point(0, 287);
             this.StudentBtn.Name = "StudentBtn";
             this.StudentBtn.Size = new System.Drawing.Size(186, 42);
             this.StudentBtn.TabIndex = 1;
@@ -229,11 +230,12 @@
             // ClassBtn
             // 
             this.ClassBtn.BackColor = System.Drawing.Color.Transparent;
+            this.ClassBtn.Dock = System.Windows.Forms.DockStyle.Top;
             this.ClassBtn.FlatAppearance.BorderSize = 0;
             this.ClassBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.ClassBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.ClassBtn.ForeColor = System.Drawing.Color.White;
-            this.ClassBtn.Location = new System.Drawing.Point(0, 248);
+            this.ClassBtn.Location = new System.Drawing.Point(0, 245);
             this.ClassBtn.Name = "ClassBtn";
             this.ClassBtn.Size = new System.Drawing.Size(186, 42);
             this.ClassBtn.TabIndex = 1;

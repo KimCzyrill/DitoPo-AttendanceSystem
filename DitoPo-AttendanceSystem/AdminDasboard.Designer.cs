@@ -56,6 +56,7 @@
             this.Attendancedtp = new System.Windows.Forms.DateTimePicker();
             this.label10 = new System.Windows.Forms.Label();
             this.label9 = new System.Windows.Forms.Label();
+            this.UserLB = new System.Windows.Forms.Label();
             this.panel1.SuspendLayout();
             this.panel2.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
@@ -100,6 +101,7 @@
             // 
             // StudentBtn
             // 
+            this.StudentBtn.Dock = System.Windows.Forms.DockStyle.Top;
             this.StudentBtn.FlatAppearance.BorderSize = 0;
             this.StudentBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.StudentBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
@@ -114,12 +116,13 @@
             // 
             // ClassBtn
             // 
+            this.ClassBtn.Dock = System.Windows.Forms.DockStyle.Top;
             this.ClassBtn.FlatAppearance.BorderSize = 0;
             this.ClassBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.ClassBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.ClassBtn.ForeColor = System.Drawing.Color.White;
             this.ClassBtn.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.ClassBtn.Location = new System.Drawing.Point(0, 248);
+            this.ClassBtn.Location = new System.Drawing.Point(0, 245);
             this.ClassBtn.Name = "ClassBtn";
             this.ClassBtn.Size = new System.Drawing.Size(186, 42);
             this.ClassBtn.TabIndex = 1;
@@ -162,6 +165,7 @@
             // 
             // panel2
             // 
+            this.panel2.Controls.Add(this.UserLB);
             this.panel2.Controls.Add(this.pictureBox1);
             this.panel2.Controls.Add(this.Palnav);
             this.panel2.Controls.Add(this.label1);
@@ -203,10 +207,10 @@
             // label6
             // 
             this.label6.AutoSize = true;
-            this.label6.Font = new System.Drawing.Font("Arial Rounded MT Bold", 18F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label6.Font = new System.Drawing.Font("Arial Rounded MT Bold", 14.25F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label6.Location = new System.Drawing.Point(3, 3);
             this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(108, 28);
+            this.label6.Size = new System.Drawing.Size(85, 22);
             this.label6.TabIndex = 6;
             this.label6.Text = "Teacher";
             // 
@@ -244,10 +248,11 @@
             // label8
             // 
             this.label8.AutoSize = true;
-            this.label8.Font = new System.Drawing.Font("Arial Rounded MT Bold", 18F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label8.Location = new System.Drawing.Point(3, 3);
+            this.label8.Dock = System.Windows.Forms.DockStyle.Top;
+            this.label8.Font = new System.Drawing.Font("Arial Rounded MT Bold", 14.25F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label8.Location = new System.Drawing.Point(0, 0);
             this.label8.Name = "label8";
-            this.label8.Size = new System.Drawing.Size(77, 28);
+            this.label8.Size = new System.Drawing.Size(60, 22);
             this.label8.TabIndex = 6;
             this.label8.Text = "Class";
             // 
@@ -274,10 +279,10 @@
             // label7
             // 
             this.label7.AutoSize = true;
-            this.label7.Font = new System.Drawing.Font("Arial Rounded MT Bold", 18F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label7.Font = new System.Drawing.Font("Arial Rounded MT Bold", 14.25F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label7.Location = new System.Drawing.Point(3, 3);
             this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(101, 28);
+            this.label7.Size = new System.Drawing.Size(82, 22);
             this.label7.TabIndex = 6;
             this.label7.Text = "Student";
             // 
@@ -374,6 +379,17 @@
             this.label9.TabIndex = 6;
             this.label9.Text = "Attendance record";
             // 
+            // UserLB
+            // 
+            this.UserLB.AutoSize = true;
+            this.UserLB.Font = new System.Drawing.Font("Arial Narrow", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.UserLB.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
+            this.UserLB.Location = new System.Drawing.Point(74, 138);
+            this.UserLB.Name = "UserLB";
+            this.UserLB.Size = new System.Drawing.Size(36, 20);
+            this.UserLB.TabIndex = 13;
+            this.UserLB.Text = "user";
+            // 
             // AdminDasboard
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -435,5 +451,6 @@
         private System.Windows.Forms.Label label7;
         private System.Windows.Forms.Label label10;
         private System.Windows.Forms.Label label9;
+        private System.Windows.Forms.Label UserLB;
     }
 }
