@@ -19,6 +19,7 @@ namespace DitoPo_AttendanceSystem
         public AdminManagement()
         {
             InitializeComponent();
+            UserLB.Text = AdminNamedisplay.AdminName;
             LoadEmployeeData();
             ValidateFields();
             ClearField();
@@ -330,30 +331,30 @@ namespace DitoPo_AttendanceSystem
 
         private void LogOutBtn_Click(object sender, EventArgs e)
         {
-            LogIn logIn = new LogIn();
-            logIn.Show();
-            this.Close();
+            RoleForm logOn = new RoleForm();
+            logOn.Show();
+            this.Hide();
         }
 
         private void DashBoardBtn_Click(object sender, EventArgs e)
         {
-            LogIn logIn = new LogIn();
-            logIn.Show();
-            this.Close();
+            AdminDasboard dashboard = new AdminDasboard();
+            dashboard.Show();
+            this.Hide();
         }
 
         private void ClassBtn_Click(object sender, EventArgs e)
         {
             ClassForm classForm = new ClassForm();
             classForm.Show();
-            this.Close();
+            this.Hide();
         }
 
         private void Studentbtn_Click(object sender, EventArgs e)
         {
             StudentForm studentForm = new StudentForm();
             studentForm.Show();
-            this.Close();
+            this.Hide();
         }
     }
 }

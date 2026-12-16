@@ -31,6 +31,8 @@
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(EmpReport));
             this.label8 = new System.Windows.Forms.Label();
             this.groupBox1 = new System.Windows.Forms.GroupBox();
+            this.BackBtn = new System.Windows.Forms.Button();
+            this.Reportdtp = new System.Windows.Forms.DateTimePicker();
             this.textLB = new System.Windows.Forms.Label();
             this.ClassListCB = new System.Windows.Forms.ComboBox();
             this.ListStudentdgv = new System.Windows.Forms.DataGridView();
@@ -45,8 +47,6 @@
             this.label5 = new System.Windows.Forms.Label();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.Palnav = new System.Windows.Forms.Panel();
-            this.Reportdtp = new System.Windows.Forms.DateTimePicker();
-            this.BackBtn = new System.Windows.Forms.Button();
             this.groupBox1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.ListStudentdgv)).BeginInit();
             this.panel1.SuspendLayout();
@@ -78,6 +78,27 @@
             this.groupBox1.Size = new System.Drawing.Size(701, 451);
             this.groupBox1.TabIndex = 11;
             this.groupBox1.TabStop = false;
+            // 
+            // BackBtn
+            // 
+            this.BackBtn.BackColor = System.Drawing.Color.DodgerBlue;
+            this.BackBtn.FlatAppearance.BorderSize = 0;
+            this.BackBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.BackBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.BackBtn.ForeColor = System.Drawing.Color.White;
+            this.BackBtn.Location = new System.Drawing.Point(614, 17);
+            this.BackBtn.Name = "BackBtn";
+            this.BackBtn.Size = new System.Drawing.Size(75, 23);
+            this.BackBtn.TabIndex = 23;
+            this.BackBtn.Text = "Back";
+            this.BackBtn.UseVisualStyleBackColor = false;
+            // 
+            // Reportdtp
+            // 
+            this.Reportdtp.Location = new System.Drawing.Point(405, 20);
+            this.Reportdtp.Name = "Reportdtp";
+            this.Reportdtp.Size = new System.Drawing.Size(200, 20);
+            this.Reportdtp.TabIndex = 22;
             // 
             // textLB
             // 
@@ -155,6 +176,7 @@
             this.LogOutBtn.TabIndex = 1;
             this.LogOutBtn.Text = "Log out";
             this.LogOutBtn.UseVisualStyleBackColor = false;
+            this.LogOutBtn.Click += new System.EventHandler(this.LogOutBtn_Click);
             // 
             // ClassListBtn
             // 
@@ -256,27 +278,6 @@
             this.Palnav.Size = new System.Drawing.Size(3, 100);
             this.Palnav.TabIndex = 2;
             // 
-            // Reportdtp
-            // 
-            this.Reportdtp.Location = new System.Drawing.Point(405, 20);
-            this.Reportdtp.Name = "Reportdtp";
-            this.Reportdtp.Size = new System.Drawing.Size(200, 20);
-            this.Reportdtp.TabIndex = 22;
-            // 
-            // BackBtn
-            // 
-            this.BackBtn.BackColor = System.Drawing.Color.DodgerBlue;
-            this.BackBtn.FlatAppearance.BorderSize = 0;
-            this.BackBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.BackBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.BackBtn.ForeColor = System.Drawing.Color.White;
-            this.BackBtn.Location = new System.Drawing.Point(614, 17);
-            this.BackBtn.Name = "BackBtn";
-            this.BackBtn.Size = new System.Drawing.Size(75, 23);
-            this.BackBtn.TabIndex = 23;
-            this.BackBtn.Text = "Back";
-            this.BackBtn.UseVisualStyleBackColor = false;
-            // 
             // EmpReport
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -285,6 +286,7 @@
             this.Controls.Add(this.label8);
             this.Controls.Add(this.groupBox1);
             this.Controls.Add(this.panel1);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
             this.Name = "EmpReport";
             this.Text = "EmpReport";
             this.groupBox1.ResumeLayout(false);

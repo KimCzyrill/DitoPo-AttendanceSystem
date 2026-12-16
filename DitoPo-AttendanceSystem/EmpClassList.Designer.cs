@@ -161,7 +161,7 @@
             this.UserLB.AutoSize = true;
             this.UserLB.Font = new System.Drawing.Font("Arial Narrow", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.UserLB.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
-            this.UserLB.Location = new System.Drawing.Point(71, 138);
+            this.UserLB.Location = new System.Drawing.Point(45, 138);
             this.UserLB.Name = "UserLB";
             this.UserLB.Size = new System.Drawing.Size(36, 20);
             this.UserLB.TabIndex = 11;
@@ -261,6 +261,7 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.MintCream;
             this.ClientSize = new System.Drawing.Size(935, 538);
+            this.ControlBox = false;
             this.Controls.Add(this.label8);
             this.Controls.Add(this.groupBox1);
             this.Controls.Add(this.panel1);

@@ -1,4 +1,6 @@
-﻿using System;
+﻿using MySql.Data.MySqlClient;
+using MySqlX.XDevAPI;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -7,7 +9,6 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
-using MySql.Data.MySqlClient;
 
 namespace DitoPo_AttendanceSystem
 {
@@ -47,7 +48,9 @@ namespace DitoPo_AttendanceSystem
                         {
                             if (reader.HasRows)
                             {
-                               
+                                reader.Read();                                        
+                                AdminNamedisplay.AdminName = reader["username"].ToString();
+                                
                                 AdminDasboard admin = new AdminDasboard();
                                 admin.Show();
                                 this.Hide();

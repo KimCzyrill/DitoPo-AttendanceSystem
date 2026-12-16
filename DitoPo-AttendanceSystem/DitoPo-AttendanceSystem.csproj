@@ -105,6 +105,7 @@
     <Compile Include="AdminManagement.Designer.cs">
       <DependentUpon>AdminManagement.cs</DependentUpon>
     </Compile>
+    <Compile Include="AdminNamedisplay.cs" />
     <Compile Include="ClassForm.cs">
       <SubType>Form</SubType>
     </Compile>

@@ -46,6 +46,7 @@
             this.ManagementBtn = new System.Windows.Forms.Button();
             this.DashBoardBtn = new System.Windows.Forms.Button();
             this.panel2 = new System.Windows.Forms.Panel();
+            this.UserLB = new System.Windows.Forms.Label();
             this.label4 = new System.Windows.Forms.Label();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.Palnav = new System.Windows.Forms.Panel();
@@ -276,6 +277,7 @@
             // 
             // panel2
             // 
+            this.panel2.Controls.Add(this.UserLB);
             this.panel2.Controls.Add(this.label4);
             this.panel2.Controls.Add(this.pictureBox1);
             this.panel2.Controls.Add(this.Palnav);
@@ -284,6 +286,17 @@
             this.panel2.Name = "panel2";
             this.panel2.Size = new System.Drawing.Size(186, 161);
             this.panel2.TabIndex = 0;
+            // 
+            // UserLB
+            // 
+            this.UserLB.AutoSize = true;
+            this.UserLB.Font = new System.Drawing.Font("Arial Narrow", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.UserLB.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
+            this.UserLB.Location = new System.Drawing.Point(45, 141);
+            this.UserLB.Name = "UserLB";
+            this.UserLB.Size = new System.Drawing.Size(36, 20);
+            this.UserLB.TabIndex = 14;
+            this.UserLB.Text = "user";
             // 
             // label4
             // 
@@ -408,6 +421,7 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.MintCream;
             this.ClientSize = new System.Drawing.Size(935, 538);
+            this.ControlBox = false;
             this.Controls.Add(this.label6);
             this.Controls.Add(this.groupBox2);
             this.Controls.Add(this.groupBox1);
@@ -457,5 +471,6 @@
         private System.Windows.Forms.Label label4;
         private System.Windows.Forms.ComboBox ListClassCB;
         private System.Windows.Forms.Label label5;
+        private System.Windows.Forms.Label UserLB;
     }
 }

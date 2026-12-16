@@ -227,7 +227,7 @@
             this.groupBox1.Controls.Add(this.panel3);
             this.groupBox1.Location = new System.Drawing.Point(221, 65);
             this.groupBox1.Name = "groupBox1";
-            this.groupBox1.Size = new System.Drawing.Size(660, 112);
+            this.groupBox1.Size = new System.Drawing.Size(702, 112);
             this.groupBox1.TabIndex = 7;
             this.groupBox1.TabStop = false;
             // 
@@ -237,7 +237,7 @@
             this.panel5.Controls.Add(this.pictureBox4);
             this.panel5.Controls.Add(this.CountClassTB);
             this.panel5.Controls.Add(this.label8);
-            this.panel5.Location = new System.Drawing.Point(470, 19);
+            this.panel5.Location = new System.Drawing.Point(510, 19);
             this.panel5.Name = "panel5";
             this.panel5.Size = new System.Drawing.Size(172, 77);
             this.panel5.TabIndex = 8;
@@ -269,7 +269,7 @@
             this.panel4.Controls.Add(this.pictureBox3);
             this.panel4.Controls.Add(this.CountStudentLB);
             this.panel4.Controls.Add(this.label7);
-            this.panel4.Location = new System.Drawing.Point(236, 19);
+            this.panel4.Location = new System.Drawing.Point(259, 19);
             this.panel4.Name = "panel4";
             this.panel4.Size = new System.Drawing.Size(172, 77);
             this.panel4.TabIndex = 8;
@@ -393,7 +393,7 @@
             this.UserLB.AutoSize = true;
             this.UserLB.Font = new System.Drawing.Font("Arial Narrow", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.UserLB.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
-            this.UserLB.Location = new System.Drawing.Point(74, 138);
+            this.UserLB.Location = new System.Drawing.Point(47, 141);
             this.UserLB.Name = "UserLB";
             this.UserLB.Size = new System.Drawing.Size(36, 20);
             this.UserLB.TabIndex = 13;
@@ -435,6 +435,7 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.MintCream;
             this.ClientSize = new System.Drawing.Size(935, 538);
+            this.ControlBox = false;
             this.Controls.Add(this.groupBox2);
             this.Controls.Add(this.label9);
             this.Controls.Add(this.label10);

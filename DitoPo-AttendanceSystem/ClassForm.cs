@@ -18,6 +18,7 @@ namespace DitoPo_AttendanceSystem
         public ClassForm()
         {
             InitializeComponent();
+            UserLB.Text = AdminNamedisplay.AdminName;
             LoadGrade();
             loadClass();
             LoadTeachers();
@@ -370,8 +371,8 @@ namespace DitoPo_AttendanceSystem
 
         private void LogOutBtn_Click(object sender, EventArgs e)
         {
-            LogIn logIn = new LogIn();
-            logIn.Show();
+            RoleForm logOn = new RoleForm();
+            logOn.Show();
             this.Hide();
         }
 

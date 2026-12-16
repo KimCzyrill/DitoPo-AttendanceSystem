@@ -18,6 +18,7 @@ namespace DitoPo_AttendanceSystem
         public AdminDasboard()
         {
             InitializeComponent();
+            UserLB.Text = AdminNamedisplay.AdminName;
             LoadCounts();
             SetupAttendanceGrid();
             LoadClassCombo();
@@ -152,30 +153,30 @@ namespace DitoPo_AttendanceSystem
 
         private void LogOutBtn_Click(object sender, EventArgs e)
         {
-            LogIn logIn = new LogIn();
-            logIn.Show();
-            this.Close();
+            RoleForm logOn = new RoleForm();
+            logOn.Show();
+            this.Hide();
         }
 
         private void ManagementBtn_Click(object sender, EventArgs e)
         {
             AdminManagement adminManagement = new AdminManagement();
             adminManagement.Show();
-            this.Close();
+            this.Hide();
         }
 
         private void ClassBtn_Click(object sender, EventArgs e)
         {
             ClassForm frm = new ClassForm();
             frm.Show();
-            this.Close();
+            this.Hide();
         }
 
         private void StudentBtn_Click(object sender, EventArgs e)
         {
             StudentForm frm = new StudentForm();
             frm.Show();
-            this.Close();
+            this.Hide();
         }
 
         private void AttendanceListView_CellContentClick(object sender, DataGridViewCellEventArgs e)

@@ -1,4 +1,6 @@
-﻿using System;
+﻿using MySql.Data.MySqlClient;
+using MySqlX.XDevAPI;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -8,7 +10,6 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 using System.Xml.Linq;
-using MySql.Data.MySqlClient;
 using static System.Collections.Specialized.BitVector32;
 
 
@@ -21,6 +22,7 @@ namespace DitoPo_AttendanceSystem
         public StudentForm()
         {
             InitializeComponent();
+            UserLB.Text = AdminNamedisplay.AdminName;
             LoadGender();
             LoadClasses();
             LoadStudent();
@@ -332,28 +334,28 @@ namespace DitoPo_AttendanceSystem
         {
             AdminManagement adminManagement = new AdminManagement();
             adminManagement.Show();
-            this.Close();
+            this.Hide();
         }
 
         private void DashBoardBtn_Click(object sender, EventArgs e)
         {
             AdminDasboard adminDasboard = new AdminDasboard();
             adminDasboard.Show();
-            this.Close();
+            this.Hide();
         }
 
         private void ClassBtn_Click(object sender, EventArgs e)
         {
             ClassForm classForm = new ClassForm();
             classForm.Show();
-            this.Close();
+            this.Hide();
         }
 
         private void LogOutBtn_Click(object sender, EventArgs e)
         {
-            LogIn logIn = new LogIn();
-            logIn.Show();
-            this.Close();
+            RoleForm logOn = new RoleForm();
+            logOn.Show();
+            this.Hide();
         }
 
         private void SearchBtn_Click(object sender, EventArgs e)

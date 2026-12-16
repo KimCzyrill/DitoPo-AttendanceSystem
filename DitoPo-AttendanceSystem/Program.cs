@@ -16,7 +16,7 @@ namespace DitoPo_AttendanceSystem
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new EmpLogin());
+            Application.Run(new LogIn());
         }
     }
 }

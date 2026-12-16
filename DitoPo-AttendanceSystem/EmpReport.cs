@@ -8,6 +8,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using MySql.Data.MySqlClient;
 
 namespace DitoPo_AttendanceSystem
 {
@@ -287,6 +288,13 @@ namespace DitoPo_AttendanceSystem
         {
             EmpStudentList empStudentList = new EmpStudentList(teacherId);
             empStudentList.Show();
+            this.Hide();
+        }
+
+        private void LogOutBtn_Click(object sender, EventArgs e)
+        {
+            RoleForm logOn = new RoleForm();
+            logOn.Show();
             this.Hide();
         }
     }
