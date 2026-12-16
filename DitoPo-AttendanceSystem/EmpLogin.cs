@@ -41,10 +41,11 @@ namespace DitoPo_AttendanceSystem
 
                         using (MySqlDataReader reader = cmd.ExecuteReader())
                         {
-                            if (reader.HasRows)
+                            if (reader.Read())
                             {
+                                int loggedInTeacher = Convert.ToInt32(reader["teacher_id"]);
                                 this.Hide();
-                                EmployDashboard employee = new EmployDashboard();
+                                EmployDashboard employee = new EmployDashboard(loggedInTeacher);
                                 employee.Show();
                         
                             }

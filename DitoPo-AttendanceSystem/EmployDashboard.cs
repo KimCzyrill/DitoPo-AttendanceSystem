@@ -12,21 +12,24 @@ namespace DitoPo_AttendanceSystem
 {
     public partial class EmployDashboard : Form
     {
-        public EmployDashboard()
+        string connectionString = "Server=127.0.0.1; Database=DitoPo_db; Uid=root; Pwd=;";
+        private int teacherId;
+        public EmployDashboard(int teacherId)
         {
             InitializeComponent();
+            this.teacherId = teacherId;
         }
 
         private void ClassListBtn_Click(object sender, EventArgs e)
         {
-            EmpClassList empClassList = new EmpClassList();
+            EmpClassList empClassList = new EmpClassList(teacherId);
             empClassList.Show();
             this.Hide();
         }
 
         private void StudentListBtn_Click(object sender, EventArgs e)
         {
-            EmpStudentList empStudentList = new EmpStudentList();
+            EmpStudentList empStudentList = new EmpStudentList(this.teacherId);
             empStudentList.Show();
             this.Hide();
         }

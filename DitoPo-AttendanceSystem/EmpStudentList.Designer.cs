@@ -35,19 +35,22 @@
             this.StudentListBtn = new System.Windows.Forms.Button();
             this.DashBoardBtn = new System.Windows.Forms.Button();
             this.panel2 = new System.Windows.Forms.Panel();
+            this.UserLB = new System.Windows.Forms.Label();
             this.label5 = new System.Windows.Forms.Label();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.Palnav = new System.Windows.Forms.Panel();
             this.groupBox1 = new System.Windows.Forms.GroupBox();
-            this.label8 = new System.Windows.Forms.Label();
+            this.textLB = new System.Windows.Forms.Label();
+            this.ListClassCB = new System.Windows.Forms.ComboBox();
+            this.ListStudentdgv = new System.Windows.Forms.DataGridView();
             this.SearchTB = new System.Windows.Forms.TextBox();
             this.SearchBtn = new System.Windows.Forms.Button();
-            this.StudentListdvg = new System.Windows.Forms.DataGridView();
+            this.label8 = new System.Windows.Forms.Label();
             this.panel1.SuspendLayout();
             this.panel2.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.groupBox1.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.StudentListdvg)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.ListStudentdgv)).BeginInit();
             this.SuspendLayout();
             // 
             // panel1
@@ -127,6 +130,7 @@
             // 
             // panel2
             // 
+            this.panel2.Controls.Add(this.UserLB);
             this.panel2.Controls.Add(this.label5);
             this.panel2.Controls.Add(this.pictureBox1);
             this.panel2.Controls.Add(this.Palnav);
@@ -135,6 +139,17 @@
             this.panel2.Name = "panel2";
             this.panel2.Size = new System.Drawing.Size(186, 161);
             this.panel2.TabIndex = 0;
+            // 
+            // UserLB
+            // 
+            this.UserLB.AutoSize = true;
+            this.UserLB.Font = new System.Drawing.Font("Arial Narrow", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.UserLB.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
+            this.UserLB.Location = new System.Drawing.Point(67, 138);
+            this.UserLB.Name = "UserLB";
+            this.UserLB.Size = new System.Drawing.Size(36, 20);
+            this.UserLB.TabIndex = 10;
+            this.UserLB.Text = "user";
             // 
             // label5
             // 
@@ -168,7 +183,9 @@
             // groupBox1
             // 
             this.groupBox1.BackColor = System.Drawing.Color.Transparent;
-            this.groupBox1.Controls.Add(this.StudentListdvg);
+            this.groupBox1.Controls.Add(this.textLB);
+            this.groupBox1.Controls.Add(this.ListClassCB);
+            this.groupBox1.Controls.Add(this.ListStudentdgv);
             this.groupBox1.Controls.Add(this.SearchTB);
             this.groupBox1.Controls.Add(this.SearchBtn);
             this.groupBox1.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -178,25 +195,46 @@
             this.groupBox1.TabIndex = 8;
             this.groupBox1.TabStop = false;
             // 
-            // label8
+            // textLB
             // 
-            this.label8.AutoSize = true;
-            this.label8.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label8.Location = new System.Drawing.Point(220, 24);
-            this.label8.Name = "label8";
-            this.label8.Size = new System.Drawing.Size(107, 20);
-            this.label8.TabIndex = 3;
-            this.label8.Text = "Student List";
+            this.textLB.AutoSize = true;
+            this.textLB.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.textLB.Location = new System.Drawing.Point(15, 25);
+            this.textLB.Name = "textLB";
+            this.textLB.Size = new System.Drawing.Size(41, 13);
+            this.textLB.TabIndex = 21;
+            this.textLB.Text = "Class:";
+            // 
+            // ListClassCB
+            // 
+            this.ListClassCB.BackColor = System.Drawing.SystemColors.ControlLight;
+            this.ListClassCB.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.ListClassCB.FormattingEnabled = true;
+            this.ListClassCB.Location = new System.Drawing.Point(62, 19);
+            this.ListClassCB.Name = "ListClassCB";
+            this.ListClassCB.Size = new System.Drawing.Size(227, 21);
+            this.ListClassCB.TabIndex = 20;
+            // 
+            // ListStudentdgv
+            // 
+            this.ListStudentdgv.AllowUserToAddRows = false;
+            this.ListStudentdgv.AllowUserToDeleteRows = false;
+            this.ListStudentdgv.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.ListStudentdgv.Location = new System.Drawing.Point(12, 50);
+            this.ListStudentdgv.Name = "ListStudentdgv";
+            this.ListStudentdgv.ReadOnly = true;
+            this.ListStudentdgv.Size = new System.Drawing.Size(677, 391);
+            this.ListStudentdgv.TabIndex = 2;
             // 
             // SearchTB
             // 
             this.SearchTB.BackColor = System.Drawing.SystemColors.ControlLight;
             this.SearchTB.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.SearchTB.Font = new System.Drawing.Font("Arial", 18F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.SearchTB.Location = new System.Drawing.Point(313, 19);
+            this.SearchTB.Location = new System.Drawing.Point(346, 19);
             this.SearchTB.Multiline = true;
             this.SearchTB.Name = "SearchTB";
-            this.SearchTB.Size = new System.Drawing.Size(295, 25);
+            this.SearchTB.Size = new System.Drawing.Size(262, 25);
             this.SearchTB.TabIndex = 0;
             // 
             // SearchBtn
@@ -213,16 +251,15 @@
             this.SearchBtn.Text = "SEARCH";
             this.SearchBtn.UseVisualStyleBackColor = false;
             // 
-            // StudentListdvg
+            // label8
             // 
-            this.StudentListdvg.AllowUserToAddRows = false;
-            this.StudentListdvg.AllowUserToDeleteRows = false;
-            this.StudentListdvg.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.StudentListdvg.Location = new System.Drawing.Point(12, 50);
-            this.StudentListdvg.Name = "StudentListdvg";
-            this.StudentListdvg.ReadOnly = true;
-            this.StudentListdvg.Size = new System.Drawing.Size(677, 391);
-            this.StudentListdvg.TabIndex = 2;
+            this.label8.AutoSize = true;
+            this.label8.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label8.Location = new System.Drawing.Point(220, 24);
+            this.label8.Name = "label8";
+            this.label8.Size = new System.Drawing.Size(107, 20);
+            this.label8.TabIndex = 3;
+            this.label8.Text = "Student List";
             // 
             // EmpStudentList
             // 
@@ -241,7 +278,7 @@
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.groupBox1.ResumeLayout(false);
             this.groupBox1.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.StudentListdvg)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.ListStudentdgv)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -262,6 +299,9 @@
         private System.Windows.Forms.TextBox SearchTB;
         private System.Windows.Forms.Button SearchBtn;
         private System.Windows.Forms.Label label8;
-        private System.Windows.Forms.DataGridView StudentListdvg;
+        private System.Windows.Forms.DataGridView ListStudentdgv;
+        private System.Windows.Forms.Label UserLB;
+        private System.Windows.Forms.ComboBox ListClassCB;
+        private System.Windows.Forms.Label textLB;
     }
 }
