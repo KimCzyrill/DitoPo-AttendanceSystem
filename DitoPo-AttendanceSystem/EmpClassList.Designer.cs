@@ -69,6 +69,7 @@
             // 
             // reporBtn
             // 
+            this.reporBtn.Cursor = System.Windows.Forms.Cursors.Hand;
             this.reporBtn.Dock = System.Windows.Forms.DockStyle.Top;
             this.reporBtn.FlatAppearance.BorderSize = 0;
             this.reporBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -85,6 +86,7 @@
             // LogOutBtn
             // 
             this.LogOutBtn.BackColor = System.Drawing.Color.Transparent;
+            this.LogOutBtn.Cursor = System.Windows.Forms.Cursors.Hand;
             this.LogOutBtn.Dock = System.Windows.Forms.DockStyle.Bottom;
             this.LogOutBtn.FlatAppearance.BorderSize = 0;
             this.LogOutBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -115,6 +117,7 @@
             // 
             // StudentListBtn
             // 
+            this.StudentListBtn.Cursor = System.Windows.Forms.Cursors.Hand;
             this.StudentListBtn.Dock = System.Windows.Forms.DockStyle.Top;
             this.StudentListBtn.FlatAppearance.BorderSize = 0;
             this.StudentListBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -131,6 +134,7 @@
             // DashBoardBtn
             // 
             this.DashBoardBtn.BackColor = System.Drawing.Color.Transparent;
+            this.DashBoardBtn.Cursor = System.Windows.Forms.Cursors.Hand;
             this.DashBoardBtn.Dock = System.Windows.Forms.DockStyle.Top;
             this.DashBoardBtn.FlatAppearance.BorderSize = 0;
             this.DashBoardBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -234,6 +238,7 @@
             // SearchBtn
             // 
             this.SearchBtn.BackColor = System.Drawing.Color.DarkGreen;
+            this.SearchBtn.Cursor = System.Windows.Forms.Cursors.Hand;
             this.SearchBtn.FlatAppearance.BorderColor = System.Drawing.Color.Green;
             this.SearchBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.SearchBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));

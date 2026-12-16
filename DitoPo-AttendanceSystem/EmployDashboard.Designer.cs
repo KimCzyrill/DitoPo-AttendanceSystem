@@ -98,6 +98,7 @@
             // 
             // reporBtn
             // 
+            this.reporBtn.Cursor = System.Windows.Forms.Cursors.Hand;
             this.reporBtn.Dock = System.Windows.Forms.DockStyle.Top;
             this.reporBtn.FlatAppearance.BorderSize = 0;
             this.reporBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -114,6 +115,7 @@
             // LogOutBtn
             // 
             this.LogOutBtn.BackColor = System.Drawing.Color.Transparent;
+            this.LogOutBtn.Cursor = System.Windows.Forms.Cursors.Hand;
             this.LogOutBtn.Dock = System.Windows.Forms.DockStyle.Bottom;
             this.LogOutBtn.FlatAppearance.BorderSize = 0;
             this.LogOutBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -129,6 +131,7 @@
             // 
             // ClassListBtn
             // 
+            this.ClassListBtn.Cursor = System.Windows.Forms.Cursors.Hand;
             this.ClassListBtn.Dock = System.Windows.Forms.DockStyle.Top;
             this.ClassListBtn.FlatAppearance.BorderSize = 0;
             this.ClassListBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -144,6 +147,7 @@
             // 
             // StudentListBtn
             // 
+            this.StudentListBtn.Cursor = System.Windows.Forms.Cursors.Hand;
             this.StudentListBtn.Dock = System.Windows.Forms.DockStyle.Top;
             this.StudentListBtn.FlatAppearance.BorderSize = 0;
             this.StudentListBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -240,6 +244,7 @@
             // AddClassBtn
             // 
             this.AddClassBtn.BackColor = System.Drawing.Color.SandyBrown;
+            this.AddClassBtn.Cursor = System.Windows.Forms.Cursors.Hand;
             this.AddClassBtn.FlatAppearance.BorderColor = System.Drawing.Color.Green;
             this.AddClassBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.AddClassBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
@@ -278,6 +283,7 @@
             // ListAttendanceCB
             // 
             this.ListAttendanceCB.BackColor = System.Drawing.SystemColors.ControlLight;
+            this.ListAttendanceCB.Cursor = System.Windows.Forms.Cursors.Hand;
             this.ListAttendanceCB.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.ListAttendanceCB.FormattingEnabled = true;
             this.ListAttendanceCB.Location = new System.Drawing.Point(340, 22);
@@ -287,6 +293,7 @@
             // 
             // Attendancedtp
             // 
+            this.Attendancedtp.Cursor = System.Windows.Forms.Cursors.Hand;
             this.Attendancedtp.Location = new System.Drawing.Point(26, 23);
             this.Attendancedtp.Name = "Attendancedtp";
             this.Attendancedtp.Size = new System.Drawing.Size(196, 20);

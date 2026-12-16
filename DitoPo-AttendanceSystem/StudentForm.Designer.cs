@@ -68,6 +68,7 @@
             // GenderCB
             // 
             this.GenderCB.BackColor = System.Drawing.SystemColors.ControlLight;
+            this.GenderCB.Cursor = System.Windows.Forms.Cursors.Hand;
             this.GenderCB.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.GenderCB.Font = new System.Drawing.Font("Arial Narrow", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.GenderCB.FormattingEnabled = true;
@@ -143,6 +144,7 @@
             // DeleteStudentBtn
             // 
             this.DeleteStudentBtn.BackColor = System.Drawing.Color.IndianRed;
+            this.DeleteStudentBtn.Cursor = System.Windows.Forms.Cursors.Hand;
             this.DeleteStudentBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.DeleteStudentBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.DeleteStudentBtn.ForeColor = System.Drawing.Color.White;
@@ -157,6 +159,7 @@
             // UpdateStudentBtn
             // 
             this.UpdateStudentBtn.BackColor = System.Drawing.SystemColors.Highlight;
+            this.UpdateStudentBtn.Cursor = System.Windows.Forms.Cursors.Hand;
             this.UpdateStudentBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.UpdateStudentBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.UpdateStudentBtn.ForeColor = System.Drawing.Color.White;
@@ -171,6 +174,7 @@
             // AddSTudentBtn
             // 
             this.AddSTudentBtn.BackColor = System.Drawing.Color.Green;
+            this.AddSTudentBtn.Cursor = System.Windows.Forms.Cursors.Hand;
             this.AddSTudentBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.AddSTudentBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.AddSTudentBtn.ForeColor = System.Drawing.Color.White;
@@ -200,6 +204,7 @@
             // LogOutBtn
             // 
             this.LogOutBtn.BackColor = System.Drawing.Color.Transparent;
+            this.LogOutBtn.Cursor = System.Windows.Forms.Cursors.Hand;
             this.LogOutBtn.Dock = System.Windows.Forms.DockStyle.Bottom;
             this.LogOutBtn.FlatAppearance.BorderSize = 0;
             this.LogOutBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -231,6 +236,7 @@
             // ClassBtn
             // 
             this.ClassBtn.BackColor = System.Drawing.Color.Transparent;
+            this.ClassBtn.Cursor = System.Windows.Forms.Cursors.Hand;
             this.ClassBtn.Dock = System.Windows.Forms.DockStyle.Top;
             this.ClassBtn.FlatAppearance.BorderSize = 0;
             this.ClassBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -246,6 +252,7 @@
             // 
             // ManagementBtn
             // 
+            this.ManagementBtn.Cursor = System.Windows.Forms.Cursors.Hand;
             this.ManagementBtn.Dock = System.Windows.Forms.DockStyle.Top;
             this.ManagementBtn.FlatAppearance.BorderSize = 0;
             this.ManagementBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -262,6 +269,7 @@
             // DashBoardBtn
             // 
             this.DashBoardBtn.BackColor = System.Drawing.Color.Transparent;
+            this.DashBoardBtn.Cursor = System.Windows.Forms.Cursors.Hand;
             this.DashBoardBtn.Dock = System.Windows.Forms.DockStyle.Top;
             this.DashBoardBtn.FlatAppearance.BorderSize = 0;
             this.DashBoardBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -353,6 +361,7 @@
             // SearchBtn
             // 
             this.SearchBtn.BackColor = System.Drawing.Color.DarkGreen;
+            this.SearchBtn.Cursor = System.Windows.Forms.Cursors.Hand;
             this.SearchBtn.FlatAppearance.BorderColor = System.Drawing.Color.Green;
             this.SearchBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.SearchBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
@@ -388,6 +397,7 @@
             // ListClassCB
             // 
             this.ListClassCB.BackColor = System.Drawing.SystemColors.ControlLight;
+            this.ListClassCB.Cursor = System.Windows.Forms.Cursors.Hand;
             this.ListClassCB.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.ListClassCB.FormattingEnabled = true;
             this.ListClassCB.Location = new System.Drawing.Point(121, 102);

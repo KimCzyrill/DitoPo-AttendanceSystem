@@ -71,6 +71,7 @@
             // 
             // reporBtn
             // 
+            this.reporBtn.Cursor = System.Windows.Forms.Cursors.Hand;
             this.reporBtn.Dock = System.Windows.Forms.DockStyle.Top;
             this.reporBtn.FlatAppearance.BorderSize = 0;
             this.reporBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -87,6 +88,7 @@
             // LogOutBtn
             // 
             this.LogOutBtn.BackColor = System.Drawing.Color.Transparent;
+            this.LogOutBtn.Cursor = System.Windows.Forms.Cursors.Hand;
             this.LogOutBtn.Dock = System.Windows.Forms.DockStyle.Bottom;
             this.LogOutBtn.FlatAppearance.BorderSize = 0;
             this.LogOutBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -103,6 +105,7 @@
             // ClassListBtn
             // 
             this.ClassListBtn.BackColor = System.Drawing.Color.Transparent;
+            this.ClassListBtn.Cursor = System.Windows.Forms.Cursors.Hand;
             this.ClassListBtn.Dock = System.Windows.Forms.DockStyle.Top;
             this.ClassListBtn.FlatAppearance.BorderSize = 0;
             this.ClassListBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -134,6 +137,7 @@
             // DashBoardBtn
             // 
             this.DashBoardBtn.BackColor = System.Drawing.Color.Transparent;
+            this.DashBoardBtn.Cursor = System.Windows.Forms.Cursors.Hand;
             this.DashBoardBtn.Dock = System.Windows.Forms.DockStyle.Top;
             this.DashBoardBtn.FlatAppearance.BorderSize = 0;
             this.DashBoardBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -164,7 +168,7 @@
             this.UserLB.AutoSize = true;
             this.UserLB.Font = new System.Drawing.Font("Arial Narrow", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.UserLB.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
-            this.UserLB.Location = new System.Drawing.Point(69, 138);
+            this.UserLB.Location = new System.Drawing.Point(45, 141);
             this.UserLB.Name = "UserLB";
             this.UserLB.Size = new System.Drawing.Size(36, 20);
             this.UserLB.TabIndex = 10;
@@ -227,6 +231,7 @@
             // ListClassCB
             // 
             this.ListClassCB.BackColor = System.Drawing.SystemColors.ControlLight;
+            this.ListClassCB.Cursor = System.Windows.Forms.Cursors.Hand;
             this.ListClassCB.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.ListClassCB.FormattingEnabled = true;
             this.ListClassCB.Location = new System.Drawing.Point(62, 19);
@@ -259,6 +264,7 @@
             // SearchBtn
             // 
             this.SearchBtn.BackColor = System.Drawing.Color.DarkGreen;
+            this.SearchBtn.Cursor = System.Windows.Forms.Cursors.Hand;
             this.SearchBtn.FlatAppearance.BorderColor = System.Drawing.Color.Green;
             this.SearchBtn.FlatAppearance.BorderSize = 0;
             this.SearchBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;

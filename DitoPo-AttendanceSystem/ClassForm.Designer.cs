@@ -55,10 +55,10 @@
             this.ManagementBtn = new System.Windows.Forms.Button();
             this.DashBoardBtn = new System.Windows.Forms.Button();
             this.panel2 = new System.Windows.Forms.Panel();
+            this.UserLB = new System.Windows.Forms.Label();
             this.label7 = new System.Windows.Forms.Label();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.Palnav = new System.Windows.Forms.Panel();
-            this.UserLB = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.ClassGridView)).BeginInit();
             this.groupBox1.SuspendLayout();
             this.groupBox2.SuspendLayout();
@@ -70,6 +70,7 @@
             // AddClassBtn
             // 
             this.AddClassBtn.BackColor = System.Drawing.Color.Green;
+            this.AddClassBtn.Cursor = System.Windows.Forms.Cursors.Hand;
             this.AddClassBtn.FlatAppearance.BorderColor = System.Drawing.Color.Green;
             this.AddClassBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.AddClassBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
@@ -97,6 +98,7 @@
             // UpdateClassBtn
             // 
             this.UpdateClassBtn.BackColor = System.Drawing.SystemColors.MenuHighlight;
+            this.UpdateClassBtn.Cursor = System.Windows.Forms.Cursors.Hand;
             this.UpdateClassBtn.FlatAppearance.BorderColor = System.Drawing.SystemColors.MenuHighlight;
             this.UpdateClassBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.UpdateClassBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
@@ -112,6 +114,7 @@
             // DeleteClassBtn
             // 
             this.DeleteClassBtn.BackColor = System.Drawing.Color.IndianRed;
+            this.DeleteClassBtn.Cursor = System.Windows.Forms.Cursors.Hand;
             this.DeleteClassBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.DeleteClassBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.DeleteClassBtn.ForeColor = System.Drawing.Color.White;
@@ -211,6 +214,7 @@
             // SearchBtn
             // 
             this.SearchBtn.BackColor = System.Drawing.Color.DarkGreen;
+            this.SearchBtn.Cursor = System.Windows.Forms.Cursors.Hand;
             this.SearchBtn.FlatAppearance.BorderColor = System.Drawing.Color.Green;
             this.SearchBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.SearchBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
@@ -313,6 +317,7 @@
             // LogOutBtn
             // 
             this.LogOutBtn.BackColor = System.Drawing.Color.Transparent;
+            this.LogOutBtn.Cursor = System.Windows.Forms.Cursors.Hand;
             this.LogOutBtn.Dock = System.Windows.Forms.DockStyle.Bottom;
             this.LogOutBtn.FlatAppearance.BorderSize = 0;
             this.LogOutBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -328,6 +333,7 @@
             // 
             // StudentBtn
             // 
+            this.StudentBtn.Cursor = System.Windows.Forms.Cursors.Hand;
             this.StudentBtn.FlatAppearance.BorderSize = 0;
             this.StudentBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.StudentBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
@@ -356,6 +362,7 @@
             // 
             // ManagementBtn
             // 
+            this.ManagementBtn.Cursor = System.Windows.Forms.Cursors.Hand;
             this.ManagementBtn.Dock = System.Windows.Forms.DockStyle.Top;
             this.ManagementBtn.FlatAppearance.BorderSize = 0;
             this.ManagementBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -372,6 +379,7 @@
             // DashBoardBtn
             // 
             this.DashBoardBtn.BackColor = System.Drawing.Color.Transparent;
+            this.DashBoardBtn.Cursor = System.Windows.Forms.Cursors.Hand;
             this.DashBoardBtn.Dock = System.Windows.Forms.DockStyle.Top;
             this.DashBoardBtn.FlatAppearance.BorderSize = 0;
             this.DashBoardBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
@@ -396,6 +404,17 @@
             this.panel2.Name = "panel2";
             this.panel2.Size = new System.Drawing.Size(186, 161);
             this.panel2.TabIndex = 0;
+            // 
+            // UserLB
+            // 
+            this.UserLB.AutoSize = true;
+            this.UserLB.Font = new System.Drawing.Font("Arial Narrow", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.UserLB.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
+            this.UserLB.Location = new System.Drawing.Point(47, 141);
+            this.UserLB.Name = "UserLB";
+            this.UserLB.Size = new System.Drawing.Size(36, 20);
+            this.UserLB.TabIndex = 14;
+            this.UserLB.Text = "user";
             // 
             // label7
             // 
@@ -425,17 +444,6 @@
             this.Palnav.Name = "Palnav";
             this.Palnav.Size = new System.Drawing.Size(3, 100);
             this.Palnav.TabIndex = 2;
-            // 
-            // UserLB
-            // 
-            this.UserLB.AutoSize = true;
-            this.UserLB.Font = new System.Drawing.Font("Arial Narrow", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.UserLB.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
-            this.UserLB.Location = new System.Drawing.Point(47, 141);
-            this.UserLB.Name = "UserLB";
-            this.UserLB.Size = new System.Drawing.Size(36, 20);
-            this.UserLB.TabIndex = 14;
-            this.UserLB.Text = "user";
             // 
             // ClassForm
             // 
