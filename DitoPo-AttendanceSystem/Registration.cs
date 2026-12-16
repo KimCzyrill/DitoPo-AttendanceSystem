@@ -126,10 +126,23 @@ namespace DitoPo_AttendanceSystem
 
         private void checkBoxShowPas_CheckedChanged(object sender, EventArgs e)
         {
-            if (checkBoxShowPas.Checked) 
-                CPwdtextb.PasswordChar = '\0';
+            if (checkBoxShowPas.Checked)
+            {
+                PWTxtb.UseSystemPasswordChar = true;
+                CPwdtextb.UseSystemPasswordChar = true;
+            }
             else
-                CPwdtextb.PasswordChar = '*';
+            {
+                PWTxtb.UseSystemPasswordChar = false;
+                CPwdtextb.UseSystemPasswordChar = false;
+            }
+        }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            LogIn logInForm = new LogIn();
+            logInForm.Show();
+            this.Hide();
         }
     }
 }

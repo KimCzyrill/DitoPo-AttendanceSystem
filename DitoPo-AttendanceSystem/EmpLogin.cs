@@ -69,6 +69,20 @@ namespace DitoPo_AttendanceSystem
             }
             ClearField();
         }
-    
+
+        private void checkBoxShowPas_CheckedChanged(object sender, EventArgs e)
+        {
+            if (checkBoxShowPas.Checked)
+                Pwdxtb.UseSystemPasswordChar = true;
+            else
+                Pwdxtb.UseSystemPasswordChar = false;
+        }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            RoleForm roleForm = new RoleForm();
+            roleForm.Show();
+            this.Hide();
+        }
     }
 }
