@@ -16,5 +16,15 @@ namespace DitoPo_AttendanceSystem
         {
             InitializeComponent();
         }
+
+        private void AdminBtn_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void UserBtn_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(LogIn));
             this.PWTxtb = new System.Windows.Forms.TextBox();
             this.UserNTxtb = new System.Windows.Forms.TextBox();
             this.label2 = new System.Windows.Forms.Label();
@@ -37,6 +38,8 @@
             this.label4 = new System.Windows.Forms.Label();
             this.checkBoxShowPas = new System.Windows.Forms.CheckBox();
             this.ValidateLB = new System.Windows.Forms.Label();
+            this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.SuspendLayout();
             // 
             // PWTxtb
@@ -44,7 +47,7 @@
             this.PWTxtb.BackColor = System.Drawing.SystemColors.InactiveCaption;
             this.PWTxtb.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.PWTxtb.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.PWTxtb.Location = new System.Drawing.Point(28, 222);
+            this.PWTxtb.Location = new System.Drawing.Point(28, 255);
             this.PWTxtb.Multiline = true;
             this.PWTxtb.Name = "PWTxtb";
             this.PWTxtb.Size = new System.Drawing.Size(216, 28);
@@ -55,7 +58,7 @@
             this.UserNTxtb.BackColor = System.Drawing.SystemColors.InactiveCaption;
             this.UserNTxtb.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.UserNTxtb.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.UserNTxtb.Location = new System.Drawing.Point(28, 166);
+            this.UserNTxtb.Location = new System.Drawing.Point(28, 199);
             this.UserNTxtb.Multiline = true;
             this.UserNTxtb.Name = "UserNTxtb";
             this.UserNTxtb.Size = new System.Drawing.Size(216, 28);
@@ -65,7 +68,7 @@
             // 
             this.label2.AutoSize = true;
             this.label2.Font = new System.Drawing.Font("Segoe UI", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.Location = new System.Drawing.Point(27, 206);
+            this.label2.Location = new System.Drawing.Point(27, 239);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(60, 13);
             this.label2.TabIndex = 1;
@@ -75,7 +78,7 @@
             // 
             this.label1.AutoSize = true;
             this.label1.Font = new System.Drawing.Font("Segoe UI", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.Location = new System.Drawing.Point(27, 150);
+            this.label1.Location = new System.Drawing.Point(27, 183);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(62, 13);
             this.label1.TabIndex = 0;
@@ -87,7 +90,7 @@
             this.button1.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.button1.Font = new System.Drawing.Font("Arial", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.button1.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
-            this.button1.Location = new System.Drawing.Point(28, 320);
+            this.button1.Location = new System.Drawing.Point(28, 353);
             this.button1.Name = "button1";
             this.button1.Size = new System.Drawing.Size(216, 35);
             this.button1.TabIndex = 3;
@@ -99,7 +102,7 @@
             // 
             this.label3.AutoSize = true;
             this.label3.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label3.Location = new System.Drawing.Point(54, 371);
+            this.label3.Location = new System.Drawing.Point(54, 404);
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(169, 13);
             this.label3.TabIndex = 4;
@@ -111,7 +114,7 @@
             this.label4.Cursor = System.Windows.Forms.Cursors.Hand;
             this.label4.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label4.ForeColor = System.Drawing.Color.DarkOliveGreen;
-            this.label4.Location = new System.Drawing.Point(82, 399);
+            this.label4.Location = new System.Drawing.Point(82, 432);
             this.label4.Name = "label4";
             this.label4.Size = new System.Drawing.Size(95, 13);
             this.label4.TabIndex = 4;
@@ -123,7 +126,7 @@
             this.checkBoxShowPas.AutoSize = true;
             this.checkBoxShowPas.Cursor = System.Windows.Forms.Cursors.Hand;
             this.checkBoxShowPas.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.checkBoxShowPas.Location = new System.Drawing.Point(145, 256);
+            this.checkBoxShowPas.Location = new System.Drawing.Point(145, 289);
             this.checkBoxShowPas.Name = "checkBoxShowPas";
             this.checkBoxShowPas.Size = new System.Drawing.Size(99, 17);
             this.checkBoxShowPas.TabIndex = 9;
@@ -134,10 +137,20 @@
             // ValidateLB
             // 
             this.ValidateLB.AutoSize = true;
-            this.ValidateLB.Location = new System.Drawing.Point(82, 292);
+            this.ValidateLB.Location = new System.Drawing.Point(82, 325);
             this.ValidateLB.Name = "ValidateLB";
             this.ValidateLB.Size = new System.Drawing.Size(0, 13);
             this.ValidateLB.TabIndex = 10;
+            // 
+            // pictureBox1
+            // 
+            this.pictureBox1.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox1.BackgroundImage")));
+            this.pictureBox1.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+            this.pictureBox1.Location = new System.Drawing.Point(70, 12);
+            this.pictureBox1.Name = "pictureBox1";
+            this.pictureBox1.Size = new System.Drawing.Size(128, 110);
+            this.pictureBox1.TabIndex = 11;
+            this.pictureBox1.TabStop = false;
             // 
             // LogIn
             // 
@@ -145,6 +158,7 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.MintCream;
             this.ClientSize = new System.Drawing.Size(273, 473);
+            this.Controls.Add(this.pictureBox1);
             this.Controls.Add(this.ValidateLB);
             this.Controls.Add(this.checkBoxShowPas);
             this.Controls.Add(this.label4);
@@ -157,6 +171,7 @@
             this.Name = "LogIn";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Load += new System.EventHandler(this.LogIn_Load);
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -172,5 +187,6 @@
         private System.Windows.Forms.Label label4;
         private System.Windows.Forms.CheckBox checkBoxShowPas;
         private System.Windows.Forms.Label ValidateLB;
+        private System.Windows.Forms.PictureBox pictureBox1;
     }
 }
