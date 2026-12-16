@@ -43,6 +43,7 @@
             this.SearchTB = new System.Windows.Forms.TextBox();
             this.SearchBtn = new System.Windows.Forms.Button();
             this.label8 = new System.Windows.Forms.Label();
+            this.UserLB = new System.Windows.Forms.Label();
             this.panel1.SuspendLayout();
             this.panel2.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
@@ -126,6 +127,7 @@
             // 
             // panel2
             // 
+            this.panel2.Controls.Add(this.UserLB);
             this.panel2.Controls.Add(this.label5);
             this.panel2.Controls.Add(this.pictureBox1);
             this.panel2.Controls.Add(this.Palnav);
@@ -223,6 +225,17 @@
             this.label8.TabIndex = 10;
             this.label8.Text = "Class List";
             // 
+            // UserLB
+            // 
+            this.UserLB.AutoSize = true;
+            this.UserLB.Font = new System.Drawing.Font("Arial Narrow", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.UserLB.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
+            this.UserLB.Location = new System.Drawing.Point(71, 138);
+            this.UserLB.Name = "UserLB";
+            this.UserLB.Size = new System.Drawing.Size(36, 20);
+            this.UserLB.TabIndex = 11;
+            this.UserLB.Text = "user";
+            // 
             // EmpClassList
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -262,5 +275,6 @@
         private System.Windows.Forms.TextBox SearchTB;
         private System.Windows.Forms.Button SearchBtn;
         private System.Windows.Forms.Label label8;
+        private System.Windows.Forms.Label UserLB;
     }
 }

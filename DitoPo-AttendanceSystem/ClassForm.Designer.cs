@@ -40,12 +40,13 @@
             this.SubjectTB = new System.Windows.Forms.TextBox();
             this.label3 = new System.Windows.Forms.Label();
             this.groupBox1 = new System.Windows.Forms.GroupBox();
-            this.ListEmpCB = new System.Windows.Forms.ComboBox();
             this.SearchTB = new System.Windows.Forms.TextBox();
             this.SearchBtn = new System.Windows.Forms.Button();
+            this.ListEmpCB = new System.Windows.Forms.ComboBox();
             this.groupBox2 = new System.Windows.Forms.GroupBox();
             this.label4 = new System.Windows.Forms.Label();
             this.label9 = new System.Windows.Forms.Label();
+            this.label5 = new System.Windows.Forms.Label();
             this.label6 = new System.Windows.Forms.Label();
             this.panel1 = new System.Windows.Forms.Panel();
             this.LogOutBtn = new System.Windows.Forms.Button();
@@ -57,7 +58,6 @@
             this.label7 = new System.Windows.Forms.Label();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.Palnav = new System.Windows.Forms.Panel();
-            this.label5 = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.ClassGridView)).BeginInit();
             this.groupBox1.SuspendLayout();
             this.groupBox2.SuspendLayout();
@@ -196,17 +196,6 @@
             this.groupBox1.TabIndex = 5;
             this.groupBox1.TabStop = false;
             // 
-            // ListEmpCB
-            // 
-            this.ListEmpCB.BackColor = System.Drawing.SystemColors.ControlLight;
-            this.ListEmpCB.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.ListEmpCB.FormattingEnabled = true;
-            this.ListEmpCB.Location = new System.Drawing.Point(109, 115);
-            this.ListEmpCB.Name = "ListEmpCB";
-            this.ListEmpCB.Size = new System.Drawing.Size(227, 21);
-            this.ListEmpCB.TabIndex = 8;
-            this.ListEmpCB.SelectedIndexChanged += new System.EventHandler(this.ListEmpCB_SelectedIndexChanged);
-            // 
             // SearchTB
             // 
             this.SearchTB.BackColor = System.Drawing.SystemColors.ControlLight;
@@ -232,6 +221,17 @@
             this.SearchBtn.Text = "SEARCH";
             this.SearchBtn.UseVisualStyleBackColor = false;
             this.SearchBtn.Click += new System.EventHandler(this.SearchBtn_Click);
+            // 
+            // ListEmpCB
+            // 
+            this.ListEmpCB.BackColor = System.Drawing.SystemColors.ControlLight;
+            this.ListEmpCB.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.ListEmpCB.FormattingEnabled = true;
+            this.ListEmpCB.Location = new System.Drawing.Point(109, 115);
+            this.ListEmpCB.Name = "ListEmpCB";
+            this.ListEmpCB.Size = new System.Drawing.Size(227, 21);
+            this.ListEmpCB.TabIndex = 8;
+            this.ListEmpCB.SelectedIndexChanged += new System.EventHandler(this.ListEmpCB_SelectedIndexChanged);
             // 
             // groupBox2
             // 
@@ -273,6 +273,16 @@
             this.label9.Size = new System.Drawing.Size(318, 13);
             this.label9.TabIndex = 10;
             this.label9.Text = "Select a row to edit or delete, or fill in the fields to add a new Class";
+            // 
+            // label5
+            // 
+            this.label5.AutoSize = true;
+            this.label5.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label5.Location = new System.Drawing.Point(40, 115);
+            this.label5.Name = "label5";
+            this.label5.Size = new System.Drawing.Size(63, 15);
+            this.label5.TabIndex = 3;
+            this.label5.Text = "Teacher:";
             // 
             // label6
             // 
@@ -413,16 +423,6 @@
             this.Palnav.Name = "Palnav";
             this.Palnav.Size = new System.Drawing.Size(3, 100);
             this.Palnav.TabIndex = 2;
-            // 
-            // label5
-            // 
-            this.label5.AutoSize = true;
-            this.label5.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label5.Location = new System.Drawing.Point(40, 115);
-            this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(63, 15);
-            this.label5.TabIndex = 3;
-            this.label5.Text = "Teacher:";
             // 
             // ClassForm
             // 
