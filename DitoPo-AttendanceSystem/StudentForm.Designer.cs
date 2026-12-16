@@ -54,8 +54,8 @@
             this.SearchBtn = new System.Windows.Forms.Button();
             this.groupBox2 = new System.Windows.Forms.GroupBox();
             this.ListClassCB = new System.Windows.Forms.ComboBox();
-            this.label6 = new System.Windows.Forms.Label();
             this.label5 = new System.Windows.Forms.Label();
+            this.label6 = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.StudentGridView)).BeginInit();
             this.panel1.SuspendLayout();
             this.panel2.SuspendLayout();
@@ -348,6 +348,7 @@
             this.SearchBtn.TabIndex = 18;
             this.SearchBtn.Text = "SEARCH";
             this.SearchBtn.UseVisualStyleBackColor = false;
+            this.SearchBtn.Click += new System.EventHandler(this.SearchBtn_Click);
             // 
             // groupBox2
             // 
@@ -379,16 +380,6 @@
             this.ListClassCB.Size = new System.Drawing.Size(227, 21);
             this.ListClassCB.TabIndex = 19;
             // 
-            // label6
-            // 
-            this.label6.AutoSize = true;
-            this.label6.Font = new System.Drawing.Font("Arial Rounded MT Bold", 20.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label6.Location = new System.Drawing.Point(212, 20);
-            this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(220, 32);
-            this.label6.TabIndex = 18;
-            this.label6.Text = "Student Record";
-            // 
             // label5
             // 
             this.label5.AutoSize = true;
@@ -398,6 +389,16 @@
             this.label5.Size = new System.Drawing.Size(86, 13);
             this.label5.TabIndex = 13;
             this.label5.Text = "Class/Subject";
+            // 
+            // label6
+            // 
+            this.label6.AutoSize = true;
+            this.label6.Font = new System.Drawing.Font("Arial Rounded MT Bold", 20.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label6.Location = new System.Drawing.Point(212, 20);
+            this.label6.Name = "label6";
+            this.label6.Size = new System.Drawing.Size(220, 32);
+            this.label6.TabIndex = 18;
+            this.label6.Text = "Student Record";
             // 
             // StudentForm
             // 

@@ -209,6 +209,8 @@ namespace DitoPo_AttendanceSystem
 
         private void AddSTudentBtn_Click(object sender, EventArgs e)
         {
+            if (!ValidateStudentForm()) return;
+
             try
             {
                 using (MySqlConnection conn = new MySqlConnection(connectionString))
@@ -220,34 +222,19 @@ namespace DitoPo_AttendanceSystem
                     using (MySqlCommand cmd = new MySqlCommand(query, conn))
                     {
                         cmd.Parameters.AddWithValue("@name", NameTB.Text.Trim());
-                        cmd.Parameters.AddWithValue("@idnumber", IdNumberTB.Text.Trim());
+                        cmd.Parameters.AddWithValue("@idnumber", int.Parse(IdNumberTB.Text.Trim()));
                         cmd.Parameters.AddWithValue("@gender", GenderCB.Text.Trim());
                         cmd.Parameters.AddWithValue("@class_id", ListClassCB.SelectedValue);
                         cmd.ExecuteNonQuery();
                     }
                 }
-                MessageBox.Show(
-                    "Student successfully added.",
-                    "Insert Successful",
-                    MessageBoxButtons.OK,
-                    MessageBoxIcon.Information
-                );
+                MessageBox.Show("Student successfully added.");
                 LoadStudent();
                 ClearField();
             }
             catch (Exception ex)
             {
-                MessageBox.Show(
-                    "Unable to insert Student.\n\n" + ex.Message,
-                    "Insert Error",
-                    MessageBoxButtons.OK,
-                    MessageBoxIcon.Error
-                );
-            }
-
-            if (!ValidateStudentForm())
-            {
-                return;
+                MessageBox.Show("Unable to insert Student.\n\n" + ex.Message);
             }
         }
 
@@ -323,28 +310,22 @@ namespace DitoPo_AttendanceSystem
 
         private void StudentGridView_CellClick(object sender, DataGridViewCellEventArgs e)
         {
-            if (e.RowIndex < 0)
-            {
-                return;
-            }
-           
-            if (StudentGridView.Rows[e.RowIndex].IsNewRow)
-            {
-                return;
-            }
-            DataGridViewRow row = StudentGridView.Rows[e.RowIndex];
+            if (e.RowIndex < 0 || StudentGridView.Rows[e.RowIndex].IsNewRow) return;
 
-            // Get ID safely
-            if (row.Cells["student_id"].Value == null || row.Cells["student_id"].Value == DBNull.Value)
-            {
-                return;
-            }
+            DataGridViewRow row = StudentGridView.Rows[e.RowIndex];
+            if (row.Cells["student_id"].Value == null || row.Cells["student_id"].Value == DBNull.Value) return;
+
             selectedClass = Convert.ToInt32(row.Cells["student_id"].Value);
 
-            NameTB.Text = row.Cells["name"].Value?.ToString() ?? string.Empty;
-            IdNumberTB.Text = row.Cells["idnumber"].Value?.ToString() ?? string.Empty;
-            GenderCB.Text = row.Cells["gender"].Value?.ToString() ?? string.Empty;
-            ListClassCB.Text = row.Cells["class_id"].Value?.ToString() ?? string.Empty;
+            NameTB.Text = row.Cells["name"].Value?.ToString() ?? "";
+            IdNumberTB.Text = row.Cells["idnumber"].Value?.ToString() ?? "";
+            GenderCB.Text = row.Cells["gender"].Value?.ToString() ?? "";
+
+            object cid = row.Cells["class_id"].Value;
+            if (cid == null || cid == DBNull.Value)
+                ListClassCB.SelectedIndex = -1;
+            else
+                ListClassCB.SelectedValue = Convert.ToInt32(cid);
         }
 
         private void ManagementBtn_Click(object sender, EventArgs e)
@@ -373,6 +354,11 @@ namespace DitoPo_AttendanceSystem
             LogIn logIn = new LogIn();
             logIn.Show();
             this.Close();
+        }
+
+        private void SearchBtn_Click(object sender, EventArgs e)
+        {
+            LoadStudent();
         }
     }
 }
