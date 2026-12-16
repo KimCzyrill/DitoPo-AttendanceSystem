@@ -30,11 +30,13 @@
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(EmpClassList));
             this.panel1 = new System.Windows.Forms.Panel();
+            this.reporBtn = new System.Windows.Forms.Button();
             this.LogOutBtn = new System.Windows.Forms.Button();
             this.ClassListBtn = new System.Windows.Forms.Button();
             this.StudentListBtn = new System.Windows.Forms.Button();
             this.DashBoardBtn = new System.Windows.Forms.Button();
             this.panel2 = new System.Windows.Forms.Panel();
+            this.UserLB = new System.Windows.Forms.Label();
             this.label5 = new System.Windows.Forms.Label();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.Palnav = new System.Windows.Forms.Panel();
@@ -43,7 +45,6 @@
             this.SearchTB = new System.Windows.Forms.TextBox();
             this.SearchBtn = new System.Windows.Forms.Button();
             this.label8 = new System.Windows.Forms.Label();
-            this.UserLB = new System.Windows.Forms.Label();
             this.panel1.SuspendLayout();
             this.panel2.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
@@ -54,6 +55,7 @@
             // panel1
             // 
             this.panel1.BackColor = System.Drawing.Color.OliveDrab;
+            this.panel1.Controls.Add(this.reporBtn);
             this.panel1.Controls.Add(this.LogOutBtn);
             this.panel1.Controls.Add(this.ClassListBtn);
             this.panel1.Controls.Add(this.StudentListBtn);
@@ -64,6 +66,21 @@
             this.panel1.Name = "panel1";
             this.panel1.Size = new System.Drawing.Size(186, 538);
             this.panel1.TabIndex = 3;
+            // 
+            // reporBtn
+            // 
+            this.reporBtn.Dock = System.Windows.Forms.DockStyle.Top;
+            this.reporBtn.FlatAppearance.BorderSize = 0;
+            this.reporBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.reporBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.reporBtn.ForeColor = System.Drawing.Color.White;
+            this.reporBtn.Location = new System.Drawing.Point(0, 287);
+            this.reporBtn.Name = "reporBtn";
+            this.reporBtn.Size = new System.Drawing.Size(186, 42);
+            this.reporBtn.TabIndex = 11;
+            this.reporBtn.Text = "Report";
+            this.reporBtn.UseVisualStyleBackColor = true;
+            this.reporBtn.Click += new System.EventHandler(this.reporBtn_Click);
             // 
             // LogOutBtn
             // 
@@ -84,11 +101,12 @@
             // ClassListBtn
             // 
             this.ClassListBtn.BackColor = System.Drawing.Color.DarkSeaGreen;
+            this.ClassListBtn.Dock = System.Windows.Forms.DockStyle.Top;
             this.ClassListBtn.FlatAppearance.BorderSize = 0;
             this.ClassListBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.ClassListBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.ClassListBtn.ForeColor = System.Drawing.Color.White;
-            this.ClassListBtn.Location = new System.Drawing.Point(0, 209);
+            this.ClassListBtn.Location = new System.Drawing.Point(0, 245);
             this.ClassListBtn.Name = "ClassListBtn";
             this.ClassListBtn.Size = new System.Drawing.Size(186, 42);
             this.ClassListBtn.TabIndex = 1;
@@ -97,11 +115,12 @@
             // 
             // StudentListBtn
             // 
+            this.StudentListBtn.Dock = System.Windows.Forms.DockStyle.Top;
             this.StudentListBtn.FlatAppearance.BorderSize = 0;
             this.StudentListBtn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.StudentListBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.StudentListBtn.ForeColor = System.Drawing.Color.White;
-            this.StudentListBtn.Location = new System.Drawing.Point(0, 251);
+            this.StudentListBtn.Location = new System.Drawing.Point(0, 203);
             this.StudentListBtn.Name = "StudentListBtn";
             this.StudentListBtn.Size = new System.Drawing.Size(186, 42);
             this.StudentListBtn.TabIndex = 1;
@@ -136,6 +155,17 @@
             this.panel2.Name = "panel2";
             this.panel2.Size = new System.Drawing.Size(186, 161);
             this.panel2.TabIndex = 0;
+            // 
+            // UserLB
+            // 
+            this.UserLB.AutoSize = true;
+            this.UserLB.Font = new System.Drawing.Font("Arial Narrow", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.UserLB.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
+            this.UserLB.Location = new System.Drawing.Point(71, 138);
+            this.UserLB.Name = "UserLB";
+            this.UserLB.Size = new System.Drawing.Size(36, 20);
+            this.UserLB.TabIndex = 11;
+            this.UserLB.Text = "user";
             // 
             // label5
             // 
@@ -225,17 +255,6 @@
             this.label8.TabIndex = 10;
             this.label8.Text = "Class List";
             // 
-            // UserLB
-            // 
-            this.UserLB.AutoSize = true;
-            this.UserLB.Font = new System.Drawing.Font("Arial Narrow", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.UserLB.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
-            this.UserLB.Location = new System.Drawing.Point(71, 138);
-            this.UserLB.Name = "UserLB";
-            this.UserLB.Size = new System.Drawing.Size(36, 20);
-            this.UserLB.TabIndex = 11;
-            this.UserLB.Text = "user";
-            // 
             // EmpClassList
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -276,5 +295,6 @@
         private System.Windows.Forms.Button SearchBtn;
         private System.Windows.Forms.Label label8;
         private System.Windows.Forms.Label UserLB;
+        private System.Windows.Forms.Button reporBtn;
     }
 }

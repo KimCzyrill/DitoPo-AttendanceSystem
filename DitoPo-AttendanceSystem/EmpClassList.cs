@@ -119,5 +119,12 @@ namespace DitoPo_AttendanceSystem
             empLogin.Show();
             this.Hide();
         }
+
+        private void reporBtn_Click(object sender, EventArgs e)
+        {
+            EmpReport empReport = new EmpReport(teacherId);
+            empReport.Show();
+            this.Hide();
+        }
     }
 }

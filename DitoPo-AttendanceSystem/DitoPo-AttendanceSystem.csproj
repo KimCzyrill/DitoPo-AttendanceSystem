@@ -129,6 +129,12 @@
     <Compile Include="EmployDashboard.Designer.cs">
       <DependentUpon>EmployDashboard.cs</DependentUpon>
     </Compile>
+    <Compile Include="EmpReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EmpReport.Designer.cs">
+      <DependentUpon>EmpReport.cs</DependentUpon>
+    </Compile>
     <Compile Include="EmpStudentList.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -177,6 +183,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="EmployDashboard.resx">
       <DependentUpon>EmployDashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EmpReport.resx">
+      <DependentUpon>EmpReport.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="EmpStudentList.resx">
       <DependentUpon>EmpStudentList.cs</DependentUpon>

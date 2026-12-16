@@ -311,5 +311,12 @@ namespace DitoPo_AttendanceSystem
                 MessageBox.Show("Unable to save attendance:\n\n" + ex.Message);
             }
         }
+
+        private void reporBtn_Click(object sender, EventArgs e)
+        {
+            EmpReport empReport = new EmpReport(teacherId);
+            empReport.Show();
+            this.Hide();
+        }
     }
 }
