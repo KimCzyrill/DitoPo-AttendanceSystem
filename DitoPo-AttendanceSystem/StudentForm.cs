@@ -17,13 +17,13 @@ namespace DitoPo_AttendanceSystem
     public partial class StudentForm : Form
     {
         string connectionString = "Server=127.0.0.1; Database=DitoPo_db; Uid=root; Pwd=;";
-        private int selectedStudent = -1;
+        private int selectedClass = -1;
         public StudentForm()
         {
             InitializeComponent();
-            LoadStudent();
             LoadGender();
-            ValidateStudentForm();
+            LoadClasses();
+            LoadStudent();
             ClearField();
 
         }
@@ -32,40 +32,54 @@ namespace DitoPo_AttendanceSystem
         {
             try
             {
+                DataTable dt = new DataTable();
                 using (MySqlConnection conn = new MySqlConnection(connectionString))
                 {
                     conn.Open();
-                    string query = "SELECT student_id, name, idnumber, gender FROM student ORDER BY student_id DESC";
-                    using (MySqlDataAdapter adapter = new MySqlDataAdapter(query, conn))
+                    string query =
+                        "SELECT s.student_id, s.idnumber, s.name, s.gender, s.class_id, " +
+                        "CONCAT(c.subjectname, ' - ', c.grade, ' ', c.section) AS classname " +
+                        "FROM student s " +
+                        "LEFT JOIN class c ON c.class_id = s.class_id " +
+                        "WHERE 1=1 ";
+
+                    using (MySqlCommand cmd = new MySqlCommand())
                     {
-                        DataTable dt = new DataTable();
-                        adapter.Fill(dt);
-                        StudentGridView.DataSource = dt;
+                        cmd.Connection = conn;
+
+                        if (!string.IsNullOrWhiteSpace(SearchTB.Text))
+                        {
+                            query += " AND (s.name LIKE @search OR s.idnumber LIKE @search " +
+                                     "OR c.subjectname LIKE @search OR c.grade LIKE @search) ";
+                            cmd.Parameters.AddWithValue("@search", "%" + SearchTB.Text.Trim() + "%");
+                        }
+
+                        query += " ORDER BY s.student_id DESC";
+                        cmd.CommandText = query;
+
+                        using (MySqlDataAdapter adapter = new MySqlDataAdapter(cmd))
+                            adapter.Fill(dt);
                     }
                 }
 
-                if (StudentGridView.Columns.Contains("student_id"))
-                    StudentGridView.Columns["student_id"].Visible = false;
+                StudentGridView.DataSource = dt;
 
-                if (StudentGridView.Columns.Contains("name"))
-                    StudentGridView.Columns["name"].HeaderText = "Name";
-
-                if (StudentGridView.Columns.Contains("idnumber"))
-                    StudentGridView.Columns["idnumber"].HeaderText = "idnumber";
-
-                if (StudentGridView.Columns.Contains("gender"))
-                    StudentGridView.Columns["gender"].HeaderText = "gender";
+                StudentGridView.Columns["student_id"].Visible = false;
+                StudentGridView.Columns["class_id"].Visible = false;
+                StudentGridView.Columns["idnumber"].HeaderText = "ID Number";
+                StudentGridView.Columns["name"].HeaderText = "Name";
+                StudentGridView.Columns["gender"].HeaderText = "Gender";
+                StudentGridView.Columns["classname"].HeaderText = "Class / Subject";
 
                 StudentGridView.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
                 StudentGridView.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-
                 StudentGridView.MultiSelect = false;
-
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Error clearing fields: " + ex.Message);
+                MessageBox.Show("Error loading students:\n\n" + ex.Message);
             }
+            
         }
 
        private void LoadGender()
@@ -128,6 +142,32 @@ namespace DitoPo_AttendanceSystem
             }
         }
 
+        private void LoadClasses()
+        {
+            try
+            {
+                DataTable dt = new DataTable();
+                using (MySqlConnection conn = new MySqlConnection(connectionString))
+                {
+                    conn.Open();
+                    string query =
+                        "SELECT class_id, CONCAT(subjectname, ' - ', grade, ' ', section) AS classname " +
+                        "FROM class ORDER BY grade, subjectname";
+                    using (MySqlDataAdapter adapter = new MySqlDataAdapter(query, conn))
+                        adapter.Fill(dt);
+                }
+                ListClassCB.DataSource = dt;
+                ListClassCB.DisplayMember = "classname";
+                ListClassCB.ValueMember = "class_id";
+                ListClassCB.DropDownStyle = ComboBoxStyle.DropDownList;
+                ListClassCB.SelectedIndex = -1;
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Unable to load classes:\n\n" + ex.Message);
+            }
+        }
+
         private bool ValidateStudentForm()
         {
             if (string.IsNullOrWhiteSpace(NameTB.Text))
@@ -136,30 +176,35 @@ namespace DitoPo_AttendanceSystem
                 NameTB.Focus();
                 return false;
             }
-
-            if (string.IsNullOrWhiteSpace(IdNumberTB.Text))
+            int n;
+            if (!int.TryParse(IdNumberTB.Text.Trim(), out n))
             {
-                MessageBox.Show("Please enter an ID number.", "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show("ID number must be a number.", "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 IdNumberTB.Focus();
                 return false;
             }
-
             if (string.IsNullOrWhiteSpace(GenderCB.Text))
             {
                 MessageBox.Show("Please select a gender.", "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 GenderCB.Focus();
                 return false;
             }
-
-
+            if (ListClassCB.SelectedValue == null)
+            {
+                MessageBox.Show("Please select a class.", "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                ListClassCB.Focus();
+                return false;
+            }
             return true;
         }
 
         private void ClearField()
         {
-            NameTB.Text = "" ;
+            NameTB.Text = "";
             IdNumberTB.Text = "";
             GenderCB.SelectedIndex = -1;
+            ListClassCB.SelectedIndex = -1;
+            selectedClass = -1;
         }
 
         private void AddSTudentBtn_Click(object sender, EventArgs e)
@@ -170,13 +215,14 @@ namespace DitoPo_AttendanceSystem
                 {
                     conn.Open();
                     string query =
-                        "INSERT INTO student (name, idnumber, gender) " +
-                        "VALUES (@name, @idnumber, @gender)";
+                        "INSERT INTO student (name, idnumber, gender, class_id) " +
+                        "VALUES (@name, @idnumber, @gender, @class_id)";
                     using (MySqlCommand cmd = new MySqlCommand(query, conn))
                     {
                         cmd.Parameters.AddWithValue("@name", NameTB.Text.Trim());
                         cmd.Parameters.AddWithValue("@idnumber", IdNumberTB.Text.Trim());
                         cmd.Parameters.AddWithValue("@gender", GenderCB.Text.Trim());
+                        cmd.Parameters.AddWithValue("@class_id", ListClassCB.SelectedValue);
                         cmd.ExecuteNonQuery();
                     }
                 }
@@ -207,20 +253,12 @@ namespace DitoPo_AttendanceSystem
 
         private void UpdateStudentBtn_Click(object sender, EventArgs e)
         {
-            if (selectedStudent == -1)
+            if (selectedClass == -1)
             {
-                MessageBox.Show(
-                "Please select a Class from the table first.",
-                "No Employee Selected",
-                MessageBoxButtons.OK,
-                MessageBoxIcon.Warning
-                );
+                MessageBox.Show("Please select a student from the table first.");
                 return;
             }
-            if (!ValidateStudentForm())
-            {
-                return;
-            }
+            if (!ValidateStudentForm()) return;
 
             try
             {
@@ -228,96 +266,58 @@ namespace DitoPo_AttendanceSystem
                 {
                     conn.Open();
                     string query =
-                    "UPDATE class SET " +
-                    "name = @name" +
-                    "idnumber = @idnumber," +
-                    "gender = @gender," +
-                    "WHERE student_id = @student_id";
+                        "UPDATE student SET name = @name, idnumber = @idnumber, " +
+                        "gender = @gender, class_id = @class_id " +
+                        "WHERE student_id = @student_id";
                     using (MySqlCommand cmd = new MySqlCommand(query, conn))
                     {
                         cmd.Parameters.AddWithValue("@name", NameTB.Text.Trim());
-                        cmd.Parameters.AddWithValue("@idnumber", IdNumberTB.Text.Trim());
+                        cmd.Parameters.AddWithValue("@idnumber", int.Parse(IdNumberTB.Text.Trim()));
                         cmd.Parameters.AddWithValue("@gender", GenderCB.Text.Trim());
-                        cmd.Parameters.AddWithValue("@class_id", selectedStudent);
+                        cmd.Parameters.AddWithValue("@class_id", ListClassCB.SelectedValue);
+                        cmd.Parameters.AddWithValue("@student_id", selectedClass);
                         cmd.ExecuteNonQuery();
                     }
                 }
-                MessageBox.Show(
-                    "Student successfully updated.",
-                    "Edit Successful",
-                    MessageBoxButtons.OK,
-                    MessageBoxIcon.Information
-                );
+                MessageBox.Show("Student successfully updated.");
                 LoadStudent();
                 ClearField();
             }
             catch (Exception ex)
             {
-                MessageBox.Show(
-                    "Unable to update Student.\n\n" + ex.Message,
-                    "Edit Error",
-                    MessageBoxButtons.OK,
-                    MessageBoxIcon.Error
-                );
+                MessageBox.Show("Unable to update Student.\n\n" + ex.Message);
             }
         }
 
         private void DeleteStudentBtn_Click(object sender, EventArgs e)
         {
-            if (selectedStudent == -1)
+            if (selectedClass == -1)
             {
-                MessageBox.Show(
-                    "Please select a student from the table first.",
-
-                    "No Class Selected",
-                    MessageBoxButtons.OK,
-                    MessageBoxIcon.Warning
-
-                );
+                MessageBox.Show("Please select a student from the table first.");
                 return;
             }
-            DialogResult result = MessageBox.Show(
-                "Are you sure you want to delete this student?",
-                "Confirm Delete",
-                MessageBoxButtons.YesNo,
-                MessageBoxIcon.Question
-            );
-            if (result != DialogResult.Yes)
-            {
-                return;
-            }
+            if (MessageBox.Show("Are you sure you want to delete this student?", "Confirm Delete",
+                MessageBoxButtons.YesNo, MessageBoxIcon.Question) != DialogResult.Yes) return;
+
             try
             {
                 using (MySqlConnection conn = new MySqlConnection(connectionString))
                 {
                     conn.Open();
-                    string query =
-                    "DELETE FROM student WHERE student_id = @student_id";
-                    using (MySqlCommand cmd =
-                    new MySqlCommand(query, conn))
+                    using (MySqlCommand cmd = new MySqlCommand(
+                        "DELETE FROM student WHERE student_id = @student_id", conn))
                     {
-                        cmd.Parameters.AddWithValue("@student_id", selectedStudent);
+                        cmd.Parameters.AddWithValue("@student_id", selectedClass);
                         cmd.ExecuteNonQuery();
                     }
                 }
-                MessageBox.Show(
-                    "Class successfully deleted.",
-                    "Delete Successful",
-                    MessageBoxButtons.OK,
-                    MessageBoxIcon.Information
-
-                );
+                MessageBox.Show("Student successfully deleted.");
                 LoadStudent();
                 ClearField();
             }
             catch (Exception ex)
             {
-                MessageBox.Show(
-                    "Unable to delete Class.\n\n" + ex.Message,
-                    "Delete Error",
-                    MessageBoxButtons.OK,
-                    MessageBoxIcon.Error
-                );
+                MessageBox.Show("Unable to delete Student.\n\n" + ex.Message);
             }
         }
 
@@ -327,7 +327,7 @@ namespace DitoPo_AttendanceSystem
             {
                 return;
             }
-            // Ignore the empty/new record row
+           
             if (StudentGridView.Rows[e.RowIndex].IsNewRow)
             {
                 return;
@@ -339,11 +339,12 @@ namespace DitoPo_AttendanceSystem
             {
                 return;
             }
-            selectedStudent = Convert.ToInt32(row.Cells["student_id"].Value);
+            selectedClass = Convert.ToInt32(row.Cells["student_id"].Value);
 
             NameTB.Text = row.Cells["name"].Value?.ToString() ?? string.Empty;
             IdNumberTB.Text = row.Cells["idnumber"].Value?.ToString() ?? string.Empty;
             GenderCB.Text = row.Cells["gender"].Value?.ToString() ?? string.Empty;
+            ListClassCB.Text = row.Cells["class_id"].Value?.ToString() ?? string.Empty;
         }
 
         private void ManagementBtn_Click(object sender, EventArgs e)
